@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795988033161,
+  "updatedAt": 1796050337052,
   "totalStudents": 749,
   "totalSubmissions": 5000,
   "global": [
@@ -355,236 +355,6 @@
     }
   ],
   "tests": {
-    "ASO PYQ FULL MOCK 02(ENG MED)_test_of_english_language_and_comprehension1": {
-      "total": 2,
-      "top": [
-        {
-          "h": "u_vld85t",
-          "n": "रवीन सहवाग",
-          "s": 15,
-          "t": 623,
-          "a": 0
-        },
-        {
-          "h": "u_1bkepv0",
-          "n": "Vivek",
-          "s": 9.25,
-          "t": 544,
-          "a": 0
-        }
-      ]
-    },
-    "Assistant Section Officer_arithmetical_and_numerical_ability": {
-      "total": 14,
-      "top": [
-        {
-          "h": "u_1yjtv38",
-          "n": "Sajid",
-          "s": 19,
-          "t": 835,
-          "a": 0
-        },
-        {
-          "h": "u_10o4urj",
-          "n": "Pankaj sharma",
-          "s": 19,
-          "t": 874,
-          "a": 0
-        },
-        {
-          "h": "u_1y5jvh4",
-          "n": "Karan",
-          "s": 19,
-          "t": 936,
-          "a": 100
-        },
-        {
-          "h": "u_g3a4qu",
-          "n": "Amit",
-          "s": 19,
-          "t": 1146,
-          "a": 100
-        },
-        {
-          "h": "u_ncf254",
-          "n": "Kirti singh",
-          "s": 18.75,
-          "t": 1091,
-          "a": 95
-        },
-        {
-          "h": "u_1keb0g1",
-          "n": "Himanshu",
-          "s": 18,
-          "t": 994,
-          "a": 100
-        },
-        {
-          "h": "u_fyug84",
-          "n": "Sagar Chaudhary",
-          "s": 17.75,
-          "t": 1066,
-          "a": 0
-        },
-        {
-          "h": "u_1bkepv0",
-          "n": "Vivek",
-          "s": 17,
-          "t": 1151,
-          "a": 0
-        },
-        {
-          "h": "u_1cakn5m",
-          "n": "Shivani kataria",
-          "s": 16.75,
-          "t": 1200,
-          "a": 0
-        },
-        {
-          "h": "u_1b4mc9z",
-          "n": "Priya",
-          "s": 16,
-          "t": 1182,
-          "a": 100
-        },
-        {
-          "h": "u_e8wj6e",
-          "n": "Anju",
-          "s": 15.75,
-          "t": 1200,
-          "a": 0
-        },
-        {
-          "h": "u_14dt1w5",
-          "n": "Neeraj kumar mishra",
-          "s": 11.5,
-          "t": 1090,
-          "a": 68
-        },
-        {
-          "h": "u_aysuin",
-          "n": "Himanshi",
-          "s": 2.5,
-          "t": 280,
-          "a": 30
-        },
-        {
-          "h": "u_tqbers",
-          "n": "Nikhil",
-          "s": 2,
-          "t": 1181,
-          "a": 33
-        }
-      ]
-    },
-    "ASO PYQ FULL MOCK 02(ENG MED)_arithmetical_and_numerical_ability1": {
-      "total": 3,
-      "top": [
-        {
-          "h": "u_g3a4qu",
-          "n": "Amit",
-          "s": 20,
-          "t": 832,
-          "a": 100
-        },
-        {
-          "h": "u_1wdh071",
-          "n": "dxd evil",
-          "s": 12.75,
-          "t": 808,
-          "a": 0
-        },
-        {
-          "h": "u_1bkepv0",
-          "n": "Vivek",
-          "s": 11.5,
-          "t": 1200,
-          "a": 0
-        }
-      ]
-    },
-    "DSSSB MTS Official Paper 06 Held on 25_April_2026 1st Shift": {
-      "total": 11,
-      "top": [
-        {
-          "h": "u_1yjtv38",
-          "n": "Sajid",
-          "s": 162.75,
-          "t": 6024,
-          "a": 0
-        },
-        {
-          "h": "u_19wnw4v",
-          "n": "Akshay",
-          "s": 159.75,
-          "t": 6989,
-          "a": 0
-        },
-        {
-          "h": "u_gkgb90",
-          "n": "ABHAY",
-          "s": 157,
-          "t": 6899,
-          "a": 87
-        },
-        {
-          "h": "u_1tthz2q",
-          "n": "Badal",
-          "s": 141.5,
-          "t": 7184,
-          "a": 78
-        },
-        {
-          "h": "u_rz1mrw",
-          "n": "abc",
-          "s": 140,
-          "t": 7058,
-          "a": 82
-        },
-        {
-          "h": "u_1gdj5qg",
-          "n": "Akash",
-          "s": 126.25,
-          "t": 7150,
-          "a": 0
-        },
-        {
-          "h": "u_7zpmph",
-          "n": "Sheetal",
-          "s": 98,
-          "t": 7181,
-          "a": 75
-        },
-        {
-          "h": "u_1hu6c1v",
-          "n": "Sarita chaubey",
-          "s": 93.75,
-          "t": 6984,
-          "a": 63
-        },
-        {
-          "h": "u_lminl0",
-          "n": "Madhu",
-          "s": 84.5,
-          "t": 6812,
-          "a": 73
-        },
-        {
-          "h": "u_1mn5pjl",
-          "n": "Muskan",
-          "s": 65,
-          "t": 4980,
-          "a": 46
-        },
-        {
-          "h": "u_gjq3l",
-          "n": "lord",
-          "s": 2,
-          "t": 207,
-          "a": 0
-        }
-      ]
-    },
     "ASO PYQ FULL MOCK 06(ENG MED)": {
       "total": 1,
       "top": [
@@ -1807,7 +1577,7 @@
       ]
     },
     "Assistant Superintendent Reasoning": {
-      "total": 49,
+      "total": 50,
       "top": [
         {
           "h": "u_ph2fcp",
@@ -4591,6 +4361,102 @@
         }
       ]
     },
+    "Assistant Section Officer_arithmetical_and_numerical_ability": {
+      "total": 13,
+      "top": [
+        {
+          "h": "u_1yjtv38",
+          "n": "Sajid",
+          "s": 19,
+          "t": 835,
+          "a": 0
+        },
+        {
+          "h": "u_10o4urj",
+          "n": "Pankaj sharma",
+          "s": 19,
+          "t": 874,
+          "a": 0
+        },
+        {
+          "h": "u_1y5jvh4",
+          "n": "Karan",
+          "s": 19,
+          "t": 936,
+          "a": 100
+        },
+        {
+          "h": "u_g3a4qu",
+          "n": "Amit",
+          "s": 19,
+          "t": 1146,
+          "a": 100
+        },
+        {
+          "h": "u_ncf254",
+          "n": "Kirti singh",
+          "s": 18.75,
+          "t": 1091,
+          "a": 95
+        },
+        {
+          "h": "u_1keb0g1",
+          "n": "Himanshu",
+          "s": 18,
+          "t": 994,
+          "a": 100
+        },
+        {
+          "h": "u_fyug84",
+          "n": "Sagar Chaudhary",
+          "s": 17.75,
+          "t": 1066,
+          "a": 0
+        },
+        {
+          "h": "u_1cakn5m",
+          "n": "Shivani kataria",
+          "s": 16.75,
+          "t": 1200,
+          "a": 0
+        },
+        {
+          "h": "u_1b4mc9z",
+          "n": "Priya",
+          "s": 16,
+          "t": 1182,
+          "a": 100
+        },
+        {
+          "h": "u_e8wj6e",
+          "n": "Anju",
+          "s": 15.75,
+          "t": 1200,
+          "a": 0
+        },
+        {
+          "h": "u_14dt1w5",
+          "n": "Neeraj kumar mishra",
+          "s": 11.5,
+          "t": 1090,
+          "a": 68
+        },
+        {
+          "h": "u_aysuin",
+          "n": "Himanshi",
+          "s": 2.5,
+          "t": 280,
+          "a": 30
+        },
+        {
+          "h": "u_tqbers",
+          "n": "Nikhil",
+          "s": 2,
+          "t": 1181,
+          "a": 33
+        }
+      ]
+    },
     "Court Attendant Full Mock 05_general_awareness1": {
       "total": 7,
       "top": [
@@ -6858,6 +6724,88 @@
         }
       ]
     },
+    "DSSSB MTS Official Paper 06 Held on 25_April_2026 1st Shift": {
+      "total": 11,
+      "top": [
+        {
+          "h": "u_1yjtv38",
+          "n": "Sajid",
+          "s": 162.75,
+          "t": 6024,
+          "a": 0
+        },
+        {
+          "h": "u_19wnw4v",
+          "n": "Akshay",
+          "s": 159.75,
+          "t": 6989,
+          "a": 0
+        },
+        {
+          "h": "u_gkgb90",
+          "n": "ABHAY",
+          "s": 157,
+          "t": 6899,
+          "a": 87
+        },
+        {
+          "h": "u_1tthz2q",
+          "n": "Badal",
+          "s": 141.5,
+          "t": 7184,
+          "a": 78
+        },
+        {
+          "h": "u_rz1mrw",
+          "n": "abc",
+          "s": 140,
+          "t": 7058,
+          "a": 82
+        },
+        {
+          "h": "u_1gdj5qg",
+          "n": "Akash",
+          "s": 126.25,
+          "t": 7150,
+          "a": 0
+        },
+        {
+          "h": "u_7zpmph",
+          "n": "Sheetal",
+          "s": 98,
+          "t": 7181,
+          "a": 75
+        },
+        {
+          "h": "u_1hu6c1v",
+          "n": "Sarita chaubey",
+          "s": 93.75,
+          "t": 6984,
+          "a": 63
+        },
+        {
+          "h": "u_lminl0",
+          "n": "Madhu",
+          "s": 84.5,
+          "t": 6812,
+          "a": 73
+        },
+        {
+          "h": "u_1mn5pjl",
+          "n": "Muskan",
+          "s": 65,
+          "t": 4980,
+          "a": 46
+        },
+        {
+          "h": "u_gjq3l",
+          "n": "lord",
+          "s": 2,
+          "t": 207,
+          "a": 0
+        }
+      ]
+    },
     "Assistant Superintendent Full Mock 08": {
       "total": 394,
       "top": [
@@ -7614,6 +7562,32 @@
           "s": 1.25,
           "t": 484,
           "a": 27
+        }
+      ]
+    },
+    "ASO PYQ FULL MOCK 02(ENG MED)_arithmetical_and_numerical_ability1": {
+      "total": 3,
+      "top": [
+        {
+          "h": "u_g3a4qu",
+          "n": "Amit",
+          "s": 20,
+          "t": 832,
+          "a": 100
+        },
+        {
+          "h": "u_1wdh071",
+          "n": "dxd evil",
+          "s": 12.75,
+          "t": 808,
+          "a": 0
+        },
+        {
+          "h": "u_1bkepv0",
+          "n": "Vivek",
+          "s": 11.5,
+          "t": 1200,
+          "a": 0
         }
       ]
     },
@@ -9350,7 +9324,7 @@
       ]
     },
     "warder 04": {
-      "total": 12,
+      "total": 13,
       "top": [
         {
           "h": "u_nhvmww",
@@ -9428,6 +9402,13 @@
           "s": -0.25,
           "t": 84,
           "a": 0
+        },
+        {
+          "h": "u_fm0akq",
+          "n": "AMIT KUMAR",
+          "s": -0.5,
+          "t": 114,
+          "a": 19
         },
         {
           "h": "u_1ws7fxy",
@@ -13649,6 +13630,18 @@
         }
       ]
     },
+    "ASO PYQ FULL MOCK 02(ENG MED)_test_of_english_language_and_comprehension1": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_vld85t",
+          "n": "रवीन सहवाग",
+          "s": 15,
+          "t": 623,
+          "a": 0
+        }
+      ]
+    },
     "Warder 13e": {
       "total": 1,
       "top": [
@@ -14127,7 +14120,7 @@
       ]
     },
     "DSSSB MTS Official Paper 13 Held on 27 Feb 2026 2nd Shift_test_of_hindi_language_and_comprehension1": {
-      "total": 7,
+      "total": 8,
       "top": [
         {
           "h": "u_y452xf",
@@ -14177,6 +14170,13 @@
           "s": 3.25,
           "t": 307,
           "a": 0
+        },
+        {
+          "h": "u_fm0akq",
+          "n": "AMIT KUMAR",
+          "s": 2.5,
+          "t": 60,
+          "a": 30
         }
       ]
     },
@@ -17509,7 +17509,7 @@
       ]
     },
     "Assistant Superintendent Official Paper 06_07_2026_ 3rd_Shift": {
-      "total": 14,
+      "total": 15,
       "top": [
         {
           "h": "u_1joxtba",
@@ -17601,6 +17601,13 @@
           "s": 0.75,
           "t": 46,
           "a": 50
+        },
+        {
+          "h": "u_kb689k",
+          "n": "AMIT KUMAR",
+          "s": 0.25,
+          "t": 102,
+          "a": 22
         },
         {
           "h": "u_vivy2m",
@@ -18633,6 +18640,18 @@
           "s": 2.5,
           "t": 45,
           "a": 40
+        }
+      ]
+    },
+    "custom_mock_1795805689774": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_vw74r5",
+          "n": "Amit Kumar",
+          "s": 0.25,
+          "t": 103,
+          "a": 22
         }
       ]
     }
