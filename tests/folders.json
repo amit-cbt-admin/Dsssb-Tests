@@ -313,6 +313,10 @@
     "order": 9,
     "subCategories": [
       {
+        "filterKey": "full_mock",
+        "name": "Full Mock"
+      },
+      {
         "filterKey": "arithmetical_and_numerical_ability",
         "name": "Arithmetical and Numerical Ability"
       },
