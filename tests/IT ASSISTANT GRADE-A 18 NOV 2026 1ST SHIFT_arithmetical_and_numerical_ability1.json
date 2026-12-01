@@ -1,0 +1,422 @@
+[
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Time & Distance",
+    "difficulty": "Medium",
+    "q_en": "Two trains, each 141 m long, are moving in the same direction at 31 m/s and 25 m/s. How long will it take for the faster train to overtake the slower train?",
+    "q_hi": "दो ट्रेनें, जिनमें से प्रत्येक की लंबाई 141 m है, एक ही दिशा में 31 m/s और 25 m/s की चाल से चल रही हैं। तेज चलने वाली ट्रेन द्वारा धीमी चलने वाली ट्रेन को ओवरटेक करने में कितना समय लगेगा?",
+    "op_en": [
+      "47 seconds",
+      "29 seconds",
+      "45 seconds",
+      "32 seconds"
+    ],
+    "op_hi": [
+      "47 सेकंड",
+      "29 सेकंड",
+      "45 सेकंड",
+      "32 सेकंड"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Relative speed (same direction) = 31 − 25 = 6 m/s<br>Distance to be covered = 141 + 141 = 282 m<br>Time = 282/6 = 47 seconds<br><br><b>Solution (HI):</b><br>सापेक्ष चाल (एक ही दिशा) = 31 − 25 = 6 m/s<br>तय की जाने वाली दूरी = 141 + 141 = 282 m<br>समय = 282/6 = 47 सेकंड"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Mensuration",
+    "difficulty": "Medium",
+    "q_en": "A conical tent has a base diameter of 10 m and a height of 12 m. What is the area of canvas required to cover the lateral surface of the tent? (Use π = 3.14)",
+    "q_hi": "एक शंक्वाकार तंबू के आधार का व्यास 10 m और ऊँचाई 12 m है। तंबू के पार्श्व पृष्ठ को ढकने के लिए कितने क्षेत्रफल के कैनवास की आवश्यकता होगी? (π = 3.14 लीजिए)",
+    "op_en": [
+      "204.1 m<sup>2</sup>",
+      "251.2 m<sup>2</sup>",
+      "157 m<sup>2</sup>",
+      "188.4 m<sup>2</sup>"
+    ],
+    "op_hi": [
+      "204.1 m<sup>2</sup>",
+      "251.2 m<sup>2</sup>",
+      "157 m<sup>2</sup>",
+      "188.4 m<sup>2</sup>"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>r = 10/2 = 5 m, h = 12 m<br>Slant height l = √(5<sup>2</sup> + 12<sup>2</sup>) = √169 = 13 m<br>Lateral surface area = πrl = 3.14 × 5 × 13 = 204.1 m<sup>2</sup><br><br><b>Solution (HI):</b><br>r = 10/2 = 5 m, h = 12 m<br>तिर्यक ऊँचाई l = √(5<sup>2</sup> + 12<sup>2</sup>) = √169 = 13 m<br>पार्श्व पृष्ठीय क्षेत्रफल = πrl = 3.14 × 5 × 13 = 204.1 m<sup>2</sup>"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Time & Distance",
+    "difficulty": "Medium",
+    "q_en": "Train S is 220 metres long, while Train T is 180 metres long. They are travelling in opposite directions and completely cross each other in 16 seconds. If Train T's speed is 36 km/h, what is the speed of Train S?",
+    "q_hi": "रेलगाड़ी S की लंबाई 220 मीटर है तथा रेलगाड़ी T की लंबाई 180 मीटर है। ये दोनों विपरीत दिशाओं में गतिमान हैं और एक-दूसरे को 16 सेकंड में पूर्णतः पार करती हैं। यदि रेलगाड़ी T की चाल 36 km/h है, तो रेलगाड़ी S की चाल ज्ञात कीजिए।",
+    "op_en": [
+      "126 km/h",
+      "54 km/h",
+      "13.5 km/h",
+      "39.6 km/h"
+    ],
+    "op_hi": [
+      "126 km/h",
+      "54 km/h",
+      "13.5 km/h",
+      "39.6 km/h"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Total distance = 220 + 180 = 400 m<br>Relative speed = 400/16 = 25 m/s = 25 × 18/5 = 90 km/h<br>In opposite directions, speeds add: S + 36 = 90<br>Speed of S = 54 km/h<br><br><b>Solution (HI):</b><br>कुल दूरी = 220 + 180 = 400 m<br>सापेक्ष चाल = 400/16 = 25 m/s = 25 × 18/5 = 90 km/h<br>विपरीत दिशा में चालें जुड़ती हैं: S + 36 = 90<br>S की चाल = 54 km/h"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Time & Work",
+    "difficulty": "Medium",
+    "q_en": "Nirbhay can do 1/5th of a piece of work in 13 days and Vismay can do 1/8th of the same work in 10 days. Find the number of days taken to complete the work if both work together. (Round off the answer to one decimal place.)",
+    "q_hi": "निर्भय एक कार्य का 1/5 हिस्सा 13 दिन में कर सकता है और विस्मय उसी कार्य का 1/8 हिस्सा 10 दिन में कर सकता है। यदि दोनों मिलकर कार्य करें तो कार्य पूरा करने में कितने दिन लगेंगे? (उत्तर को एक दशमलव स्थान तक पूर्णांकित करें।)",
+    "op_en": [
+      "33.9",
+      "37.4",
+      "35.3",
+      "35.9"
+    ],
+    "op_hi": [
+      "33.9",
+      "37.4",
+      "35.3",
+      "35.9"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Nirbhay alone: 13 × 5 = 65 days<br>Vismay alone: 10 × 8 = 80 days<br>Together = (65 × 80)/(65 + 80) = 5200/145 ≈ 35.86<br>≈ 35.9 days<br><br><b>Solution (HI):</b><br>निर्भय अकेले: 13 × 5 = 65 दिन<br>विस्मय अकेले: 10 × 8 = 80 दिन<br>दोनों मिलकर = (65 × 80)/(65 + 80) = 5200/145 ≈ 35.86<br>≈ 35.9 दिन"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Mensuration",
+    "difficulty": "Medium",
+    "q_en": "Find the volume of a cylinder whose radius is 8 cm and height is 25 cm.<br>(Use π = 3.14)",
+    "q_hi": "यदि किसी बेलन की त्रिज्या 8 cm और ऊँचाई 25 cm है, तो उसका आयतन ज्ञात कीजिए।<br>(π = 3.14 का उपयोग कीजिए)",
+    "op_en": [
+      "5158 cm<sup>3</sup>",
+      "5308 cm<sup>3</sup>",
+      "5216 cm<sup>3</sup>",
+      "5024 cm<sup>3</sup>"
+    ],
+    "op_hi": [
+      "5158 cm<sup>3</sup>",
+      "5308 cm<sup>3</sup>",
+      "5216 cm<sup>3</sup>",
+      "5024 cm<sup>3</sup>"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Volume of a cylinder = πr<sup>2</sup>h<br>= 3.14 × 8<sup>2</sup> × 25 = 3.14 × 64 × 25<br>= 3.14 × 1600 = 5024 cm<sup>3</sup><br>Answer: 5024 cm<sup>3</sup><br><br><b>Solution (HI):</b><br>बेलन का आयतन = πr<sup>2</sup>h<br>= 3.14 × 8<sup>2</sup> × 25 = 3.14 × 64 × 25<br>= 3.14 × 1600 = 5024 cm<sup>3</sup><br>उत्तर: 5024 cm<sup>3</sup>"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Mensuration",
+    "difficulty": "Medium",
+    "q_en": "A square sheet with side 48 cm has one semicircle cut and removed from each side, each with diameter equal to one-third of the side of the square. What is the perimeter of the resulting figure? (Take π = 3.14)",
+    "q_hi": "48 cm भुजा वाली एक वर्गाकार शीट की प्रत्येक भुजा से एक-एक अर्धवृत्त काटकर हटा दिया जाता है, जिनमें से प्रत्येक का व्यास वर्ग की भुजा के एक-तिहाई के बराबर है। परिणामी आकृति का परिमाप कितना है? (π = 3.14 लें)",
+    "op_en": [
+      "164.60 cm",
+      "192.20 cm",
+      "228.48 cm",
+      "128.45 cm"
+    ],
+    "op_hi": [
+      "164.60 cm",
+      "192.20 cm",
+      "228.48 cm",
+      "128.45 cm"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Diameter = 48/3 = 16 cm, so radius = 8 cm.<br>On each side, the remaining straight part = 48 − 16 = 32 cm.<br>Arc of each semicircle = πr = 3.14 × 8 = 25.12 cm.<br>Perimeter of each side = 32 + 25.12 = 57.12 cm.<br>Total perimeter = 4 × 57.12 = 228.48 cm.<br><br><b>Solution (HI):</b><br>व्यास = 48/3 = 16 cm, अतः त्रिज्या = 8 cm।<br>प्रत्येक भुजा पर बचा सीधा भाग = 48 − 16 = 32 cm।<br>प्रत्येक अर्धवृत्त का चाप = πr = 3.14 × 8 = 25.12 cm।<br>प्रत्येक भुजा का परिमाप = 32 + 25.12 = 57.12 cm।<br>कुल परिमाप = 4 × 57.12 = 228.48 cm।"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Mensuration",
+    "difficulty": "Medium",
+    "q_en": "A cube-shaped gift box has each of its sides measuring 7 cm. What is the total surface area (in cm<sup>2</sup>) that needs to be covered with gift paper?",
+    "q_hi": "घन के आकार के एक उपहार डिब्बे की प्रत्येक भुजा 7 cm है। उपहार कागज़ से ढके जाने वाले कुल पृष्ठीय क्षेत्रफल (cm<sup>2</sup> में) कितना है?",
+    "op_en": [
+      "49",
+      "294",
+      "84",
+      "196"
+    ],
+    "op_hi": [
+      "49",
+      "294",
+      "84",
+      "196"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Total surface area of a cube = 6a<sup>2</sup><br>= 6 × 7<sup>2</sup> = 6 × 49 = 294 cm<sup>2</sup><br><br><b>Solution (HI):</b><br>घन का संपूर्ण पृष्ठीय क्षेत्रफल = 6a<sup>2</sup><br>= 6 × 7<sup>2</sup> = 6 × 49 = 294 cm<sup>2</sup>"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Pipes and Cisterns",
+    "difficulty": "Medium",
+    "q_en": "Tap X can fill a tank in 12 hours and tap Y can fill it in 18 hours. If both taps are opened simultaneously, how long will it take to fill one-fourth of the tank?",
+    "q_hi": "नल X एक टंकी को 12 घंटे में भर सकता है और नल Y उसे 18 घंटे में भर सकता है। यदि दोनों नल एक साथ खोले जाते हैं, तो टंकी का एक-चौथाई भाग भरने में कितना समय लगेगा?",
+    "op_en": [
+      "1 hour 44 minutes",
+      "1 hour 52 minutes",
+      "1 hour 48 minutes",
+      "1 hour 56 minutes"
+    ],
+    "op_hi": [
+      "1 घंटा 44 मिनट",
+      "1 घंटा 52 मिनट",
+      "1 घंटा 48 मिनट",
+      "1 घंटा 56 मिनट"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Work per hour together = 1/12 + 1/18 = (3 + 2)/36 = 5/36<br>Time to fill the full tank = 36/5 = 7.2 hours<br>Time for 1/4 of the tank = 7.2/4 = 1.8 hours<br>= 1 hour + 0.8 × 60 min = 1 hour 48 minutes<br><br><b>Solution (HI):</b><br>दोनों का 1 घंटे का काम = 1/12 + 1/18 = (3 + 2)/36 = 5/36<br>पूरी टंकी भरने का समय = 36/5 = 7.2 घंटे<br>1/4 टंकी भरने का समय = 7.2/4 = 1.8 घंटे<br>= 1 घंटा + 0.8 × 60 मिनट = 1 घंटा 48 मिनट"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Mensuration",
+    "difficulty": "Medium",
+    "q_en": "A solid wooden cone of base radius 14 cm and height 48 cm is cut parallel to its base at exactly half of its vertical height, and the upper smaller cone is removed. What is the total cost to paint the entire surface of the remaining lower solid structure (frustum) at the rate of ₹5 per square cm? (Use π = 22/7)",
+    "q_hi": "14 cm की आधार त्रिज्या और 48 cm की ऊँचाई वाले लकड़ी के एक ठोस शंकु को, उसकी ऊर्ध्वाधर ऊँचाई के ठीक आधे हिस्से से उसके आधार के समानांतर काटा जाता है, और ऊपरी छोटे शंकु को हटा दिया जाता है। शेष निचले ठोस हिस्से (छिन्नक) के पूरे पृष्ठ को ₹5 प्रति वर्ग cm की दर से पेंट करने का कुल खर्च ज्ञात कीजिए। (π = 22/7 का उपयोग कीजिए)",
+    "op_en": [
+      "₹10,850",
+      "₹13,500",
+      "₹12,100",
+      "₹11,200"
+    ],
+    "op_hi": [
+      "₹10,850",
+      "₹13,500",
+      "₹12,100",
+      "₹11,200"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Slant height of the full cone = √(14<sup>2</sup> + 48<sup>2</sup>) = √2500 = 50 cm.<br>Cutting at half the height gives a small cone with r = 7 cm and l = 25 cm, so the frustum has R = 14, r = 7 and slant height 25 cm.<br>Curved surface = π(R + r)l = (22/7) × 21 × 25 = 1650 cm<sup>2</sup><br>Two circular faces = (22/7)(196 + 49) = 616 + 154 = 770 cm<sup>2</sup><br>Total surface area = 1650 + 770 = 2420 cm<sup>2</sup><br>Cost = 2420 × 5 = ₹12,100<br><br><b>Solution (HI):</b><br>पूरे शंकु की तिर्यक ऊँचाई = √(14<sup>2</sup> + 48<sup>2</sup>) = √2500 = 50 cm<br>आधी ऊँचाई पर काटने से छोटा शंकु बनता है, जिसकी r = 7 cm और l = 25 cm है। अतः छिन्नक में R = 14, r = 7 और तिर्यक ऊँचाई = 25 cm है।<br>वक्र पृष्ठ = π(R + r)l = (22/7) × 21 × 25 = 1650 cm<sup>2</sup><br>दोनों वृत्तीय सतहें = (22/7)(196 + 49) = 616 + 154 = 770 cm<sup>2</sup><br>कुल पृष्ठ = 1650 + 770 = 2420 cm<sup>2</sup><br>खर्च = 2420 × 5 = ₹12,100"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Medium",
+    "q_en": "What is the mean proportional of 507 and 3?",
+    "q_hi": "507 और 3 का मध्यानुपाती क्या है?",
+    "op_en": [
+      "39",
+      "36",
+      "37",
+      "38"
+    ],
+    "op_hi": [
+      "39",
+      "36",
+      "37",
+      "38"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Mean proportional of a and b = √(ab)<br>= √(507 × 3) = √1521 = 39<br><br><b>Solution (HI):</b><br>a और b का मध्यानुपाती = √(ab)<br>= √(507 × 3) = √1521 = 39"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Mensuration",
+    "difficulty": "Medium",
+    "q_en": "A solid hemispherical bowl has a radius of 6 cm. What is its volume in cubic centimetres?<br>(Take π = 22/7)",
+    "q_hi": "एक ठोस अर्धगोलाकार कटोरे की त्रिज्या 6 cm है। इसका आयतन (cm<sup>3</sup> में) कितना है?<br>(π = 22/7 लें)",
+    "op_en": [
+      "3168/7",
+      "2880/7",
+      "1584/7",
+      "2304/7"
+    ],
+    "op_hi": [
+      "3168/7",
+      "2880/7",
+      "1584/7",
+      "2304/7"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Volume of a hemisphere = (2/3)πr<sup>3</sup>.<br>= (2/3) × (22/7) × 6<sup>3</sup> = (2/3) × (22/7) × 216.<br>= 144 × 22/7 = 3168/7 cm<sup>3</sup>.<br>Answer: 3168/7.<br><br><b>Solution (HI):</b><br>अर्धगोले का आयतन = (2/3)πr<sup>3</sup>।<br>= (2/3) × (22/7) × 6<sup>3</sup> = (2/3) × (22/7) × 216।<br>= 144 × 22/7 = 3168/7 cm<sup>3</sup>।<br>उत्तर: 3168/7।"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Partnership",
+    "difficulty": "Medium",
+    "q_en": "Rachel and Rolex invest in a business in the ratio 4 : 3. At the end of the year, 5% of the total profit is donated to charity, and the remaining profit is distributed in proportion to their investments. If Rachel receives ₹9,500 as her share of the profit, find the ratio of the total profit to Rolex's profit.",
+    "q_hi": "रेचल और रोलेक्स 4 : 3 के अनुपात में एक व्यवसाय में निवेश करते हैं। वर्ष के अंत में, कुल लाभ का 5% दान में दिया जाता है, और शेष लाभ उनके निवेश के अनुपात में वितरित किया जाता है। यदि रेचल को अपने लाभ के हिस्से के रूप में ₹9,500 प्राप्त होते हैं, तो कुल लाभ और रोलेक्स के लाभ का अनुपात ज्ञात कीजिए।",
+    "op_en": [
+      "152 : 45",
+      "128 : 58",
+      "140 : 57",
+      "135 : 55"
+    ],
+    "op_hi": [
+      "152 : 45",
+      "128 : 58",
+      "140 : 57",
+      "135 : 55"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Let the total profit be P. The distributed profit is 0.95P.<br>Rachel's share = (4/7) × 0.95P = 9500, so 0.95P = 16625 and P = ₹17,500.<br>Rolex's share = (3/7) × 16625 = ₹7,125.<br>Ratio = 17500 : 7125 = 140 : 57 (dividing both by 125).<br><br><b>Solution (HI):</b><br>माना कुल लाभ = P है, तो बाँटा गया लाभ = 0.95P<br>रेचल का हिस्सा = (4/7) × 0.95P = 9500, अतः 0.95P = 16625 और P = ₹17,500<br>रोलेक्स का हिस्सा = (3/7) × 16625 = ₹7,125<br>अनुपात = 17500 : 7125 = 140 : 57 (दोनों को 125 से भाग देकर)"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Mensuration",
+    "difficulty": "Medium",
+    "q_en": "What is the surface area of a sphere whose radius is 12.25 cm? (Use π = 22/7)",
+    "q_hi": "उस गोले का पृष्ठीय क्षेत्रफल कितना है, जिसकी त्रिज्या 12.25 cm है? (π = 22/7 का प्रयोग कीजिए)",
+    "op_en": [
+      "1897.6 square cm",
+      "1876.2 square cm",
+      "1899.8 square cm",
+      "1886.5 square cm"
+    ],
+    "op_hi": [
+      "1897.6 वर्ग cm",
+      "1876.2 वर्ग cm",
+      "1899.8 वर्ग cm",
+      "1886.5 वर्ग cm"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Surface area of a sphere = 4πr²<br>r² = 12.25² = 150.0625<br>4 × (22/7) × 150.0625 = (88 × 150.0625)/7 = 13205.5/7 = 1886.5<br>Answer: 1886.5 square cm<br><br><b>Solution (HI):</b><br>गोले का पृष्ठीय क्षेत्रफल = 4πr²<br>r² = 12.25² = 150.0625<br>4 × (22/7) × 150.0625 = (88 × 150.0625)/7 = 13205.5/7 = 1886.5<br>उत्तर: 1886.5 वर्ग cm"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Speed, Time & Distance",
+    "difficulty": "Medium",
+    "q_en": "A bus travels 15% of the total distance at 20 km/h, 40% of the total distance at 40 km/h, and the remaining distance at 60 km/h. What is the average speed of the bus for the entire journey?",
+    "q_hi": "एक बस, कुल दूरी का 15% भाग 20 km/h की चाल से, कुल दूरी का 40% भाग 40 km/h की चाल से तथा शेष दूरी 60 km/h की चाल से तय करती है। संपूर्ण यात्रा के लिए बस की औसत चाल ज्ञात कीजिए।",
+    "op_en": [
+      "48 km/h",
+      "44 km/h",
+      "40 km/h",
+      "36 km/h"
+    ],
+    "op_hi": [
+      "48 km/h",
+      "44 km/h",
+      "40 km/h",
+      "36 km/h"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Let the total distance = 100 km. The remaining distance = 45 km.<br>Total time = 15/20 + 40/40 + 45/60 = 0.75 + 1 + 0.75 = 2.5 h<br>Average speed = Total distance ÷ Total time = 100/2.5 = 40 km/h<br>Answer: 40 km/h<br><br><b>Solution (HI):</b><br>माना कुल दूरी = 100 km है। तब शेष दूरी = 45 km होगी।<br>कुल समय = 15/20 + 40/40 + 45/60 = 0.75 + 1 + 0.75 = 2.5 घंटे<br>औसत चाल = कुल दूरी ÷ कुल समय = 100/2.5 = 40 km/h<br>उत्तर: 40 km/h"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Mensuration",
+    "difficulty": "Medium",
+    "q_en": "A metallic cone with a base radius of 5 cm and a height of 15 cm is melted and recast into small spheres, each of radius 3 cm. How many complete spheres can be formed?",
+    "q_hi": "आधार त्रिज्या 5 cm और ऊँचाई 15 cm वाले एक धात्विक शंकु को पिघलाकर 3 cm त्रिज्या वाले छोटे-छोटे गोलों में ढाला जाता है। कितने पूर्ण गोले बनाए जा सकते हैं?",
+    "op_en": [
+      "9",
+      "3",
+      "5",
+      "7"
+    ],
+    "op_hi": [
+      "9",
+      "3",
+      "5",
+      "7"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Volume of the cone = (1/3)π × 5² × 15 = 125π cm³<br>Volume of one sphere = (4/3)π × 3³ = 36π cm³<br>Number of spheres = 125π/36π ≈ 3.47<br>So 3 complete spheres can be formed.<br>Answer: 3<br><br><b>Solution (HI):</b><br>शंकु का आयतन = (1/3)π × 5² × 15 = 125π cm³<br>एक गोले का आयतन = (4/3)π × 3³ = 36π cm³<br>गोलों की संख्या = 125π/36π ≈ 3.47<br>अतः 3 पूर्ण गोले बनाए जा सकते हैं।<br>उत्तर: 3"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Mensuration",
+    "difficulty": "Medium",
+    "q_en": "A frustum of a cone has a lower radius of 9 cm, an upper radius of 6 cm, and a slant height of 8 cm. If the cost of covering it with a sheet at ₹10 per cm² is required, what is the cost to cover only the lateral (curved) surface? (Use π = 3.14)",
+    "q_hi": "एक शंकु के छिन्नक की निचली त्रिज्या 9 cm है, ऊपरी त्रिज्या 6 cm है और तिर्यक ऊँचाई 8 cm है। यदि इसे ₹10 प्रति cm² की दर से एक शीट से कवर करना हो, तो केवल इसके पार्श्व (वक्रित) पृष्ठ को कवर करने की लागत ज्ञात कीजिए। (π = 3.14 का उपयोग कीजिए)",
+    "op_en": [
+      "₹3,768",
+      "₹1,884",
+      "₹2,826",
+      "₹4,710"
+    ],
+    "op_hi": [
+      "₹3,768",
+      "₹1,884",
+      "₹2,826",
+      "₹4,710"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Curved surface area of a frustum = π(R + r)l<br>= 3.14 × (9 + 6) × 8 = 3.14 × 120 = 376.8 cm²<br>Cost = 376.8 × 10 = ₹3,768<br>Answer: ₹3,768<br><br><b>Solution (HI):</b><br>छिन्नक का वक्र पृष्ठीय क्षेत्रफल = π(R + r)l<br>= 3.14 × (9 + 6) × 8 = 3.14 × 120 = 376.8 cm²<br>लागत = 376.8 × 10 = ₹3,768<br>उत्तर: ₹3,768"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Mensuration",
+    "difficulty": "Medium",
+    "q_en": "A triangle has a base of 30 cm. When its height is increased by 4 cm, the area becomes 210 cm<sup>2</sup>. What is the original height?",
+    "q_hi": "एक त्रिभुज का आधार 30 cm है। जब इसकी ऊँचाई में 4 cm की वृद्धि की जाती है, तो इसका क्षेत्रफल 210 cm<sup>2</sup> हो जाता है। इसकी मूल ऊँचाई ज्ञात कीजिए।",
+    "op_en": [
+      "14 cm",
+      "7 cm",
+      "10 cm",
+      "12 cm"
+    ],
+    "op_hi": [
+      "14 cm",
+      "7 cm",
+      "10 cm",
+      "12 cm"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Let the original height = h cm.<br>(1/2) × 30 × (h + 4) = 210<br>15(h + 4) = 210, so h + 4 = 14<br>h = 10 cm<br>Answer: 10 cm<br><br><b>Solution (HI):</b><br>माना मूल ऊँचाई = h cm है।<br>(1/2) × 30 × (h + 4) = 210<br>15(h + 4) = 210, अतः h + 4 = 14<br>h = 10 cm<br>उत्तर: 10 cm"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Partnership",
+    "difficulty": "Medium",
+    "q_en": "A and B started a partnership business by investing amounts in the ratio of 4 : 7. C joined them after six months with an amount equal to B's investment. In what ratio should the profit at the end of one year be distributed among A, B, and C?",
+    "q_hi": "A और B ने 4 : 7 के अनुपात में पूँजी निवेश करके एक साझेदारी व्यवसाय शुरू किया। छह महीने बाद C, B के निवेश के बराबर धनराशि के साथ उनके साथ शामिल हो गया। एक वर्ष के अंत में लाभ को A, B और C के बीच किस अनुपात में वितरित किया जाना चाहिए?",
+    "op_en": [
+      "8 : 14 : 7",
+      "10 : 17 : 9",
+      "13 : 19 : 5",
+      "9 : 15 : 8"
+    ],
+    "op_hi": [
+      "8 : 14 : 7",
+      "10 : 17 : 9",
+      "13 : 19 : 5",
+      "9 : 15 : 8"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Profit is shared in the ratio of capital × time.<br>A = 4 × 12 = 48<br>B = 7 × 12 = 84<br>C = 7 × 6 = 42<br>48 : 84 : 42 = 8 : 14 : 7 (dividing each by 6)<br>Answer: 8 : 14 : 7<br><br><b>Solution (HI):</b><br>लाभ का बँटवारा पूँजी × समय के अनुपात में होता है।<br>A = 4 × 12 = 48<br>B = 7 × 12 = 84<br>C = 7 × 6 = 42<br>48 : 84 : 42 = 8 : 14 : 7 (प्रत्येक को 6 से भाग देने पर)<br>उत्तर: 8 : 14 : 7"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Speed, Time & Distance",
+    "difficulty": "Medium",
+    "q_en": "A car travels 120 km at a speed of 60 km/h and then travels another 270 km at a speed of 90 km/h. What is the average speed of the car for the entire journey?",
+    "q_hi": "एक कार 120 km की दूरी 60 km/h की चाल से, और फिर अन्य 270 km की दूरी 90 km/h की चाल से तय करती है। संपूर्ण यात्रा के दौरान कार की औसत चाल ज्ञात कीजिए।",
+    "op_en": [
+      "74 km/h",
+      "76 km/h",
+      "77 km/h",
+      "78 km/h"
+    ],
+    "op_hi": [
+      "74 km/h",
+      "76 km/h",
+      "77 km/h",
+      "78 km/h"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Time for the first part = 120/60 = 2 h<br>Time for the second part = 270/90 = 3 h<br>Total distance = 390 km and total time = 5 h<br>Average speed = 390/5 = 78 km/h<br>Answer: 78 km/h<br><br><b>Solution (HI):</b><br>पहले भाग का समय = 120/60 = 2 घंटे<br>दूसरे भाग का समय = 270/90 = 3 घंटे<br>कुल दूरी = 390 km और कुल समय = 5 घंटे<br>औसत चाल = 390/5 = 78 km/h<br>उत्तर: 78 km/h"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability1",
+    "topic": "Ratio & Proportion",
+    "difficulty": "Medium",
+    "q_en": "Four positive numbers are in the ratio 2 : 3 : 5 : 6. If the sum of the squares of the smallest and largest numbers is 360, then find the largest number.",
+    "q_hi": "चार धनात्मक संख्याओं का अनुपात 2 : 3 : 5 : 6 है। यदि सबसे छोटी संख्या के वर्ग और सबसे बड़ी संख्या के वर्ग का योगफल 360 है, तो सबसे बड़ी संख्या ज्ञात कीजिए।",
+    "op_en": [
+      "18",
+      "30",
+      "24",
+      "12"
+    ],
+    "op_hi": [
+      "18",
+      "30",
+      "24",
+      "12"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Let the numbers be 2k, 3k, 5k and 6k.<br>(2k)² + (6k)² = 360<br>4k² + 36k² = 40k² = 360, so k² = 9 and k = 3<br>Largest number = 6 × 3 = 18<br>Answer: 18<br><br><b>Solution (HI):</b><br>माना संख्याएँ 2k, 3k, 5k और 6k हैं।<br>(2k)² + (6k)² = 360<br>4k² + 36k² = 40k² = 360, अतः k² = 9 और k = 3<br>सबसे बड़ी संख्या = 6 × 3 = 18<br>उत्तर: 18"
+  }
+]
