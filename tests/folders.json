@@ -304,6 +304,36 @@
     "name": "HINDI SECTIONAL PYQs 2026",
     "order": 7
   },
+  "folder_IT ASSISTANT GRADE-A": {
+    "board": "DSSSB",
+    "colorClass": "f-blue",
+    "examKey": "IT ASSISTANT GRADE-A",
+    "icon": "🏛️",
+    "name": "IT ASSISTANT GRADE-A",
+    "order": 9,
+    "subCategories": [
+      {
+        "filterKey": "arithmetical_and_numerical_ability",
+        "name": "Arithmetical and Numerical Ability"
+      },
+      {
+        "filterKey": "general_intelligence_and_reasoning_ability",
+        "name": "General Intelligence and Reasoning Ability"
+      },
+      {
+        "filterKey": "general_awareness",
+        "name": "General Awareness"
+      },
+      {
+        "filterKey": "english_language_and_comprehension",
+        "name": "English Language and Comprehension"
+      },
+      {
+        "filterKey": "hindi_language_and_comprehension",
+        "name": "Hindi Language and Comprehension"
+      }
+    ]
+  },
   "folder_PGT": {
     "board": "DSSSB",
     "colorClass": "f-blue",
