@@ -1,0 +1,422 @@
+[
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Grammar",
+    "difficulty": "Medium",
+    "q_en": "Choose the passive form for the given sentence:<br>The committee is going to announce the results at the end of the meeting.",
+    "q_hi": "Choose the passive form for the given sentence:<br>The committee is going to announce the results at the end of the meeting.",
+    "op_en": [
+      "The results will be announced by the committee at the end of the meeting.",
+      "The results are being announced by the committee at the end of the meeting.",
+      "The results are going to be announced by the committee at the end of the meeting.",
+      "The results were going to be announced by the committee at the end of the meeting."
+    ],
+    "op_hi": [
+      "The results will be announced by the committee at the end of the meeting.",
+      "The results are being announced by the committee at the end of the meeting.",
+      "The results are going to be announced by the committee at the end of the meeting.",
+      "The results were going to be announced by the committee at the end of the meeting."
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>The passive of 'is/are going to + V1' is 'is/are going to be + V3'.<br>The object 'the results' is plural, so it takes 'are going to be announced'.<br>Answer: The results are going to be announced by the committee at the end of the meeting.<br><br><b>Solution (HI):</b><br>The passive of 'is/are going to + V1' is 'is/are going to be + V3'.<br>The object 'the results' is plural, so it takes 'are going to be announced'.<br>Answer: The results are going to be announced by the committee at the end of the meeting."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Vocabulary",
+    "difficulty": "Medium",
+    "q_en": "Select the wrongly spelt word from the following options.",
+    "q_hi": "Select the wrongly spelt word from the following options.",
+    "op_en": [
+      "Magnanimous",
+      "Parapharnelia",
+      "Idiosyncrasy",
+      "Epitome"
+    ],
+    "op_hi": [
+      "Magnanimous",
+      "Parapharnelia",
+      "Idiosyncrasy",
+      "Epitome"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>The correct spelling is 'Paraphernalia', which means miscellaneous items or equipment associated with a particular activity.<br>Magnanimous (generous), Idiosyncrasy (a peculiar habit) and Epitome (a perfect example) are all spelt correctly.<br><br><b>Solution (HI):</b><br>The correct spelling is 'Paraphernalia', which means miscellaneous items or equipment associated with a particular activity.<br>Magnanimous (generous), Idiosyncrasy (a peculiar habit) and Epitome (a perfect example) are all spelt correctly."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Vocabulary",
+    "difficulty": "Medium",
+    "q_en": "In the given sentence, identify the misspelt word from the options.<br>The artist's latest sculpture is a testament to her ingenuity, successfully mannoeuvering complex forms into a cohesive whole.",
+    "q_hi": "In the given sentence, identify the misspelt word from the options.<br>The artist's latest sculpture is a testament to her ingenuity, successfully mannoeuvering complex forms into a cohesive whole.",
+    "op_en": [
+      "testament",
+      "ingenuity",
+      "cohesive",
+      "mannoeuvering"
+    ],
+    "op_hi": [
+      "testament",
+      "ingenuity",
+      "cohesive",
+      "mannoeuvering"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>The correct spelling is 'manoeuvring' (British) or 'maneuvering' (American), with a single 'n'. It means skilfully moving or guiding something.<br>Testament, ingenuity and cohesive are spelt correctly.<br><br><b>Solution (HI):</b><br>The correct spelling is 'manoeuvring' (British) or 'maneuvering' (American), with a single 'n'. It means skilfully moving or guiding something.<br>Testament, ingenuity and cohesive are spelt correctly."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Vocabulary",
+    "difficulty": "Medium",
+    "q_en": "In the following sentence, one segment uses a literal expression. Choose the option that best replaces the underlined part with the appropriate option.<br>She finally confronted her father and <b>spoke honestly without hiding anything</b> about her past.",
+    "q_hi": "In the following sentence, one segment uses a literal expression. Choose the option that best replaces the underlined part with the appropriate option.<br>She finally confronted her father and <b>spoke honestly without hiding anything</b> about her past.",
+    "op_en": [
+      "broke the ice",
+      "hit below the belt",
+      "spilled the beans",
+      "made ends meet"
+    ],
+    "op_hi": [
+      "broke the ice",
+      "hit below the belt",
+      "spilled the beans",
+      "made ends meet"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>'Spill the beans' means to reveal secret or hidden information. It fits 'spoke honestly without hiding anything'.<br>Break the ice = ease tension at the start of a meeting or conversation.<br>Hit below the belt = act unfairly.<br>Make ends meet = manage with limited money.<br>Correct: She finally confronted her father and spilled the beans about her past.<br><br><b>Solution (HI):</b><br>'Spill the beans' means to reveal secret or hidden information. It fits 'spoke honestly without hiding anything'.<br>Break the ice = ease tension at the start of a meeting or conversation.<br>Hit below the belt = act unfairly.<br>Make ends meet = manage with limited money.<br>Correct: She finally confronted her father and spilled the beans about her past."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Grammar",
+    "difficulty": "Medium",
+    "q_en": "Select the correct active voice of the given sentence.<br>Sentence: The elegant mansion was constructed by skilled artisans.",
+    "q_hi": "Select the correct active voice of the given sentence.<br>Sentence: The elegant mansion was constructed by skilled artisans.",
+    "op_en": [
+      "Skilled artisans were constructing the elegant mansion.",
+      "Skilled artisans constructed the elegant mansion.",
+      "The elegant mansion constructs skilled artisans.",
+      "The elegant mansion has been constructed by skilled artisans."
+    ],
+    "op_hi": [
+      "Skilled artisans were constructing the elegant mansion.",
+      "Skilled artisans constructed the elegant mansion.",
+      "The elegant mansion constructs skilled artisans.",
+      "The elegant mansion has been constructed by skilled artisans."
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>The passive form 'was + V3' (was constructed) is in the simple past. Its active form is Subject + V2 + Object.<br>The agent 'skilled artisans' becomes the subject, and 'the elegant mansion' becomes the object.<br>Active: Skilled artisans constructed the elegant mansion.<br>Option 1 changes the tense to past continuous. Option 3 reverses the meaning. Option 4 is still in the passive voice.<br><br><b>Solution (HI):</b><br>The passive form 'was + V3' (was constructed) is in the simple past. Its active form is Subject + V2 + Object.<br>The agent 'skilled artisans' becomes the subject, and 'the elegant mansion' becomes the object.<br>Active: Skilled artisans constructed the elegant mansion.<br>Option 1 changes the tense to past continuous. Option 3 reverses the meaning. Option 4 is still in the passive voice."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "q_en": "<b>Read the passage and answer the questions that follow:</b><br><br>Time is the most precious resource a person possesses. Unlike money or possessions, once time is lost, it can never be regained. Every second that passes is gone forever, making time management one of the most valuable skills a person can develop. Great thinkers, leaders, and inventors have often credited their success not to genius alone, but to their disciplined use of time.<br><br>In today’s fast-paced world, distractions are everywhere—social media, entertainment, and endless notifications compete for attention. Many people realize too late that they have wasted hours on activities that bring little real satisfaction or growth. To use time wisely means to balance responsibilities with relaxation, to plan ahead, and to focus on meaningful goals.<br><br>Those who value time treat each day as an opportunity to learn, grow, and contribute to society. They understand that success is not achieved overnight, but through the steady investment of time in purposeful actions. Managing time well is not merely a practical habit—it is a reflection of respect for life itself.<br><br>What is the most suitable title for this passage?",
+    "q_hi": "<b>Read the passage and answer the questions that follow:</b><br><br>Time is the most precious resource a person possesses. Unlike money or possessions, once time is lost, it can never be regained. Every second that passes is gone forever, making time management one of the most valuable skills a person can develop. Great thinkers, leaders, and inventors have often credited their success not to genius alone, but to their disciplined use of time.<br><br>In today’s fast-paced world, distractions are everywhere—social media, entertainment, and endless notifications compete for attention. Many people realize too late that they have wasted hours on activities that bring little real satisfaction or growth. To use time wisely means to balance responsibilities with relaxation, to plan ahead, and to focus on meaningful goals.<br><br>Those who value time treat each day as an opportunity to learn, grow, and contribute to society. They understand that success is not achieved overnight, but through the steady investment of time in purposeful actions. Managing time well is not merely a practical habit—it is a reflection of respect for life itself.<br><br>What is the most suitable title for this passage?",
+    "op_en": [
+      "The Value of Time",
+      "Secrets of Wealth",
+      "Life and Luck",
+      "Power and Ambition"
+    ],
+    "op_hi": [
+      "The Value of Time",
+      "Secrets of Wealth",
+      "Life and Luck",
+      "Power and Ambition"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>The passage opens with 'Time is the most precious resource a person possesses'. It then discusses wasting time and managing it wisely.<br>It ends by calling time management 'a reflection of respect for life itself'.<br>The whole passage is about the worth of time, so 'The Value of Time' is the best title.<br>Wealth, luck and ambition are not the focus.<br><br><b>Solution (HI):</b><br>The passage opens with 'Time is the most precious resource a person possesses'. It then discusses wasting time and managing it wisely.<br>It ends by calling time management 'a reflection of respect for life itself'.<br>The whole passage is about the worth of time, so 'The Value of Time' is the best title.<br>Wealth, luck and ambition are not the focus."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "q_en": "<b>Read the passage and answer the questions that follow:</b><br><br>Time is the most precious resource a person possesses. Unlike money or possessions, once time is lost, it can never be regained. Every second that passes is gone forever, making time management one of the most valuable skills a person can develop. Great thinkers, leaders, and inventors have often credited their success not to genius alone, but to their disciplined use of time.<br><br>In today’s fast-paced world, distractions are everywhere—social media, entertainment, and endless notifications compete for attention. Many people realize too late that they have wasted hours on activities that bring little real satisfaction or growth. To use time wisely means to balance responsibilities with relaxation, to plan ahead, and to focus on meaningful goals.<br><br>Those who value time treat each day as an opportunity to learn, grow, and contribute to society. They understand that success is not achieved overnight, but through the steady investment of time in purposeful actions. Managing time well is not merely a practical habit—it is a reflection of respect for life itself.<br><br>What is the central theme of the passage?",
+    "q_hi": "<b>Read the passage and answer the questions that follow:</b><br><br>Time is the most precious resource a person possesses. Unlike money or possessions, once time is lost, it can never be regained. Every second that passes is gone forever, making time management one of the most valuable skills a person can develop. Great thinkers, leaders, and inventors have often credited their success not to genius alone, but to their disciplined use of time.<br><br>In today’s fast-paced world, distractions are everywhere—social media, entertainment, and endless notifications compete for attention. Many people realize too late that they have wasted hours on activities that bring little real satisfaction or growth. To use time wisely means to balance responsibilities with relaxation, to plan ahead, and to focus on meaningful goals.<br><br>Those who value time treat each day as an opportunity to learn, grow, and contribute to society. They understand that success is not achieved overnight, but through the steady investment of time in purposeful actions. Managing time well is not merely a practical habit—it is a reflection of respect for life itself.<br><br>What is the central theme of the passage?",
+    "op_en": [
+      "Wealth is more important than time.",
+      "Time is an irreplaceable resource that should be used wisely.",
+      "Entertainment should be our priority.",
+      "Everyone wastes time equally."
+    ],
+    "op_hi": [
+      "Wealth is more important than time.",
+      "Time is an irreplaceable resource that should be used wisely.",
+      "Entertainment should be our priority.",
+      "Everyone wastes time equally."
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>The passage says that 'once time is lost, it can never be regained', which shows time is irreplaceable.<br>It also says 'To use time wisely means to balance responsibilities with relaxation…'.<br>Together these give the central theme: time is an irreplaceable resource that should be used wisely.<br>The other options contradict the passage or are not mentioned in it.<br><br><b>Solution (HI):</b><br>The passage says that 'once time is lost, it can never be regained', which shows time is irreplaceable.<br>It also says 'To use time wisely means to balance responsibilities with relaxation…'.<br>Together these give the central theme: time is an irreplaceable resource that should be used wisely.<br>The other options contradict the passage or are not mentioned in it."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "q_en": "<b>Read the passage and answer the questions that follow:</b><br><br>Time is the most precious resource a person possesses. Unlike money or possessions, once time is lost, it can never be regained. Every second that passes is gone forever, making time management one of the most valuable skills a person can develop. Great thinkers, leaders, and inventors have often credited their success not to genius alone, but to their disciplined use of time.<br><br>In today’s fast-paced world, distractions are everywhere—social media, entertainment, and endless notifications compete for attention. Many people realize too late that they have wasted hours on activities that bring little real satisfaction or growth. To use time wisely means to balance responsibilities with relaxation, to plan ahead, and to focus on meaningful goals.<br><br>Those who value time treat each day as an opportunity to learn, grow, and contribute to society. They understand that success is not achieved overnight, but through the steady investment of time in purposeful actions. Managing time well is not merely a practical habit—it is a reflection of respect for life itself.<br><br>Which of the following is a fact mentioned in the passage?",
+    "q_hi": "<b>Read the passage and answer the questions that follow:</b><br><br>Time is the most precious resource a person possesses. Unlike money or possessions, once time is lost, it can never be regained. Every second that passes is gone forever, making time management one of the most valuable skills a person can develop. Great thinkers, leaders, and inventors have often credited their success not to genius alone, but to their disciplined use of time.<br><br>In today’s fast-paced world, distractions are everywhere—social media, entertainment, and endless notifications compete for attention. Many people realize too late that they have wasted hours on activities that bring little real satisfaction or growth. To use time wisely means to balance responsibilities with relaxation, to plan ahead, and to focus on meaningful goals.<br><br>Those who value time treat each day as an opportunity to learn, grow, and contribute to society. They understand that success is not achieved overnight, but through the steady investment of time in purposeful actions. Managing time well is not merely a practical habit—it is a reflection of respect for life itself.<br><br>Which of the following is a fact mentioned in the passage?",
+    "op_en": [
+      "Planning is unnecessary for success.",
+      "Time, once lost, can never be regained.",
+      "All people use time wisely.",
+      "Entertainment always leads to happiness."
+    ],
+    "op_hi": [
+      "Planning is unnecessary for success.",
+      "Time, once lost, can never be regained.",
+      "All people use time wisely.",
+      "Entertainment always leads to happiness."
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>The first paragraph directly states: 'Unlike money or possessions, once time is lost, it can never be regained.'<br>The other options are contradicted by the passage:<br>• It recommends planning ahead.<br>• It says many people waste hours.<br>• It describes entertainment as a distraction.<br><br><b>Solution (HI):</b><br>The first paragraph directly states: 'Unlike money or possessions, once time is lost, it can never be regained.'<br>The other options are contradicted by the passage:<br>• It recommends planning ahead.<br>• It says many people waste hours.<br>• It describes entertainment as a distraction."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "q_en": "<b>Read the passage and answer the questions that follow:</b><br><br>Time is the most precious resource a person possesses. Unlike money or possessions, once time is lost, it can never be regained. Every second that passes is gone forever, making time management one of the most valuable skills a person can develop. Great thinkers, leaders, and inventors have often credited their success not to genius alone, but to their disciplined use of time.<br><br>In today’s fast-paced world, distractions are everywhere—social media, entertainment, and endless notifications compete for attention. Many people realize too late that they have wasted hours on activities that bring little real satisfaction or growth. To use time wisely means to balance responsibilities with relaxation, to plan ahead, and to focus on meaningful goals.<br><br>Those who value time treat each day as an opportunity to learn, grow, and contribute to society. They understand that success is not achieved overnight, but through the steady investment of time in purposeful actions. Managing time well is not merely a practical habit—it is a reflection of respect for life itself.<br><br>What is the tone of the passage?",
+    "q_hi": "<b>Read the passage and answer the questions that follow:</b><br><br>Time is the most precious resource a person possesses. Unlike money or possessions, once time is lost, it can never be regained. Every second that passes is gone forever, making time management one of the most valuable skills a person can develop. Great thinkers, leaders, and inventors have often credited their success not to genius alone, but to their disciplined use of time.<br><br>In today’s fast-paced world, distractions are everywhere—social media, entertainment, and endless notifications compete for attention. Many people realize too late that they have wasted hours on activities that bring little real satisfaction or growth. To use time wisely means to balance responsibilities with relaxation, to plan ahead, and to focus on meaningful goals.<br><br>Those who value time treat each day as an opportunity to learn, grow, and contribute to society. They understand that success is not achieved overnight, but through the steady investment of time in purposeful actions. Managing time well is not merely a practical habit—it is a reflection of respect for life itself.<br><br>What is the tone of the passage?",
+    "op_en": [
+      "Humorous and casual",
+      "Angry and critical",
+      "Reflective and motivational",
+      "Pessimistic and hopeless"
+    ],
+    "op_hi": [
+      "Humorous and casual",
+      "Angry and critical",
+      "Reflective and motivational",
+      "Pessimistic and hopeless"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>The passage reflects thoughtfully on the nature of time. It also encourages readers to use time purposefully.<br>Lines such as 'treat each day as an opportunity to learn, grow, and contribute' show this encouraging intent.<br>Its closing line on 'respect for life itself' adds a reflective note.<br>So the tone is reflective and motivational, not humorous, angry or hopeless.<br><br><b>Solution (HI):</b><br>The passage reflects thoughtfully on the nature of time. It also encourages readers to use time purposefully.<br>Lines such as 'treat each day as an opportunity to learn, grow, and contribute' show this encouraging intent.<br>Its closing line on 'respect for life itself' adds a reflective note.<br>So the tone is reflective and motivational, not humorous, angry or hopeless."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "q_en": "<b>Read the passage and answer the questions that follow:</b><br><br>Time is the most precious resource a person possesses. Unlike money or possessions, once time is lost, it can never be regained. Every second that passes is gone forever, making time management one of the most valuable skills a person can develop. Great thinkers, leaders, and inventors have often credited their success not to genius alone, but to their disciplined use of time.<br><br>In today’s fast-paced world, distractions are everywhere—social media, entertainment, and endless notifications compete for attention. Many people realize too late that they have wasted hours on activities that bring little real satisfaction or growth. To use time wisely means to balance responsibilities with relaxation, to plan ahead, and to focus on meaningful goals.<br><br>Those who value time treat each day as an opportunity to learn, grow, and contribute to society. They understand that success is not achieved overnight, but through the steady investment of time in purposeful actions. Managing time well is not merely a practical habit—it is a reflection of respect for life itself.<br><br>Which best describes the structure of the passage?",
+    "q_hi": "<b>Read the passage and answer the questions that follow:</b><br><br>Time is the most precious resource a person possesses. Unlike money or possessions, once time is lost, it can never be regained. Every second that passes is gone forever, making time management one of the most valuable skills a person can develop. Great thinkers, leaders, and inventors have often credited their success not to genius alone, but to their disciplined use of time.<br><br>In today’s fast-paced world, distractions are everywhere—social media, entertainment, and endless notifications compete for attention. Many people realize too late that they have wasted hours on activities that bring little real satisfaction or growth. To use time wisely means to balance responsibilities with relaxation, to plan ahead, and to focus on meaningful goals.<br><br>Those who value time treat each day as an opportunity to learn, grow, and contribute to society. They understand that success is not achieved overnight, but through the steady investment of time in purposeful actions. Managing time well is not merely a practical habit—it is a reflection of respect for life itself.<br><br>Which best describes the structure of the passage?",
+    "op_en": [
+      "It lists historical facts.",
+      "It argues against time management.",
+      "It narrates a personal story about time management and success.",
+      "It defines a concept, discusses its challenges, and ends with a moral conclusion."
+    ],
+    "op_hi": [
+      "It lists historical facts.",
+      "It argues against time management.",
+      "It narrates a personal story about time management and success.",
+      "It defines a concept, discusses its challenges, and ends with a moral conclusion."
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Paragraph 1 defines time as a precious resource and introduces time management.<br>Paragraph 2 discusses challenges, such as distractions from social media and notifications.<br>Paragraph 3 ends with a moral conclusion: managing time is 'a reflection of respect for life itself'.<br>This matches option 4. The passage contains no personal story and no list of historical facts.<br><br><b>Solution (HI):</b><br>Paragraph 1 defines time as a precious resource and introduces time management.<br>Paragraph 2 discusses challenges, such as distractions from social media and notifications.<br>Paragraph 3 ends with a moral conclusion: managing time is 'a reflection of respect for life itself'.<br>This matches option 4. The passage contains no personal story and no list of historical facts."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "q_en": "<b>Read the passage and answer the questions that follow:</b><br><br>Over the past few decades, education has undergone a remarkable transformation. Once confined to classrooms with chalkboards and printed textbooks, learning has now expanded into digital spaces accessible to anyone with an internet connection. Online platforms, virtual classrooms, and interactive tools have redefined how students acquire knowledge. Education is no longer limited by geography or age—it has become a lifelong pursuit open to all.<br><br>However, this evolution also brings challenges. The abundance of online information can overwhelm learners, and not all sources are reliable. The absence of face-to-face interaction may sometimes reduce emotional connection between teachers and students. Yet, when technology is used wisely, it enhances creativity, collaboration, and access to global perspectives.<br><br>True education today is not just about memorizing facts but about developing critical thinking, adaptability, and empathy. As the world continues to change, so must our understanding of what it means to be educated. The classrooms of tomorrow may look different, but their purpose—to enlighten minds and build better societies—remains timeless.<br><br>What is the most suitable title for this passage?",
+    "q_hi": "<b>Read the passage and answer the questions that follow:</b><br><br>Over the past few decades, education has undergone a remarkable transformation. Once confined to classrooms with chalkboards and printed textbooks, learning has now expanded into digital spaces accessible to anyone with an internet connection. Online platforms, virtual classrooms, and interactive tools have redefined how students acquire knowledge. Education is no longer limited by geography or age—it has become a lifelong pursuit open to all.<br><br>However, this evolution also brings challenges. The abundance of online information can overwhelm learners, and not all sources are reliable. The absence of face-to-face interaction may sometimes reduce emotional connection between teachers and students. Yet, when technology is used wisely, it enhances creativity, collaboration, and access to global perspectives.<br><br>True education today is not just about memorizing facts but about developing critical thinking, adaptability, and empathy. As the world continues to change, so must our understanding of what it means to be educated. The classrooms of tomorrow may look different, but their purpose—to enlighten minds and build better societies—remains timeless.<br><br>What is the most suitable title for this passage?",
+    "op_en": [
+      "The Changing Face of Education",
+      "The Decline of Teachers",
+      "The Importance of Technology",
+      "The End of Traditional Learning"
+    ],
+    "op_hi": [
+      "The Changing Face of Education",
+      "The Decline of Teachers",
+      "The Importance of Technology",
+      "The End of Traditional Learning"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>The passage begins with 'education has undergone a remarkable transformation'.<br>It describes how learning has moved from chalkboards to digital spaces and discusses the challenges of this shift.<br>It concludes that 'classrooms of tomorrow may look different'.<br>So 'The Changing Face of Education' fits best. Technology is only one part of the topic, and traditional learning is not said to end.<br><br><b>Solution (HI):</b><br>The passage begins with 'education has undergone a remarkable transformation'.<br>It describes how learning has moved from chalkboards to digital spaces and discusses the challenges of this shift.<br>It concludes that 'classrooms of tomorrow may look different'.<br>So 'The Changing Face of Education' fits best. Technology is only one part of the topic, and traditional learning is not said to end."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "q_en": "<b>Read the passage and answer the questions that follow:</b><br><br>Over the past few decades, education has undergone a remarkable transformation. Once confined to classrooms with chalkboards and printed textbooks, learning has now expanded into digital spaces accessible to anyone with an internet connection. Online platforms, virtual classrooms, and interactive tools have redefined how students acquire knowledge. Education is no longer limited by geography or age—it has become a lifelong pursuit open to all.<br><br>However, this evolution also brings challenges. The abundance of online information can overwhelm learners, and not all sources are reliable. The absence of face-to-face interaction may sometimes reduce emotional connection between teachers and students. Yet, when technology is used wisely, it enhances creativity, collaboration, and access to global perspectives.<br><br>True education today is not just about memorizing facts but about developing critical thinking, adaptability, and empathy. As the world continues to change, so must our understanding of what it means to be educated. The classrooms of tomorrow may look different, but their purpose—to enlighten minds and build better societies—remains timeless.<br><br>What is the central theme of the passage?",
+    "q_hi": "<b>Read the passage and answer the questions that follow:</b><br><br>Over the past few decades, education has undergone a remarkable transformation. Once confined to classrooms with chalkboards and printed textbooks, learning has now expanded into digital spaces accessible to anyone with an internet connection. Online platforms, virtual classrooms, and interactive tools have redefined how students acquire knowledge. Education is no longer limited by geography or age—it has become a lifelong pursuit open to all.<br><br>However, this evolution also brings challenges. The abundance of online information can overwhelm learners, and not all sources are reliable. The absence of face-to-face interaction may sometimes reduce emotional connection between teachers and students. Yet, when technology is used wisely, it enhances creativity, collaboration, and access to global perspectives.<br><br>True education today is not just about memorizing facts but about developing critical thinking, adaptability, and empathy. As the world continues to change, so must our understanding of what it means to be educated. The classrooms of tomorrow may look different, but their purpose—to enlighten minds and build better societies—remains timeless.<br><br>What is the central theme of the passage?",
+    "op_en": [
+      "Education should remain traditional with rote learning and textbooks.",
+      "Education is evolving through technology but must maintain its human values.",
+      "Technology has ruined education.",
+      "Only online learning is effective."
+    ],
+    "op_hi": [
+      "Education should remain traditional with rote learning and textbooks.",
+      "Education is evolving through technology but must maintain its human values.",
+      "Technology has ruined education.",
+      "Only online learning is effective."
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>The passage describes education evolving through online platforms and virtual classrooms.<br>It also stresses human values: 'critical thinking, adaptability, and empathy' and the timeless purpose 'to enlighten minds and build better societies'.<br>This makes option 2 the central theme.<br>The passage rejects mere memorizing (against option 1) and says technology used wisely enhances learning (against options 3 and 4).<br><br><b>Solution (HI):</b><br>The passage describes education evolving through online platforms and virtual classrooms.<br>It also stresses human values: 'critical thinking, adaptability, and empathy' and the timeless purpose 'to enlighten minds and build better societies'.<br>This makes option 2 the central theme.<br>The passage rejects mere memorizing (against option 1) and says technology used wisely enhances learning (against options 3 and 4)."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "q_en": "<b>Read the passage and answer the questions that follow:</b><br><br>Over the past few decades, education has undergone a remarkable transformation. Once confined to classrooms with chalkboards and printed textbooks, learning has now expanded into digital spaces accessible to anyone with an internet connection. Online platforms, virtual classrooms, and interactive tools have redefined how students acquire knowledge. Education is no longer limited by geography or age—it has become a lifelong pursuit open to all.<br><br>However, this evolution also brings challenges. The abundance of online information can overwhelm learners, and not all sources are reliable. The absence of face-to-face interaction may sometimes reduce emotional connection between teachers and students. Yet, when technology is used wisely, it enhances creativity, collaboration, and access to global perspectives.<br><br>True education today is not just about memorizing facts but about developing critical thinking, adaptability, and empathy. As the world continues to change, so must our understanding of what it means to be educated. The classrooms of tomorrow may look different, but their purpose—to enlighten minds and build better societies—remains timeless.<br><br>Which of the following is a fact mentioned in the passage?",
+    "q_hi": "<b>Read the passage and answer the questions that follow:</b><br><br>Over the past few decades, education has undergone a remarkable transformation. Once confined to classrooms with chalkboards and printed textbooks, learning has now expanded into digital spaces accessible to anyone with an internet connection. Online platforms, virtual classrooms, and interactive tools have redefined how students acquire knowledge. Education is no longer limited by geography or age—it has become a lifelong pursuit open to all.<br><br>However, this evolution also brings challenges. The abundance of online information can overwhelm learners, and not all sources are reliable. The absence of face-to-face interaction may sometimes reduce emotional connection between teachers and students. Yet, when technology is used wisely, it enhances creativity, collaboration, and access to global perspectives.<br><br>True education today is not just about memorizing facts but about developing critical thinking, adaptability, and empathy. As the world continues to change, so must our understanding of what it means to be educated. The classrooms of tomorrow may look different, but their purpose—to enlighten minds and build better societies—remains timeless.<br><br>Which of the following is a fact mentioned in the passage?",
+    "op_en": [
+      "Education is now accessible to people regardless of location.",
+      "Traditional education is better than online learning.",
+      "Digital learning is only for the young.",
+      "Students prefer face-to-face interaction."
+    ],
+    "op_hi": [
+      "Education is now accessible to people regardless of location.",
+      "Traditional education is better than online learning.",
+      "Digital learning is only for the young.",
+      "Students prefer face-to-face interaction."
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>The first paragraph states: \"Education is no longer limited by geography or age—it has become a lifelong pursuit open to all.\" So education is now accessible to people regardless of location.<br>Option 2 is an opinion the passage never expresses. Option 3 contradicts the passage, which says learning is not limited by age. Option 4 is not stated; the passage only says the absence of face-to-face interaction may reduce emotional connection.<br>Answer: Option 1.<br><br><b>Solution (HI):</b><br>The first paragraph states: \"Education is no longer limited by geography or age—it has become a lifelong pursuit open to all.\" So education is now accessible to people regardless of location.<br>Option 2 is an opinion the passage never expresses. Option 3 contradicts the passage, which says learning is not limited by age. Option 4 is not stated; the passage only says the absence of face-to-face interaction may reduce emotional connection.<br>Answer: Option 1."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "q_en": "<b>Read the passage and answer the questions that follow:</b><br><br>Over the past few decades, education has undergone a remarkable transformation. Once confined to classrooms with chalkboards and printed textbooks, learning has now expanded into digital spaces accessible to anyone with an internet connection. Online platforms, virtual classrooms, and interactive tools have redefined how students acquire knowledge. Education is no longer limited by geography or age—it has become a lifelong pursuit open to all.<br><br>However, this evolution also brings challenges. The abundance of online information can overwhelm learners, and not all sources are reliable. The absence of face-to-face interaction may sometimes reduce emotional connection between teachers and students. Yet, when technology is used wisely, it enhances creativity, collaboration, and access to global perspectives.<br><br>True education today is not just about memorizing facts but about developing critical thinking, adaptability, and empathy. As the world continues to change, so must our understanding of what it means to be educated. The classrooms of tomorrow may look different, but their purpose—to enlighten minds and build better societies—remains timeless.<br><br>What is the tone of the passage?",
+    "q_hi": "<b>Read the passage and answer the questions that follow:</b><br><br>Over the past few decades, education has undergone a remarkable transformation. Once confined to classrooms with chalkboards and printed textbooks, learning has now expanded into digital spaces accessible to anyone with an internet connection. Online platforms, virtual classrooms, and interactive tools have redefined how students acquire knowledge. Education is no longer limited by geography or age—it has become a lifelong pursuit open to all.<br><br>However, this evolution also brings challenges. The abundance of online information can overwhelm learners, and not all sources are reliable. The absence of face-to-face interaction may sometimes reduce emotional connection between teachers and students. Yet, when technology is used wisely, it enhances creativity, collaboration, and access to global perspectives.<br><br>True education today is not just about memorizing facts but about developing critical thinking, adaptability, and empathy. As the world continues to change, so must our understanding of what it means to be educated. The classrooms of tomorrow may look different, but their purpose—to enlighten minds and build better societies—remains timeless.<br><br>What is the tone of the passage?",
+    "op_en": [
+      "Balanced and Reflective",
+      "Pessimistic",
+      "Critical",
+      "Sarcastic"
+    ],
+    "op_hi": [
+      "Balanced and Reflective",
+      "Pessimistic",
+      "Critical",
+      "Sarcastic"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>The passage first praises the benefits of digital learning. It then admits the challenges (\"However, this evolution also brings challenges\"). It ends by reflecting on what true education means and why its purpose \"remains timeless\".<br>Because it weighs both sides and thinks about the deeper meaning of education, the tone is balanced and reflective.<br>It is not pessimistic, sarcastic or merely critical.<br>Answer: Option 1.<br><br><b>Solution (HI):</b><br>The passage first praises the benefits of digital learning. It then admits the challenges (\"However, this evolution also brings challenges\"). It ends by reflecting on what true education means and why its purpose \"remains timeless\".<br>Because it weighs both sides and thinks about the deeper meaning of education, the tone is balanced and reflective.<br>It is not pessimistic, sarcastic or merely critical.<br>Answer: Option 1."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "q_en": "<b>Read the passage and answer the questions that follow:</b><br><br>Over the past few decades, education has undergone a remarkable transformation. Once confined to classrooms with chalkboards and printed textbooks, learning has now expanded into digital spaces accessible to anyone with an internet connection. Online platforms, virtual classrooms, and interactive tools have redefined how students acquire knowledge. Education is no longer limited by geography or age—it has become a lifelong pursuit open to all.<br><br>However, this evolution also brings challenges. The abundance of online information can overwhelm learners, and not all sources are reliable. The absence of face-to-face interaction may sometimes reduce emotional connection between teachers and students. Yet, when technology is used wisely, it enhances creativity, collaboration, and access to global perspectives.<br><br>True education today is not just about memorizing facts but about developing critical thinking, adaptability, and empathy. As the world continues to change, so must our understanding of what it means to be educated. The classrooms of tomorrow may look different, but their purpose—to enlighten minds and build better societies—remains timeless.<br><br>Which best describes the structure of the passage?",
+    "q_hi": "<b>Read the passage and answer the questions that follow:</b><br><br>Over the past few decades, education has undergone a remarkable transformation. Once confined to classrooms with chalkboards and printed textbooks, learning has now expanded into digital spaces accessible to anyone with an internet connection. Online platforms, virtual classrooms, and interactive tools have redefined how students acquire knowledge. Education is no longer limited by geography or age—it has become a lifelong pursuit open to all.<br><br>However, this evolution also brings challenges. The abundance of online information can overwhelm learners, and not all sources are reliable. The absence of face-to-face interaction may sometimes reduce emotional connection between teachers and students. Yet, when technology is used wisely, it enhances creativity, collaboration, and access to global perspectives.<br><br>True education today is not just about memorizing facts but about developing critical thinking, adaptability, and empathy. As the world continues to change, so must our understanding of what it means to be educated. The classrooms of tomorrow may look different, but their purpose—to enlighten minds and build better societies—remains timeless.<br><br>Which best describes the structure of the passage?",
+    "op_en": [
+      "Begins with historical background, discusses challenges, and ends with a conclusion.",
+      "Lists random facts about education in a sequential manner without any logical organization.",
+      "Describes a problem but leaves it unresolved.",
+      "Narrates a personal story."
+    ],
+    "op_hi": [
+      "Begins with historical background, discusses challenges, and ends with a conclusion.",
+      "Lists random facts about education in a sequential manner without any logical organization.",
+      "Describes a problem but leaves it unresolved.",
+      "Narrates a personal story."
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>The passage is organised in three logical stages:<br>Paragraph 1 gives background: how education changed from chalkboards to digital spaces.<br>Paragraph 2 discusses the challenges: information overload, unreliable sources and less emotional connection.<br>Paragraph 3 concludes on what true education means and its timeless purpose.<br>Answer: Option 1.<br><br><b>Solution (HI):</b><br>The passage is organised in three logical stages:<br>Paragraph 1 gives background: how education changed from chalkboards to digital spaces.<br>Paragraph 2 discusses the challenges: information overload, unreliable sources and less emotional connection.<br>Paragraph 3 concludes on what true education means and its timeless purpose.<br>Answer: Option 1."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Cloze Test",
+    "difficulty": "Medium",
+    "q_en": "<b>In the following passage, some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.</b><br><br>In today’s information age, digital literacy has become an essential skill. It goes beyond just knowing how to use a computer. It 1. ______ the ability to evaluate, create, and communicate information using digital tools. With the rise of online education and remote work, digital literacy helps individuals 2. ______ effectively in virtual environments. It also protects users from online threats by teaching them how to identify 3. ______ sources and avoid misinformation. In workplaces, digital competence boosts productivity and ensures that employees can 4. ______ with evolving technologies. Therefore, building digital literacy is not just an advantage, but a 5. ______ for success in the modern world.<br><br>Select the most appropriate option to fill in blank 1.",
+    "q_hi": "<b>In the following passage, some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.</b><br><br>In today’s information age, digital literacy has become an essential skill. It goes beyond just knowing how to use a computer. It 1. ______ the ability to evaluate, create, and communicate information using digital tools. With the rise of online education and remote work, digital literacy helps individuals 2. ______ effectively in virtual environments. It also protects users from online threats by teaching them how to identify 3. ______ sources and avoid misinformation. In workplaces, digital competence boosts productivity and ensures that employees can 4. ______ with evolving technologies. Therefore, building digital literacy is not just an advantage, but a 5. ______ for success in the modern world.<br><br>Select the most appropriate option to fill in blank 1.",
+    "op_en": [
+      "describes",
+      "excludes",
+      "replaces",
+      "involves"
+    ],
+    "op_hi": [
+      "describes",
+      "excludes",
+      "replaces",
+      "involves"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>The sentence says digital literacy \"goes beyond just knowing how to use a computer\". The next sentence explains what it includes.<br>\"Involves\" means includes or comprises, which fits this meaning.<br>\"Excludes\" and \"replaces\" contradict the sense, and \"describes\" does not fit the meaning.<br>Correct sentence: \"It involves the ability to evaluate, create, and communicate information using digital tools.\"<br>Answer: Option 4.<br><br><b>Solution (HI):</b><br>The sentence says digital literacy \"goes beyond just knowing how to use a computer\". The next sentence explains what it includes.<br>\"Involves\" means includes or comprises, which fits this meaning.<br>\"Excludes\" and \"replaces\" contradict the sense, and \"describes\" does not fit the meaning.<br>Correct sentence: \"It involves the ability to evaluate, create, and communicate information using digital tools.\"<br>Answer: Option 4."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Cloze Test",
+    "difficulty": "Medium",
+    "q_en": "<b>In the following passage, some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.</b><br><br>In today’s information age, digital literacy has become an essential skill. It goes beyond just knowing how to use a computer. It 1. ______ the ability to evaluate, create, and communicate information using digital tools. With the rise of online education and remote work, digital literacy helps individuals 2. ______ effectively in virtual environments. It also protects users from online threats by teaching them how to identify 3. ______ sources and avoid misinformation. In workplaces, digital competence boosts productivity and ensures that employees can 4. ______ with evolving technologies. Therefore, building digital literacy is not just an advantage, but a 5. ______ for success in the modern world.<br><br>Select the most appropriate option to fill in blank 2.",
+    "q_hi": "<b>In the following passage, some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.</b><br><br>In today’s information age, digital literacy has become an essential skill. It goes beyond just knowing how to use a computer. It 1. ______ the ability to evaluate, create, and communicate information using digital tools. With the rise of online education and remote work, digital literacy helps individuals 2. ______ effectively in virtual environments. It also protects users from online threats by teaching them how to identify 3. ______ sources and avoid misinformation. In workplaces, digital competence boosts productivity and ensures that employees can 4. ______ with evolving technologies. Therefore, building digital literacy is not just an advantage, but a 5. ______ for success in the modern world.<br><br>Select the most appropriate option to fill in blank 2.",
+    "op_en": [
+      "avoid",
+      "interact",
+      "distract",
+      "oppose"
+    ],
+    "op_hi": [
+      "avoid",
+      "interact",
+      "distract",
+      "oppose"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>In online education and remote work, people need to communicate and work with others in virtual environments.<br>\"Interact effectively\" means communicate or engage well, which fits the context.<br>\"Avoid\", \"distract\" and \"oppose\" give a negative meaning that does not suit the sentence.<br>Correct sentence: \"...digital literacy helps individuals interact effectively in virtual environments.\"<br>Answer: Option 2.<br><br><b>Solution (HI):</b><br>In online education and remote work, people need to communicate and work with others in virtual environments.<br>\"Interact effectively\" means communicate or engage well, which fits the context.<br>\"Avoid\", \"distract\" and \"oppose\" give a negative meaning that does not suit the sentence.<br>Correct sentence: \"...digital literacy helps individuals interact effectively in virtual environments.\"<br>Answer: Option 2."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Cloze Test",
+    "difficulty": "Medium",
+    "q_en": "<b>In the following passage, some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.</b><br><br>In today’s information age, digital literacy has become an essential skill. It goes beyond just knowing how to use a computer. It 1. ______ the ability to evaluate, create, and communicate information using digital tools. With the rise of online education and remote work, digital literacy helps individuals 2. ______ effectively in virtual environments. It also protects users from online threats by teaching them how to identify 3. ______ sources and avoid misinformation. In workplaces, digital competence boosts productivity and ensures that employees can 4. ______ with evolving technologies. Therefore, building digital literacy is not just an advantage, but a 5. ______ for success in the modern world.<br><br>Select the most appropriate option to fill in blank 3.",
+    "q_hi": "<b>In the following passage, some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.</b><br><br>In today’s information age, digital literacy has become an essential skill. It goes beyond just knowing how to use a computer. It 1. ______ the ability to evaluate, create, and communicate information using digital tools. With the rise of online education and remote work, digital literacy helps individuals 2. ______ effectively in virtual environments. It also protects users from online threats by teaching them how to identify 3. ______ sources and avoid misinformation. In workplaces, digital competence boosts productivity and ensures that employees can 4. ______ with evolving technologies. Therefore, building digital literacy is not just an advantage, but a 5. ______ for success in the modern world.<br><br>Select the most appropriate option to fill in blank 3.",
+    "op_en": [
+      "violent",
+      "loud",
+      "visible",
+      "reliable"
+    ],
+    "op_hi": [
+      "violent",
+      "loud",
+      "visible",
+      "reliable"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Users are protected from misinformation by learning to identify trustworthy sources.<br>\"Reliable\" means dependable or trustworthy, so it fits the context.<br>\"Violent\", \"loud\" and \"visible\" make no sense with \"sources\" in this sentence.<br>Correct sentence: \"...teaching them how to identify reliable sources and avoid misinformation.\"<br>Answer: Option 4.<br><br><b>Solution (HI):</b><br>Users are protected from misinformation by learning to identify trustworthy sources.<br>\"Reliable\" means dependable or trustworthy, so it fits the context.<br>\"Violent\", \"loud\" and \"visible\" make no sense with \"sources\" in this sentence.<br>Correct sentence: \"...teaching them how to identify reliable sources and avoid misinformation.\"<br>Answer: Option 4."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Cloze Test",
+    "difficulty": "Medium",
+    "q_en": "<b>In the following passage, some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.</b><br><br>In today’s information age, digital literacy has become an essential skill. It goes beyond just knowing how to use a computer. It 1. ______ the ability to evaluate, create, and communicate information using digital tools. With the rise of online education and remote work, digital literacy helps individuals 2. ______ effectively in virtual environments. It also protects users from online threats by teaching them how to identify 3. ______ sources and avoid misinformation. In workplaces, digital competence boosts productivity and ensures that employees can 4. ______ with evolving technologies. Therefore, building digital literacy is not just an advantage, but a 5. ______ for success in the modern world.<br><br>Select the most appropriate option to fill in blank 4.",
+    "q_hi": "<b>In the following passage, some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.</b><br><br>In today’s information age, digital literacy has become an essential skill. It goes beyond just knowing how to use a computer. It 1. ______ the ability to evaluate, create, and communicate information using digital tools. With the rise of online education and remote work, digital literacy helps individuals 2. ______ effectively in virtual environments. It also protects users from online threats by teaching them how to identify 3. ______ sources and avoid misinformation. In workplaces, digital competence boosts productivity and ensures that employees can 4. ______ with evolving technologies. Therefore, building digital literacy is not just an advantage, but a 5. ______ for success in the modern world.<br><br>Select the most appropriate option to fill in blank 4.",
+    "op_en": [
+      "compete",
+      "fight",
+      "argue",
+      "cope"
+    ],
+    "op_hi": [
+      "compete",
+      "fight",
+      "argue",
+      "cope"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>\"Cope with\" means to deal or manage successfully with something.<br>Employees need to manage changing technologies, so \"cope with evolving technologies\" fits.<br>\"Compete with\", \"fight with\" and \"argue with\" do not suit adapting to technology.<br>Correct sentence: \"...employees can cope with evolving technologies.\"<br>Answer: Option 4.<br><br><b>Solution (HI):</b><br>\"Cope with\" means to deal or manage successfully with something.<br>Employees need to manage changing technologies, so \"cope with evolving technologies\" fits.<br>\"Compete with\", \"fight with\" and \"argue with\" do not suit adapting to technology.<br>Correct sentence: \"...employees can cope with evolving technologies.\"<br>Answer: Option 4."
+  },
+  {
+    "section": "English Language and Comprehension1",
+    "topic": "Cloze Test",
+    "difficulty": "Medium",
+    "q_en": "<b>In the following passage, some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.</b><br><br>In today’s information age, digital literacy has become an essential skill. It goes beyond just knowing how to use a computer. It 1. ______ the ability to evaluate, create, and communicate information using digital tools. With the rise of online education and remote work, digital literacy helps individuals 2. ______ effectively in virtual environments. It also protects users from online threats by teaching them how to identify 3. ______ sources and avoid misinformation. In workplaces, digital competence boosts productivity and ensures that employees can 4. ______ with evolving technologies. Therefore, building digital literacy is not just an advantage, but a 5. ______ for success in the modern world.<br><br>Select the most appropriate option to fill in blank 5.",
+    "q_hi": "<b>In the following passage, some words have been deleted. Fill in the blanks with the help of the alternatives given. Select the most appropriate option for each number.</b><br><br>In today’s information age, digital literacy has become an essential skill. It goes beyond just knowing how to use a computer. It 1. ______ the ability to evaluate, create, and communicate information using digital tools. With the rise of online education and remote work, digital literacy helps individuals 2. ______ effectively in virtual environments. It also protects users from online threats by teaching them how to identify 3. ______ sources and avoid misinformation. In workplaces, digital competence boosts productivity and ensures that employees can 4. ______ with evolving technologies. Therefore, building digital literacy is not just an advantage, but a 5. ______ for success in the modern world.<br><br>Select the most appropriate option to fill in blank 5.",
+    "op_en": [
+      "necessity",
+      "luxury",
+      "surprise",
+      "interruption"
+    ],
+    "op_hi": [
+      "necessity",
+      "luxury",
+      "surprise",
+      "interruption"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>The structure \"not just an advantage, but a ___\" needs a word stronger than \"advantage\".<br>\"Necessity\" means something essential, which matches the opening claim that digital literacy is \"an essential skill\".<br>\"Luxury\", \"surprise\" and \"interruption\" do not fit this meaning.<br>Correct sentence: \"...not just an advantage, but a necessity for success in the modern world.\"<br>Answer: Option 1.<br><br><b>Solution (HI):</b><br>The structure \"not just an advantage, but a ___\" needs a word stronger than \"advantage\".<br>\"Necessity\" means something essential, which matches the opening claim that digital literacy is \"an essential skill\".<br>\"Luxury\", \"surprise\" and \"interruption\" do not fit this meaning.<br>Correct sentence: \"...not just an advantage, but a necessity for success in the modern world.\"<br>Answer: Option 1."
+  }
+]
