@@ -1,0 +1,422 @@
+[
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "In a certain code language,<br>A + B means ‘A is the wife of B’,<br>A - B means ‘A is the daughter of B’,<br>A × B means ‘A is the son of B’, and<br>A ÷ B means ‘A is the husband of B’.<br>Based on the above, how is P related to T if ‘P - Q + R × S ÷ T’?",
+    "q_hi": "किसी निश्चित कूट भाषा में,<br>A + B का अर्थ है कि ‘A, B की पत्नी है’,<br>A - B का अर्थ है कि ‘A, B की पुत्री है’,<br>A × B का अर्थ है कि ‘A, B का पुत्र है’, और<br>A ÷ B का अर्थ है कि ‘A, B का पति है’।<br>उपरोक्त के आधार पर, यदि ‘P - Q + R × S ÷ T’ है, तो P का T से क्या संबंध है?",
+    "op_en": [
+      "Brother's daughter",
+      "Daughter's daughter",
+      "Sister's daughter",
+      "Son's daughter"
+    ],
+    "op_hi": [
+      "भाई की पुत्री",
+      "पुत्री की पुत्री",
+      "बहन की पुत्री",
+      "पुत्र की पुत्री"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>P - Q: P is the daughter of Q.<br>Q + R: Q is the wife of R, so P is the daughter of R.<br>R × S: R is the son of S.<br>S ÷ T: S is the husband of T, so T is R's mother.<br>So P is the daughter of T's son, that is, T's son's daughter.<br><br><b>Solution (HI):</b><br>P - Q: P, Q की पुत्री है।<br>Q + R: Q, R की पत्नी है, अतः P, R की पुत्री है।<br>R × S: R, S का पुत्र है।<br>S ÷ T: S, T का पति है, अतः T, R की माता है।<br>अतः P, T के पुत्र की पुत्री है।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "In a certain code language,<br>‘cup of tea’ is coded as ‘qr wx ma’,<br>‘I love tea’ is coded as ‘zc tn qr’,<br>‘I use pencil’ is coded as ‘hy fk zc’.<br>(All the codes are two letter codes only)<br>What is the code for ‘love’?",
+    "q_hi": "एक निश्चित कूट भाषा में,<br>‘cup of tea’ को ‘qr wx ma’ के रूप में कूटबद्ध किया जाता है,<br>‘I love tea’ को ‘zc tn qr’ के रूप में कूटबद्ध किया जाता है,<br>‘I use pencil’ को ‘hy fk zc’ के रूप में कूटबद्ध किया जाता है।<br>(सभी कूट केवल दो अक्षर वाले कूट हैं)<br>'love' के लिए कूट क्या है?",
+    "op_en": [
+      "fk",
+      "tn",
+      "qr",
+      "zc"
+    ],
+    "op_hi": [
+      "fk",
+      "tn",
+      "qr",
+      "zc"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Sentences 1 and 2 share only ‘tea’ and the code ‘qr’, so tea = qr.<br>Sentences 2 and 3 share only ‘I’ and the code ‘zc’, so I = zc.<br>The remaining word in sentence 2 is ‘love’, and its remaining code is ‘tn’.<br>So love = tn.<br><br><b>Solution (HI):</b><br>वाक्य 1 और 2 में केवल ‘tea’ उभयनिष्ठ है और कूट ‘qr’ उभयनिष्ठ है, अतः tea = qr।<br>वाक्य 2 और 3 में केवल ‘I’ उभयनिष्ठ है और कूट ‘zc’ उभयनिष्ठ है, अतः I = zc।<br>वाक्य 2 में शेष शब्द ‘love’ है और शेष कूट ‘tn’ है।<br>अतः love = tn।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Six people, F, G, H, I, J and S, are sitting in a row facing north.<br>No one sits to the left of J. Only four people sit between H and J. Only two people sit to the right of S. I sits to the immediate right of G.<br>How many people sit to the right of F?",
+    "q_hi": "छह व्यक्ति, F, G, H, I, J और S, उत्तर की ओर अभिमुख होकर एक पंक्ति में बैठे हैं।<br>J के बाईं ओर कोई नहीं बैठा है। H और J के बीच केवल चार व्यक्ति बैठे हैं। S के दाईं ओर केवल दो व्यक्ति बैठे हैं। I, G के ठीक दाएँ पड़ोस में बैठा है।<br>F के दाईं ओर कितने व्यक्ति बैठे हैं?",
+    "op_en": [
+      "One",
+      "Four",
+      "Three",
+      "Two"
+    ],
+    "op_hi": [
+      "एक",
+      "चार",
+      "तीन",
+      "दो"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>No one sits to the left of J, so J is at position 1 (from left).<br>Four people sit between H and J, so H is at position 6.<br>Two people sit to the right of S, so S is at position 4.<br>G and I must sit together with I to the right of G, so G is at 2 and I is at 3.<br>F takes the remaining position 5.<br>Order: J G I S F H. Only H sits to the right of F, so the answer is one.<br><br><b>Solution (HI):</b><br>J के बाईं ओर कोई नहीं है, अतः J बाएँ से स्थान 1 पर है।<br>H और J के बीच चार व्यक्ति हैं, अतः H स्थान 6 पर है।<br>S के दाईं ओर दो व्यक्ति हैं, अतः S स्थान 4 पर है।<br>G और I साथ बैठे हैं और I, G के दाईं ओर है, अतः G स्थान 2 पर और I स्थान 3 पर है।<br>शेष स्थान 5 पर F है।<br>क्रम: J G I S F H। F के दाईं ओर केवल H है, अतः उत्तर एक है।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "This question is based on the five three-digit numbers given below.<br>(Left) 532 587 536 612 621 (Right)<br>(Example: 697 – First digit = 6, Second digit = 9 and Third digit = 7)<br>What will be the resultant if the second digit of the highest number is added to the third digit of the lowest number?",
+    "q_hi": "यह प्रश्न नीचे दी गई तीन अंकों वाली पांच संख्याओं पर आधारित है।<br>(बाएं) 532 587 536 612 621 (दाएं)<br>(उदाहरण: 697 – पहला अंक = 6, दूसरा अंक = 9 और तीसरा अंक = 7)<br>यदि सबसे बड़ी संख्या के दूसरे अंक को सबसे छोटी संख्या के तीसरे अंक में जोड़ा जाए, तो परिणाम क्या होगा?",
+    "op_en": [
+      "7",
+      "9",
+      "3",
+      "4"
+    ],
+    "op_hi": [
+      "7",
+      "9",
+      "3",
+      "4"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>The highest number is 621, and its second digit is 2.<br>The lowest number is 532, and its third digit is 2.<br>Sum = 2 + 2 = 4.<br><br><b>Solution (HI):</b><br>सबसे बड़ी संख्या 621 है और इसका दूसरा अंक 2 है।<br>सबसे छोटी संख्या 532 है और इसका तीसरा अंक 2 है।<br>योग = 2 + 2 = 4।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "In a certain code,<br>‘Child is Happy’ is written as ‘Bi Di Fi’;<br>‘Smile is Happy’ is written as ‘Fi Di Ji’;<br>‘Happy People Smile’ is written as ‘Di Ji Ki’.<br>(All codes are two letter codes only)<br>What does the code ‘Ji’ stand for?",
+    "q_hi": "एक निश्चित कूट भाषा में,<br>‘Child is Happy’ को ‘Bi Di Fi’ के रूप में लिखा जाता है;<br>‘Smile is Happy’ को ‘Fi Di Ji’ के रूप में लिखा जाता है;<br>‘Happy People Smile’ को ‘Di Ji Ki’ के रूप में लिखा जाता है।<br>(सभी कूट केवल दो अक्षर वाले कूट हैं)<br>कूट ‘Ji’ का क्या अर्थ है?",
+    "op_en": [
+      "Happy",
+      "Smile",
+      "Child",
+      "Positive"
+    ],
+    "op_hi": [
+      "Happy",
+      "Smile",
+      "Child",
+      "Positive"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>‘Happy’ appears in all three sentences, and ‘Di’ is the only code common to all three, so Happy = Di.<br>Sentences 1 and 2 share ‘is’ and ‘Happy’ with codes Di and Fi, so is = Fi.<br>Sentences 2 and 3 share ‘Smile’ and ‘Happy’ with codes Di and Ji, so Smile = Ji.<br><br><b>Solution (HI):</b><br>‘Happy’ तीनों वाक्यों में है और ‘Di’ ही तीनों में उभयनिष्ठ कूट है, अतः Happy = Di।<br>वाक्य 1 और 2 में ‘is’ और ‘Happy’ उभयनिष्ठ हैं तथा कूट Di और Fi उभयनिष्ठ हैं, अतः is = Fi।<br>वाक्य 2 और 3 में ‘Smile’ और ‘Happy’ उभयनिष्ठ हैं तथा कूट Di और Ji उभयनिष्ठ हैं, अतः Smile = Ji।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Rajkumar starts from Point A and drives 53 km towards the south. He then takes a left turn, drives 54 km, turns left and drives 60 km. He then takes a left turn and drives 62 km. He takes a final left turn, drives 7 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90-degree turns only unless specified.)",
+    "q_hi": "राजकुमार, बिंदु A से ड्राइव करना प्रारंभ करता है और दक्षिण की ओर 53 km ड्राइव करता है। फिर वह बाएं मुड़ता है और 54 km ड्राइव करता है, फिर वह बाएं मुड़ता है और 60 km ड्राइव करता है। फिर वह बाएं मुड़ता है और 62 km ड्राइव करता है। अंत में वह बाएं मुड़ता है और 7 km ड्राइव करके बिंदु P पर रुक जाता है। बिंदु A पर वापस पहुंचने के लिए उसे कितनी दूरी (न्यूनतम दूरी) तक और किस दिशा में ड्राइव करना चाहिए? (जब तक निर्दिष्ट न किया गया हो, सभी मोड़ केवल 90 डिग्री के मोड़ हैं।)",
+    "op_en": [
+      "12 km to the west",
+      "6 km to the east",
+      "8 km to the east",
+      "10 km to the west"
+    ],
+    "op_hi": [
+      "12 km पश्चिम की ओर",
+      "6 km पूर्व की ओर",
+      "8 km पूर्व की ओर",
+      "10 km पश्चिम की ओर"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Take A as (0, 0), with east as +x and north as +y.<br>South 53 km: (0, −53).<br>Left turn (now east) 54 km: (54, −53).<br>Left turn (now north) 60 km: (54, 7).<br>Left turn (now west) 62 km: (−8, 7).<br>Left turn (now south) 7 km: P = (−8, 0).<br>P is 8 km west of A, so he must drive 8 km towards the east.<br><br><b>Solution (HI):</b><br>A को (0, 0) मानें; पूर्व = +x और उत्तर = +y।<br>दक्षिण 53 km: (0, −53)।<br>बाएं मुड़कर (पूर्व) 54 km: (54, −53)।<br>बाएं मुड़कर (उत्तर) 60 km: (54, 7)।<br>बाएं मुड़कर (पश्चिम) 62 km: (−8, 7)।<br>बाएं मुड़कर (दक्षिण) 7 km: P = (−8, 0)।<br>P, A से 8 km पश्चिम में है, अतः उसे 8 km पूर्व की ओर जाना होगा।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "This question is based on the following words<br>FLY GOT CAN TUB<br>In each of the words, each vowel is changed to the letter following it in the English alphabetical order and each consonant is changed to the letter preceding it in the English alphabetical order. In how many letter-clusters thus formed will no vowel appear?",
+    "q_hi": "यह प्रश्न निम्नलिखित शब्दों पर आधारित है।<br>FLY GOT CAN TUB<br>प्रत्येक शब्द में, प्रत्येक स्वर को अंग्रेजी वर्णमाला क्रम में उसके बाद वाले अक्षर से बदल दिया जाता है और प्रत्येक व्यंजन को अंग्रेजी वर्णमाला क्रम में उसके पहले वाले अक्षर से बदल दिया जाता है। इस प्रकार बने कितने अक्षर-समूहों में कोई स्वर नहीं आएगा?",
+    "op_en": [
+      "Three",
+      "One",
+      "Four",
+      "Two"
+    ],
+    "op_hi": [
+      "तीन",
+      "एक",
+      "चार",
+      "दो"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Rule: each vowel moves one letter forward; each consonant moves one letter back.<br>FLY → EKX (contains E)<br>GOT → FPS (no vowel)<br>CAN → BBM (no vowel)<br>TUB → SVA (contains A)<br>Two clusters (FPS and BBM) contain no vowel.<br><br><b>Solution (HI):</b><br>नियम: प्रत्येक स्वर एक अक्षर आगे जाता है और प्रत्येक व्यंजन एक अक्षर पीछे।<br>FLY → EKX (E स्वर है)<br>GOT → FPS (कोई स्वर नहीं)<br>CAN → BBM (कोई स्वर नहीं)<br>TUB → SVA (A स्वर है)<br>अतः दो अक्षर-समूहों (FPS और BBM) में कोई स्वर नहीं है।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Q, R, S, V, W and X live on six different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it, number 2 and so on till the topmost floor is numbered 6.<br>W lives on an even numbered floor but not on floor number 4. Only two people live between W and S. Q lives on an odd numbered floor but not on the lowermost floor. Only two people live between Q and X. R lives immediately below Q. Who lives immediately above V?",
+    "q_hi": "Q, R, S, V, W और X एक ही इमारत के छह अलग-अलग तलों पर रहते हैं। इमारत के सबसे निचले तल का क्रमांक 1 है, उसके ठीक ऊपर वाले तल का क्रमांक 2 है, और इसी प्रकार सबसे ऊपर वाले तल का क्रमांक 6 है।<br>W किसी सम क्रमांक वाले तल पर रहता है लेकिन तल क्रमांक 4 पर नहीं रहता है। W और S के बीच केवल दो व्यक्ति रहते हैं। Q किसी विषम क्रमांक वाले तल पर रहता है लेकिन सबसे निचले तल पर नहीं रहता है। Q और X के बीच केवल दो व्यक्ति रहते हैं। R, Q के ठीक नीचे रहता है। V के ठीक ऊपर कौन रहता है?",
+    "op_en": [
+      "R",
+      "S",
+      "Q",
+      "X"
+    ],
+    "op_hi": [
+      "R",
+      "S",
+      "Q",
+      "X"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>W is on floor 2 or 6. With two people between W and S, either W = 2 and S = 5, or W = 6 and S = 3.<br>Case W = 2, S = 5: Q must be on 3, so R = 2, which clashes with W. This case is rejected.<br>Case W = 6, S = 3: Q = 5, so X = 2 and R = 4. V takes the remaining floor 1.<br>X lives on floor 2, immediately above V.<br><br><b>Solution (HI):</b><br>W तल 2 या 6 पर है। W और S के बीच दो व्यक्ति हैं, अतः या तो W = 2, S = 5 या W = 6, S = 3।<br>स्थिति W = 2, S = 5: Q को तल 3 पर होना होगा, तब R = 2 होगा, जो W से टकराता है। यह स्थिति अस्वीकार।<br>स्थिति W = 6, S = 3: Q = 5, अतः X = 2 और R = 4। शेष तल 1 पर V है।<br>V के ठीक ऊपर तल 2 पर X रहता है।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "The position(s) of how many letters will remain unchanged if each letter in the word BECLOUD is arranged in alphabetical order?",
+    "q_hi": "यदि शब्द BECLOUD के प्रत्येक अक्षर को वर्णानुक्रम में व्यवस्थित किया जाए, तो कितने अक्षरों की स्थिति अपरिवर्तित रहेगी?",
+    "op_en": [
+      "None",
+      "Two",
+      "One",
+      "Three"
+    ],
+    "op_hi": [
+      "एक भी नहीं",
+      "दो",
+      "एक",
+      "तीन"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Original word: B E C L O U D<br>Alphabetical order: B C D E L O U<br>Compare position by position: only B (1st place) stays in the same place.<br>Answer: One<br><br><b>Solution (HI):</b><br>मूल शब्द: B E C L O U D<br>वर्णानुक्रम में: B C D E L O U<br>दोनों को स्थान-दर-स्थान मिलाने पर केवल B (पहला स्थान) अपनी जगह पर रहता है।<br>उत्तर: एक"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "J is the daughter of L. L is the mother of O. O is the son of P. P is the _____ of J.",
+    "q_hi": "J, L की पुत्री है। L, O की माता है। O, P का पुत्र है। P, J का _______ है।",
+    "op_en": [
+      "Son",
+      "Father",
+      "Husband",
+      "Brother"
+    ],
+    "op_hi": [
+      "पुत्र",
+      "पिता",
+      "पति",
+      "भाई"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>L is the mother of O, and O is the son of P, so P is O's father, i.e. L's husband.<br>J is L's daughter, so J and O are siblings.<br>Hence P is the father of J.<br>Answer: Father<br><br><b>Solution (HI):</b><br>L, O की माता है और O, P का पुत्र है, अतः P, O का पिता है, यानी L का पति है।<br>J, L की पुत्री है, इसलिए J और O भाई-बहन हैं।<br>अतः P, J का पिता है।<br>उत्तर: पिता"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Seven boxes I, J, K, L, Q, R and S are kept one over the other but not necessarily in the same order. Q is kept second from the top and R is kept second from the bottom. S is kept at one of the positions below R. Only I is kept between Q and K. L is kept at one of the positions above Q. How many boxes are kept between S and L?",
+    "q_hi": "सात डिब्बे I, J, K, L, Q, R और S एक के ऊपर एक रखे गए हैं, परंतु आवश्यक नहीं कि वे इसी क्रम में रखे गए हों। Q को ऊपर से दूसरे स्थान पर रखा गया है तथा R को नीचे से दूसरे स्थान पर रखा गया है। S को R के नीचे किसी एक स्थान पर रखा गया है। Q और K के बीच केवल I को रखा गया है। L को Q के ऊपर किसी एक स्थान पर रखा गया है। S और L के बीच कितने डिब्बे रखे गए हैं?",
+    "op_en": [
+      "Six",
+      "Three",
+      "Five",
+      "Four"
+    ],
+    "op_hi": [
+      "छह",
+      "तीन",
+      "पाँच",
+      "चार"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Number the positions 1 to 7 from the top. Q is at 2 and R is at 6.<br>S is below R, so S is at 7. L is above Q, so L is at 1.<br>Only I lies between Q and K, so I is at 3 and K is at 4. J takes the remaining place, 5.<br>Order from the top: L, Q, I, K, J, R, S.<br>Between L (1) and S (7) there are 5 boxes.<br>Answer: Five<br><br><b>Solution (HI):</b><br>ऊपर से स्थानों को 1 से 7 तक क्रमांकित करें। Q स्थान 2 पर और R स्थान 6 पर है।<br>S, R के नीचे है, अतः S स्थान 7 पर है। L, Q के ऊपर है, अतः L स्थान 1 पर है।<br>Q और K के बीच केवल I है, अतः I स्थान 3 पर और K स्थान 4 पर है। बचा हुआ स्थान 5, J को मिलता है।<br>ऊपर से क्रम: L, Q, I, K, J, R, S।<br>L (1) और S (7) के बीच 5 डिब्बे हैं।<br>उत्तर: पाँच"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Refer to the following letter, number, symbol series and answer the question. Counting to be done from left to right only.<br>(Left) D R @ # 6 5 ! B 2 3 % ! C @ N E 7 9 ! @ Q V P (Right)<br>If all the letters are dropped from the series, which of the following will be fifth from the left?",
+    "q_hi": "निम्नलिखित अक्षर, संख्या, प्रतीक श्रृंखला को देखें और प्रश्न का उत्तर दें। गिनती केवल बाएँ से दाएँ की जानी है।<br>(बाएँ) D R @ # 6 5 ! B 2 3 % ! C @ N E 7 9 ! @ Q V P (दाएँ)<br>यदि श्रृंखला से सभी अक्षर हटा दिए जाएँ, तो निम्नलिखित में से कौन-सा बाएँ से पाँचवें स्थान पर होगा?",
+    "op_en": [
+      "5",
+      "#",
+      "!",
+      "2"
+    ],
+    "op_hi": [
+      "5",
+      "#",
+      "!",
+      "2"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>After dropping all the letters, the series becomes:<br>@ # 6 5 ! 2 3 % ! @ 7 9 ! @<br>The 5th element from the left is !.<br>Answer: !<br><br><b>Solution (HI):</b><br>सभी अक्षर हटाने पर श्रृंखला यह बनती है:<br>@ # 6 5 ! 2 3 % ! @ 7 9 ! @<br>बाएँ से पाँचवाँ तत्व ! है।<br>उत्तर: !"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "In the following triads, each group of letters is related to the subsequent one following a certain logic. Select from the given options, the one that follows the same logic.<br>SINK - IKNS - KNIS<br>TOPS - OSPT - SPOT",
+    "q_hi": "निम्नलिखित त्रिकों में, अक्षरों का प्रत्येक समूह एक निश्चित तर्क का अनुसरण करते हुए अगले अक्षर-समूह से संबंधित है। दिए गए विकल्पों में से उस विकल्प का चयन करें, जो समान तर्क का अनुसरण करता हो।<br>SINK - IKNS - KNIS<br>TOPS - OSPT - SPOT",
+    "op_en": [
+      "BLUE - LEUB - EULB",
+      "MEAT - EMAT - TEAM",
+      "AWES - AEWS - SEWA",
+      "PLUS - LPUS - SLUP"
+    ],
+    "op_hi": [
+      "BLUE - LEUB - EULB",
+      "MEAT - EMAT - TEAM",
+      "AWES - AEWS - SEWA",
+      "PLUS - LPUS - SLUP"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Step 1: write the letters in positions 2, 4, 3, 1 (SINK → IKNS; TOPS → OSPT).<br>Step 2: write the letters in positions 2, 3, 1, 4 (IKNS → KNIS; OSPT → SPOT).<br>BLUE → (2,4,3,1) LEUB → (2,3,1,4) EULB. This matches.<br>Answer: BLUE - LEUB - EULB<br><br><b>Solution (HI):</b><br>पहला चरण: अक्षरों को स्थान 2, 4, 3, 1 के क्रम में लिखें (SINK → IKNS; TOPS → OSPT)।<br>दूसरा चरण: अक्षरों को स्थान 2, 3, 1, 4 के क्रम में लिखें (IKNS → KNIS; OSPT → SPOT)।<br>BLUE → (2,4,3,1) LEUB → (2,3,1,4) EULB। यह नियम से मेल खाता है।<br>उत्तर: BLUE - LEUB - EULB"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Each vowel in the word NEWSPAPER is changed to the second letter preceding it in the English alphabetical order AND each consonant is changed to the letter immediately following it in the English alphabetical order. Which of the following letters will appear exactly twice in the group of letters thus formed? (Assume alphabetical order is circular, where letter Z precedes letter A.)",
+    "q_hi": "शब्द NEWSPAPER में प्रत्येक स्वर को अंग्रेज़ी वर्णमाला क्रम में उसके पहले वाले दूसरे अक्षर (second letter preceding) से बदल दिया जाता है तथा प्रत्येक व्यंजन को अंग्रेज़ी वर्णमाला क्रम में उसके ठीक बाद वाले अक्षर से बदल दिया जाता है। इस प्रकार बने अक्षरों के समूह में निम्नलिखित में से कौन-सा अक्षर ठीक दो बार आएगा? (मान लीजिए कि वर्णमाला क्रम वृत्तीय है, जहाँ अक्षर A से ठीक पहले अक्षर Z आता है।)",
+    "op_en": [
+      "K",
+      "Q",
+      "O",
+      "T"
+    ],
+    "op_hi": [
+      "K",
+      "Q",
+      "O",
+      "T"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Vowels move 2 letters back: E→C, A→Y.<br>Consonants move 1 letter forward: N→O, W→X, S→T, P→Q, R→S.<br>NEWSPAPER → O C X T Q Y Q C S<br>Q appears twice (C also appears twice, but C is not an option).<br>Answer: Q<br><br><b>Solution (HI):</b><br>स्वर 2 अक्षर पीछे जाते हैं: E→C, A→Y।<br>व्यंजन 1 अक्षर आगे जाते हैं: N→O, W→X, S→T, P→Q, R→S।<br>NEWSPAPER → O C X T Q Y Q C S<br>Q दो बार आता है (C भी दो बार आता है, परंतु C विकल्प में नहीं है)।<br>उत्तर: Q"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Which of the following letter-clusters should replace # and % so that the pattern and relationship followed between the letter-cluster pair on the left side of :: is the same as that on the right side of :: ?<br># : NQO :: LOM : %",
+    "q_hi": "निम्नलिखित में से किन अक्षर-समूहों द्वारा # और % को प्रतिस्थापित किया जाना चाहिए ताकि :: के बाईं ओर के अक्षर-समूह युग्म के बीच अनुसरण किया गया पैटर्न और संबंध, :: के दाईं ओर के अक्षर-समूह युग्म के बीच अनुसरण किए गए पैटर्न और संबंध के समान हो?<br># : NQO :: LOM : %",
+    "op_en": [
+      "# = OKT % = GMN",
+      "# = SLK % = ZAH",
+      "# = SVT % = GJH",
+      "# = SCX % = SXH"
+    ],
+    "op_hi": [
+      "# = OKT % = GMN",
+      "# = SLK % = ZAH",
+      "# = SVT % = GJH",
+      "# = SCX % = SXH"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>In each pair, every letter of the first cluster moves 5 letters back to give the second cluster.<br>Left pair: SVT → S−5 = N, V−5 = Q, T−5 = O, giving NQO.<br>Right pair: LOM → L−5 = G, O−5 = J, M−5 = H, giving GJH.<br>Answer: # = SVT, % = GJH<br><br><b>Solution (HI):</b><br>प्रत्येक युग्म में पहले समूह का हर अक्षर 5 स्थान पीछे जाकर दूसरा समूह बनाता है।<br>बायाँ युग्म: SVT → S−5 = N, V−5 = Q, T−5 = O, यानी NQO।<br>दायाँ युग्म: LOM → L−5 = G, O−5 = J, M−5 = H, यानी GJH।<br>उत्तर: # = SVT, % = GJH"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Salim starts from Point A and drives 17 km towards East. He then takes a left turn, drives 15 km, turns left and drives 19 km. He then takes a left turn and drives 17 km. He takes a final left turn, drives 2 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90-degree turns only unless specified.)",
+    "q_hi": "सलीम बिंदु A से चलना शुरू करता है और पूर्व दिशा में 17 km गाड़ी चलाता है। फिर वह बाएं मुड़ता है, 15 km गाड़ी चलाता है, बाएं मुड़ता है और 19 km गाड़ी चलाता है। इसके बाद वह बाएं मुड़ता है और 17 km गाड़ी चलाता है। अंत में वह बाएं मुड़ता है, 2 km गाड़ी चलाता है और बिंदु P पर रुक जाता है। वापस बिंदु A तक पहुँचने के लिए उसे कितनी दूर (न्यूनतम दूरी) और किस दिशा में गाड़ी चलानी चाहिए? (जब तक निर्दिष्ट न किया जाए, सभी मोड़ केवल 90-डिग्री के मोड़ होंगे।)",
+    "op_en": [
+      "3 km to the West",
+      "1 km to the East",
+      "4 km to the North",
+      "2 km to the North"
+    ],
+    "op_hi": [
+      "पश्चिम की ओर 3 km",
+      "पूर्व की ओर 1 km",
+      "उत्तर की ओर 4 km",
+      "उत्तर की ओर 2 km"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Take A = (0, 0), with East as +x and North as +y.<br>17 km East → (17, 0)<br>Left turn, 15 km North → (17, 15)<br>Left turn, 19 km West → (−2, 15)<br>Left turn, 17 km South → (−2, −2)<br>Left turn, 2 km East → P = (0, −2)<br>P is 2 km due South of A, so he must drive 2 km to the North.<br>Answer: 2 km to the North<br><br><b>Solution (HI):</b><br>A = (0, 0) मानें, जहाँ पूर्व +x और उत्तर +y दिशा है।<br>पूर्व में 17 km → (17, 0)<br>बाएँ मुड़कर उत्तर में 15 km → (17, 15)<br>बाएँ मुड़कर पश्चिम में 19 km → (−2, 15)<br>बाएँ मुड़कर दक्षिण में 17 km → (−2, −2)<br>बाएँ मुड़कर पूर्व में 2 km → P = (0, −2)<br>P, A से ठीक 2 km दक्षिण में है, अतः उसे उत्तर की ओर 2 km चलना होगा।<br>उत्तर: उत्तर की ओर 2 km"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Refer to the following number, symbol series and answer the question. Counting to be done from left to right only. All numbers are single digit numbers.<br>(Left) # 3 5 % 6 + 9 2 7 ! 8 * 1 + ! Ω @ (Right)<br>How many such numbers are there, each of which is immediately preceded by a number and also immediately followed by a symbol?",
+    "q_hi": "निम्नलिखित संख्या, प्रतीक शृंखला का संदर्भ लीजिए और दिए गए प्रश्न का उत्तर दीजिए। गिनती केवल बाएं से दाएं की जानी है। सभी संख्याएँ एकल-अंकीय संख्याएँ हैं।<br>(बाएं) # 3 5 % 6 + 9 2 7 ! 8 * 1 + ! Ω @ (दाएं)<br>ऐसी कितनी संख्याएँ हैं, जिनमें से प्रत्येक के ठीक पहले एक संख्या है और ठीक बाद में एक प्रतीक है?",
+    "op_en": [
+      "Two",
+      "Three",
+      "One",
+      "Four"
+    ],
+    "op_hi": [
+      "दो",
+      "तीन",
+      "एक",
+      "चार"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Pattern required: Number – <b>Number</b> – Symbol.<br>3 <b>5</b> % → qualifies.<br>2 <b>7</b> ! → qualifies.<br>No other number fits. For example, 6, 9, 8 and 1 are preceded by a symbol, and 2 is followed by a number.<br>Total = 2.<br><br><b>Solution (HI):</b><br>आवश्यक क्रम: संख्या – <b>संख्या</b> – प्रतीक।<br>3 <b>5</b> % → सही।<br>2 <b>7</b> ! → सही।<br>अन्य कोई संख्या इस शर्त को पूरा नहीं करती।<br>कुल = 2।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Refer to the following letter series and answer the question. (Counting to be done from left to right only)<br>(Left) J E E J M V O U L B F U I H Z N O I O I V J (Right)<br>How many such consonants are there, each of which is immediately preceded by a consonant and also immediately followed by a consonant?",
+    "q_hi": "निम्नलिखित अक्षर श्रृंखला का संदर्भ लीजिए तथा दिए गए प्रश्न का उत्तर दीजिए। (गिनती केवल बाएं से दाएं की जानी है।)<br>(बाएं) J E E J M V O U L B F U I H Z N O I O I V J (दाएं)<br>ऐसे कितने व्यंजन हैं, जिनमें से प्रत्येक के ठीक पहले एक व्यंजन है और ठीक बाद में भी एक व्यंजन है?",
+    "op_en": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "op_hi": [
+      "3",
+      "5",
+      "4",
+      "2"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Pattern required: Consonant – <b>Consonant</b> – Consonant.<br>J <b>M</b> V → qualifies.<br>L <b>B</b> F → qualifies.<br>H <b>Z</b> N → qualifies.<br>No other consonant fits. For example, V is followed by O and F is followed by U.<br>Total = 3.<br><br><b>Solution (HI):</b><br>आवश्यक क्रम: व्यंजन – <b>व्यंजन</b> – व्यंजन।<br>J <b>M</b> V → सही।<br>L <b>B</b> F → सही।<br>H <b>Z</b> N → सही।<br>अन्य कोई व्यंजन इस शर्त को पूरा नहीं करता।<br>कुल = 3।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "In a certain code language,<br>A + B means ‘A is the mother of B’,<br>A – B means ‘A is the brother of B’,<br>A x B means ‘A is the wife of B’,<br>A % B means ‘A is the father of B’, and<br>A # B means ‘A is the daughter of B’.<br>Based on the above, how is P related to V if ‘V # K # T x P’?",
+    "q_hi": "एक निश्चित कूट भाषा में,<br>A + B का अर्थ है कि 'A, B की माता है',<br>A – B का अर्थ है कि 'A, B का भाई है',<br>A x B का अर्थ है कि 'A, B की पत्नी है',<br>A % B का अर्थ है कि 'A, B का पिता है', और<br>A # B का अर्थ है कि 'A, B की पुत्री है'।<br>उपरोक्त के आधार पर, यदि ‘V # K # T x P’ है, तो P का V से क्या संबंध है?",
+    "op_en": [
+      "Mother's father",
+      "Daughter's daughter",
+      "Daughter's son",
+      "Mother's mother"
+    ],
+    "op_hi": [
+      "माता के पिता",
+      "पुत्री की पुत्री",
+      "पुत्री का पुत्र",
+      "माता की माता"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>V # K → V is the daughter of K.<br>K # T → K is the daughter of T, so K is V's mother.<br>T x P → T is the wife of P, so P is K's father.<br>Therefore, P is V's mother's father.<br><br><b>Solution (HI):</b><br>V # K → V, K की पुत्री है।<br>K # T → K, T की पुत्री है, अतः K, V की माता है।<br>T x P → T, P की पत्नी है, अतः P, K का पिता है।<br>इसलिए P, V की माता के पिता हैं।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which is the one that does NOT belong to that group?<br>(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+    "q_hi": "अंग्रेज़ी वर्णमाला क्रम पर आधारित, निम्नलिखित चार अक्षर-समूहों में से तीन एक निश्चित तरीके से समान हैं और इस प्रकार वे एक ग्रुप बनाते हैं। कौन-सा अक्षर-समूह उस ग्रुप से संबंधित नहीं है?<br>(नोट: असंगत अक्षर-समूह, व्यंजनों/स्वरों की संख्या या उनकी स्थिति पर आधारित नहीं है।)",
+    "op_en": [
+      "CGL",
+      "BFK",
+      "DHM",
+      "EIO"
+    ],
+    "op_hi": [
+      "CGL",
+      "BFK",
+      "DHM",
+      "EIO"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>CGL: 3, 7, 12 → +4, +5<br>BFK: 2, 6, 11 → +4, +5<br>DHM: 4, 8, 13 → +4, +5<br>EIO: 5, 9, 15 → +4, +6<br>EIO breaks the pattern, so it is the odd one out.<br><br><b>Solution (HI):</b><br>CGL: 3, 7, 12 → +4, +5<br>BFK: 2, 6, 11 → +4, +5<br>DHM: 4, 8, 13 → +4, +5<br>EIO: 5, 9, 15 → +4, +6<br>EIO का पैटर्न अलग है, अतः यही असंगत है।"
+  }
+]
