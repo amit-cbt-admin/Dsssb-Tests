@@ -1,0 +1,422 @@
+[
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Percentage",
+    "difficulty": "Easy",
+    "q_en": "Two plumbers, X and Y, are paid a total of ₹990 per day by their employer. If X is paid 140% of the sum paid to Y, then how much is Y paid (in ₹, rounded off to one decimal place) per day?",
+    "q_hi": "दो प्लंबरों, X और Y को उनके नियोक्ता द्वारा प्रतिदिन कुल ₹990 का भुगतान किया जाता है। यदि X को Y को दी गई राशि का 140% भुगतान किया जाता है, तो Y को प्रतिदिन कितना (₹ में, एक दशमलव स्थान तक पूर्णांकित) भुगतान किया जाता है?",
+    "op_en": [
+      "462.5",
+      "312.5",
+      "412.5",
+      "362.5"
+    ],
+    "op_hi": [
+      "462.5",
+      "312.5",
+      "412.5",
+      "362.5"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Let the daily wage of Y be ₹!y!.<br>Daily wage of X != 140!% of !y = 1.4y!.<br>Total daily payment: !y + 1.4y = 990 \\\\Rightarrow 2.4y = 990!.<br>!y = \\\\dfrac{990}{2.4} = \\\\dfrac{9,900}{24} = 412.5!.<br>Therefore, Y is paid ₹!412.5! per day.<br><br><b>Solution (HI):</b><br>माना Y की दैनिक मजदूरी ₹!y! है।<br>X की दैनिक मजदूरी != y! का !140!% != 1.4y!।<br>कुल दैनिक भुगतान: !y + 1.4y = 990 \\\\Rightarrow 2.4y = 990!।<br>!y = \\\\dfrac{990}{2.4} = \\\\dfrac{9,900}{24} = 412.5!।<br>अतः Y को प्रतिदिन ₹!412.5! का भुगतान किया जाता है।<br><br><b>Short Trick:</b><br>Ratio !X : Y = 140 : 100 = 7 : 5!.<br>Share of Y != 990 \\\\times \\\\dfrac{5}{12} = 82.5 \\\\times 5 = 412.5!.<br><br><b>Final Answer:</b> ₹!412.5!"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Profit and Loss",
+    "difficulty": "Easy",
+    "q_en": "A retailer buys an electronic item for ₹245. His overhead expenses are ₹5. He sells the electronic item for ₹300 and makes x% profit. The value of x is:",
+    "q_hi": "एक खुदरा विक्रेता एक इलेक्ट्रॉनिक वस्तु ₹245 में खरीदता है। उसका उपरि व्यय ₹5 है। वह उस इलेक्ट्रॉनिक वस्तु को ₹300 में बेचता है और x% लाभ कमाता है। x का मान है:",
+    "op_en": [
+      "20",
+      "10",
+      "15",
+      "40"
+    ],
+    "op_hi": [
+      "20",
+      "10",
+      "15",
+      "40"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Total Cost Price (CP) != 245 + 5 =! ₹!250!.<br>Selling Price (SP) != ! ₹!300!.<br>Profit != 300 - 250 =! ₹!50!.<br>Profit percentage !x = \\\\dfrac{50}{250} \\\\times 100 = 20!%.<br><br><b>Solution (HI):</b><br>कुल क्रय मूल्य (CP) != 245 + 5 =! ₹!250!।<br>विक्रय मूल्य (SP) != ! ₹!300!।<br>लाभ != 300 - 250 =! ₹!50!।<br>लाभ प्रतिशत !x = \\\\dfrac{50}{250} \\\\times 100 = 20!%।<br><br><b>Short Trick:</b><br>Total CP != 250!, SP != 300 \\\\Rightarrow \\\\text{Profit} = \\\\dfrac{50}{250} = \\\\dfrac{1}{5} = 20!%.<br><br><b>Final Answer:</b> !20!"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Easy",
+    "q_en": "If 78% of the first number is equal to 34% of the second number, then what is the ratio of the first number and the second number?",
+    "q_hi": "यदि पहली संख्या का 78% दूसरी संख्या के 34% के बराबर है, तो पहली संख्या और दूसरी संख्या का अनुपात क्या है?",
+    "op_en": [
+      "17:39",
+      "15:41",
+      "18:42",
+      "16:44"
+    ],
+    "op_hi": [
+      "17:39",
+      "15:41",
+      "18:42",
+      "16:44"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Let the first number be !x! and the second number be !y!.<br>Given: !78!% of !x = 34!% of !y!.<br>!\\\\dfrac{78}{100}x = \\\\dfrac{34}{100}y \\\\Rightarrow 78x = 34y!.<br>!\\\\dfrac{x}{y} = \\\\dfrac{34}{78} = \\\\dfrac{17}{39} \\\\Rightarrow 17:39!.<br><br><b>Solution (HI):</b><br>माना पहली संख्या !x! और दूसरी संख्या !y! है।<br>दिया है: !x! का !78!% != y! का !34!%।<br>!\\\\dfrac{78}{100}x = \\\\dfrac{34}{100}y \\\\Rightarrow 78x = 34y!।<br>!\\\\dfrac{x}{y} = \\\\dfrac{34}{78} = \\\\dfrac{17}{39} \\\\Rightarrow 17:39!।<br><br><b>Short Trick:</b><br>!x : y = 34 : 78 \\\\Rightarrow 17 : 39!.<br><br><b>Final Answer:</b> !17:39!"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Simplification",
+    "difficulty": "Easy",
+    "q_en": "Simplify: !\\\\dfrac{\\\\sqrt[3]{4,096}}{\\\\sqrt[4]{10,000}} \\\\times \\\\dfrac{5}{48} \\\\times 66!",
+    "q_hi": "सरल करें: !\\\\dfrac{\\\\sqrt[3]{4,096}}{\\\\sqrt[4]{10,000}} \\\\times \\\\dfrac{5}{48} \\\\times 66!",
+    "op_en": [
+      "3",
+      "20",
+      "11",
+      "8"
+    ],
+    "op_hi": [
+      "3",
+      "20",
+      "11",
+      "8"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Cube root of !4,096!: !\\\\sqrt[3]{4,096} = 16! (since !16^3 = 4,096!).<br>Fourth root of !10,000!: !\\\\sqrt[4]{10,000} = 10! (since !10^4 = 10,000!).<br>Substitute these values into the expression:<br>!\\\\dfrac{16}{10} \\\\times \\\\dfrac{5}{48} \\\\times 66 \\\\Rightarrow \\\\dfrac{1}{2} \\\\times \\\\dfrac{1}{3} \\\\times 66 = 11!.<br><br><b>Solution (HI):</b><br>!4,096! का घनमूल: !\\\\sqrt[3]{4,096} = 16! (क्योंकि !16^3 = 4,096!)।<br>!10,000! का चतुर्थ मूल: !\\\\sqrt[4]{10,000} = 10! (क्योंकि !10^4 = 10,000!)।<br>व्यंजक में मान रखने पर:<br>!\\\\dfrac{16}{10} \\\\times \\\\dfrac{5}{48} \\\\times 66 \\\\Rightarrow \\\\dfrac{1}{2} \\\\times \\\\dfrac{1}{3} \\\\times 66 = 11!।<br><br><b>Short Trick:</b><br>!\\\\dfrac{16}{48} = \\\\dfrac{1}{3}! and !\\\\dfrac{5}{10} = \\\\dfrac{1}{2} \\\\Rightarrow \\\\dfrac{66}{6} = 11!.<br><br><b>Final Answer:</b> !11!"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Boats and Streams",
+    "difficulty": "Easy",
+    "q_en": "A boat moves upstream at 9 km/hr. The speed of the stream is 3 km/hr. What is the boat’s downstream speed?",
+    "q_hi": "एक नाव धारा के प्रतिकूल 9 km/hr की चाल से चलती है। धारा की चाल 3 km/hr है। नाव की धारा के अनुकूल चाल क्या है?",
+    "op_en": [
+      "10 km/hr",
+      "15 km/hr",
+      "18 km/hr",
+      "25 km/hr"
+    ],
+    "op_hi": [
+      "10 km/hr",
+      "15 km/hr",
+      "18 km/hr",
+      "25 km/hr"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Upstream speed != u - v = 9! km/hr, and speed of stream !v = 3! km/hr.<br>Speed of boat in still water !u = 9 + 3 = 12! km/hr.<br>Downstream speed != u + v = 12 + 3 = 15! km/hr.<br><br><b>Solution (HI):</b><br>धारा के प्रतिकूल चाल != u - v = 9! km/hr, तथा धारा की चाल !v = 3! km/hr है।<br>शांत जल में नाव की चाल !u = 9 + 3 = 12! km/hr।<br>धारा के अनुकूल चाल != u + v = 12 + 3 = 15! km/hr।<br><br><b>Short Trick:</b><br>Downstream speed != \\\\text{Upstream} + 2v = 9 + (2 \\\\times 3) = 15! km/hr.<br><br><b>Final Answer:</b> !15! km/hr"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Percentage",
+    "difficulty": "Easy",
+    "q_en": "By how much is !65!% of !55! greater than !\\\\dfrac{2}{5}! of !55!?",
+    "q_hi": "!55! का !65!%, !55! के !\\\\dfrac{2}{5}! भाग से कितना अधिक है?",
+    "op_en": [
+      "13.75",
+      "10.75",
+      "11.75",
+      "75"
+    ],
+    "op_hi": [
+      "13.75",
+      "10.75",
+      "11.75",
+      "75"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>First value: !65!% of !55 = \\\\dfrac{65}{100} \\\\times 55 = 35.75!.<br>Second value: !\\\\dfrac{2}{5}! of !55 = 2 \\\\times 11 = 22!.<br>Difference != 35.75 - 22 = 13.75!.<br><br><b>Solution (HI):</b><br>पहला मान: !55! का !65!% != \\\\dfrac{65}{100} \\\\times 55 = 35.75!।<br>दूसरा मान: !55! का !\\\\dfrac{2}{5} = 2 \\\\times 11 = 22!।<br>अंतर != 35.75 - 22 = 13.75!।<br><br><b>Short Trick:</b><br>!\\\\dfrac{2}{5} = 40!%, so difference != (65 - 40)!% of !55 = \\\\dfrac{1}{4} \\\\times 55 = 13.75!.<br><br><b>Final Answer:</b> !13.75!"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "q_en": "Arvind bought an article for ₹x. He sold it to Biru at a loss of 16%. Biru spent ₹159 on its transportation and sold it to Minu at a profit of 56%. If Minu bought it for ₹1755, then what is the value of x?",
+    "q_hi": "अरविंद ने एक वस्तु ₹x में खरीदी। उसने इसे 16% की हानि पर बीरू को बेच दिया। बीरू ने इसके परिवहन पर ₹159 खर्च किए और इसे 56% के लाभ पर मीनू को बेच दिया। यदि मीनू ने इसे ₹1,755 में खरीदा, तो x का मान क्या है?",
+    "op_en": [
+      "1174",
+      "1172",
+      "1111",
+      "1150"
+    ],
+    "op_hi": [
+      "1174",
+      "1172",
+      "1111",
+      "1150"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Biru sold the article to Minu at !56!% profit for ₹!1,755!.<br>Total Cost Price for Biru != 1,755 \\\\times \\\\dfrac{100}{156} = 1,755 \\\\times \\\\dfrac{25}{39} =! ₹!1,125!.<br>Subtracting ₹!159! transportation cost, Arvind's selling price != 1,125 - 159 =! ₹!966!.<br>Arvind sold at !16!% loss (!84!% of !x = 966!):<br>!x = 966 \\\\times \\\\dfrac{100}{84} = 11.5 \\\\times 100 = 1,150!.<br><br><b>Solution (HI):</b><br>बीरू ने वस्तु को !56!% लाभ पर मीनू को ₹!1,755! में बेचा।<br>बीरू के लिए कुल क्रय मूल्य != 1,755 \\\\times \\\\dfrac{100}{156} = 1,755 \\\\times \\\\dfrac{25}{39} =! ₹!1,125!।<br>₹!159! परिवहन खर्च घटाने पर, अरविंद का विक्रय मूल्य != 1,125 - 159 =! ₹!966!।<br>अरविंद ने !16!% हानि पर बेचा (!x! का !84!% != 966!):<br>!x = 966 \\\\times \\\\dfrac{100}{84} = 11.5 \\\\times 100 = 1,150!।<br><br><b>Short Trick:</b><br>!x = \\\\left(\\\\dfrac{1,755}{1.56} - 159\\\\right) \\\\div 0.84 = (1,125 - 159) \\\\div 0.84 = \\\\dfrac{966}{0.84} = 1,150!.<br><br><b>Final Answer:</b> !1,150!"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Simplification",
+    "difficulty": "Medium",
+    "q_en": "The simplified value of 42 - ( -4) × ( -13 - 3 - 5) ÷ [8 × { 6 + (-2) × (-5 )}] is:",
+    "q_hi": "42 - ( -4) × ( -13 - 3 - 5) ÷ [8 × { 6 + (-2) × (-5 )}] का सरलीकृत मान है:",
+    "op_en": [
+      "<img name=\"32923_441009_0_28159491_gqa_m_9_oct_q376_ob.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/b68da707528dab657b32d3c9e99d5de4e1e442f7dd3d0e51c7aea20215ae871f.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img name=\"32923_441009_0_28159491_gqa_m_9_oct_q376_od.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/d67301b987d0caa92a5db8fb4901030b408d75b3f4a79a4674b14d3b305cf411.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img name=\"32923_441009_0_28159491_gqa_m_9_oct_q376_oa.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/89c9a15ed0b379498ade1520cfc5aa95e61e6d40aff36c5d54e85ff8b6d23e60.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img name=\"32923_441009_0_28159491_gqa_m_9_oct_q376_oc.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/c371defb2e75715186ffdc8345ba4b4229c9e1302f80c87c82a43117da3bcf0d.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">"
+    ],
+    "op_hi": [
+      "<img name=\"32923_441009_0_28159491_gqa_m_9_oct_q376_ob.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/b68da707528dab657b32d3c9e99d5de4e1e442f7dd3d0e51c7aea20215ae871f.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img name=\"32923_441009_0_28159491_gqa_m_9_oct_q376_od.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/d67301b987d0caa92a5db8fb4901030b408d75b3f4a79a4674b14d3b305cf411.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img name=\"32923_441009_0_28159491_gqa_m_9_oct_q376_oa.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/89c9a15ed0b379498ade1520cfc5aa95e61e6d40aff36c5d54e85ff8b6d23e60.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img name=\"32923_441009_0_28159491_gqa_m_9_oct_q376_oc.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/c371defb2e75715186ffdc8345ba4b4229c9e1302f80c87c82a43117da3bcf0d.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Applying BODMAS rule:<br>Solve curly braces: !6 + (-2) \\\\times (-5) = 6 + 10 = 16!.<br>Solve square brackets: !8 \\\\times 16 = 128!.<br>Solve parentheses: !(-13 - 3 - 5) = -21!.<br>Substitute back: !42 - (-4) \\\\times (-21) \\\\div 128!.<br>!42 - \\\\dfrac{84}{128} \\\\Rightarrow 42 - \\\\dfrac{21}{32} = \\\\dfrac{1,344 - 21}{32} = \\\\dfrac{1,323}{32}!.<br><br><b>Solution (HI):</b><br>BODMAS नियम लागू करने पर:<br>मझला कोष्ठक हल करें: !6 + (-2) \\\\times (-5) = 6 + 10 = 16!।<br>बड़ा कोष्ठक हल करें: !8 \\\\times 16 = 128!।<br>छोटा कोष्ठक हल करें: !(-13 - 3 - 5) = -21!।<br>मान रखने पर: !42 - (-4) \\\\times (-21) \\\\div 128!।<br>!42 - \\\\dfrac{84}{128} \\\\Rightarrow 42 - \\\\dfrac{21}{32} = \\\\dfrac{1,344 - 21}{32} = \\\\dfrac{1,323}{32}!।<br><br><b>Short Trick:</b><br>!42 - \\\\dfrac{4 \\\\times 21}{8 \\\\times 16} = 42 - \\\\dfrac{21}{32} \\\\Rightarrow \\\\dfrac{1,323}{32}!.<br><br><b>Final Answer:</b> !\\\\dfrac{1,323}{32}!"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Medium",
+    "q_en": "A motorist covers a distance of 30 km in 51 minutes by moving at a speed of x kmph for the first 11 minutes, then moving at double the speed for the next 21 minutes and then again moving at his original speed for the rest of the journey. Then, x is equal to:",
+    "q_hi": "एक मोटर चालक 30 km की दूरी 51 मिनट में तय करता है; पहले 11 मिनट वह x kmph की चाल से चलता है, फिर अगले 21 मिनट दोगुनी चाल से चलता है और शेष यात्रा पुनः अपनी मूल चाल से तय करता है। तो x का मान बराबर है:",
+    "op_en": [
+      "25",
+      "22",
+      "28",
+      "30"
+    ],
+    "op_hi": [
+      "25",
+      "22",
+      "28",
+      "30"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Total time != 51! minutes.<br>Remaining time for the third part != 51 - (11 + 21) = 19! minutes.<br>Total time spent at speed !x! kmph != 11 + 19 = 30! minutes != \\\\dfrac{30}{60}! hours.<br>Time spent at speed !2x! kmph != 21! minutes != \\\\dfrac{21}{60}! hours.<br>Total distance != x \\\\times \\\\dfrac{30}{60} + 2x \\\\times \\\\dfrac{21}{60} = 30!.<br>!\\\\dfrac{30x + 42x}{60} = 30 \\\\Rightarrow 72x = 1,800 \\\\Rightarrow x = 25!.<br><br><b>Solution (HI):</b><br>कुल समय != 51! मिनट।<br>तीसरे भाग के लिए शेष समय != 51 - (11 + 21) = 19! मिनट।<br>!x! kmph की चाल से चला गया कुल समय != 11 + 19 = 30! मिनट != \\\\dfrac{30}{60}! घंटे।<br>!2x! kmph की चाल से चला गया समय != 21! मिनट != \\\\dfrac{21}{60}! घंटे।<br>कुल दूरी != x \\\\times \\\\dfrac{30}{60} + 2x \\\\times \\\\dfrac{21}{60} = 30!।<br>!\\\\dfrac{30x + 42x}{60} = 30 \\\\Rightarrow 72x = 1,800 \\\\Rightarrow x = 25!।<br><br><b>Short Trick:</b><br>Equivalent minutes at speed !x = 11 + (2 \\\\times 21) + 19 = 72! min != 1.2! hr.<br>!x = \\\\dfrac{30}{1.2} = 25!.<br><br><b>Final Answer:</b> !25!"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Unitary Method",
+    "difficulty": "Easy",
+    "q_en": "If 4 lines of a print, in a column of a book, contain 37 words, how many words will a column of 80 lines contain?",
+    "q_hi": "यदि किसी पुस्तक के एक कॉलम में मुद्रण की 4 पंक्तियों में 37 शब्द हैं, तो 80 पंक्तियों के कॉलम में कितने शब्द होंगे?",
+    "op_en": [
+      "740",
+      "736",
+      "744",
+      "750"
+    ],
+    "op_hi": [
+      "740",
+      "736",
+      "744",
+      "750"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Number of words in !4! lines != 37!.<br>Number of words in !1! line != \\\\dfrac{37}{4}!.<br>Number of words in !80! lines != \\\\dfrac{37}{4} \\\\times 80 = 37 \\\\times 20 = 740!.<br><br><b>Solution (HI):</b><br>!4! पंक्तियों में शब्दों की संख्या != 37!।<br>!1! पंक्ति में शब्दों की संख्या != \\\\dfrac{37}{4}!।<br>!80! पंक्तियों में शब्दों की संख्या != \\\\dfrac{37}{4} \\\\times 80 = 37 \\\\times 20 = 740!।<br><br><b>Short Trick:</b><br>!80! lines is !20! times !4! lines !\\\\Rightarrow 37 \\\\times 20 = 740!.<br><br><b>Final Answer:</b> !740!"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Partnership",
+    "difficulty": "Easy",
+    "q_en": "Nisha, Sameer and Rupesh invest ₹720, ₹540, and ₹820, respectively, in a business. If they divide a profit of ₹1300, then find the share of profit received by Nisha.",
+    "q_hi": "निशा, समीर और रूपेश एक व्यवसाय में क्रमशः ₹720, ₹540 और ₹820 का निवेश करते हैं। यदि वे ₹1,300 का लाभ बाँटते हैं, तो निशा को प्राप्त लाभ का हिस्सा ज्ञात कीजिए।",
+    "op_en": [
+      "₹350",
+      "₹450",
+      "₹600",
+      "₹400"
+    ],
+    "op_hi": [
+      "₹350",
+      "₹450",
+      "₹600",
+      "₹400"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Ratio of investments of Nisha, Sameer, and Rupesh != 720 : 540 : 820!.<br>Dividing by !20!, the ratio simplifies to !36 : 27 : 41!.<br>Sum of ratio parts != 36 + 27 + 41 = 104!.<br>Nisha's share of profit != 1,300 \\\\times \\\\dfrac{36}{104} = 12.5 \\\\times 36 =! ₹!450!.<br><br><b>Solution (HI):</b><br>निशा, समीर और रूपेश के निवेश का अनुपात != 720 : 540 : 820!।<br>!20! से भाग देने पर सरल अनुपात !36 : 27 : 41! प्राप्त होता है।<br>अनुपातिक भागों का योग != 36 + 27 + 41 = 104!।<br>लाभ में निशा का हिस्सा != 1,300 \\\\times \\\\dfrac{36}{104} = 12.5 \\\\times 36 =! ₹!450!।<br><br><b>Short Trick:</b><br>Total investment != 720 + 540 + 820 = 2,080!.<br>Nisha's share != \\\\dfrac{720}{2,080} \\\\times 1,300 = \\\\dfrac{9}{26} \\\\times 1,300 = 9 \\\\times 50 =! ₹!450!.<br><br><b>Final Answer:</b> ₹!450!"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Problems on Ages",
+    "difficulty": "Easy",
+    "q_en": "The present ages of Kuldeep and Mandeep are in the ratio of !5 : 4! respectively. After !3\\\\dfrac{1}{2}! years from now, the ratio of Kuldeep's age to Mandeep's age will be !7 : 6!. What is the present age of Mandeep?",
+    "q_hi": "कुलदीप और मनदीप की वर्तमान आयु का अनुपात क्रमशः !5 : 4! है। अब से !3\\\\dfrac{1}{2}! वर्ष बाद, कुलदीप की आयु का मनदीप की आयु से अनुपात !7 : 6! हो जाएगा। मनदीप की वर्तमान आयु क्या है?",
+    "op_en": [
+      "12 years",
+      "4 years",
+      "7 years",
+      "15 years"
+    ],
+    "op_hi": [
+      "12 वर्ष",
+      "4 वर्ष",
+      "7 वर्ष",
+      "15 वर्ष"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Let the present ages of Kuldeep and Mandeep be !5x! and !4x! years.<br>After !3\\\\dfrac{1}{2} = 3.5! years, !\\\\dfrac{5x + 3.5}{4x + 3.5} = \\\\dfrac{7}{6}!.<br>Cross-multiplying: !6(5x + 3.5) = 7(4x + 3.5)!.<br>!30x + 21 = 28x + 24.5 \\\\Rightarrow 2x = 3.5 \\\\Rightarrow x = 1.75!.<br>Present age of Mandeep != 4x = 4 \\\\times 1.75 = 7! years.<br><br><b>Solution (HI):</b><br>माना कुलदीप और मनदीप की वर्तमान आयु क्रमशः !5x! और !4x! वर्ष है।<br>!3\\\\dfrac{1}{2} = 3.5! वर्ष बाद, !\\\\dfrac{5x + 3.5}{4x + 3.5} = \\\\dfrac{7}{6}!।<br>तिर्यक गुणा करने पर: !6(5x + 3.5) = 7(4x + 3.5)!।<br>!30x + 21 = 28x + 24.5 \\\\Rightarrow 2x = 3.5 \\\\Rightarrow x = 1.75!।<br>मनदीप की वर्तमान आयु != 4x = 4 \\\\times 1.75 = 7! वर्ष।<br><br><b>Short Trick:</b><br>Ratio shifts from !5:4! to !7:6! (equal gap of !1! unit, increase of !2! units).<br>!2! units != 3.5! years !\\\\Rightarrow 4! units != 7! years.<br><br><b>Final Answer:</b> !7! years"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Time and Work",
+    "difficulty": "Easy",
+    "q_en": "A can complete a piece of work in 30 days, and B can complete the same work in 20 days. They begin the work together, but A leaves after some days. B alone completes the remaining work in 15 days. After how many days did A leave the work?",
+    "q_hi": "A एक कार्य को 30 दिनों में पूरा कर सकता है, और B उसी कार्य को 20 दिनों में पूरा कर सकता है। वे एक साथ कार्य शुरू करते हैं, लेकिन A कुछ दिनों के बाद कार्य छोड़ देता है। B अकेले शेष कार्य को 15 दिनों में पूरा करता है। A ने कितने दिनों के बाद कार्य छोड़ा?",
+    "op_en": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "op_hi": [
+      "2",
+      "4",
+      "3",
+      "5"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Let total work != \\\\text{LCM}(30, 20) = 60! units.<br>Efficiency of A != \\\\dfrac{60}{30} = 2! units/day.<br>Efficiency of B != \\\\dfrac{60}{20} = 3! units/day.<br>Work done by B alone in the last !15! days != 15 \\\\times 3 = 45! units.<br>Remaining work done together by A and B != 60 - 45 = 15! units.<br>Combined efficiency of A and B != 2 + 3 = 5! units/day.<br>Number of days A worked != \\\\dfrac{15}{5} = 3! days.<br><br><b>Solution (HI):</b><br>माना कुल कार्य != \\\\text{LCM}(30, 20) = 60! इकाई है।<br>A की कार्यक्षमता != \\\\dfrac{60}{30} = 2! इकाई/दिन।<br>B की कार्यक्षमता != \\\\dfrac{60}{20} = 3! इकाई/दिन।<br>अंतिम !15! दिनों में B द्वारा अकेले किया गया कार्य != 15 \\\\times 3 = 45! इकाई।<br>A और B द्वारा मिलकर किया गया शेष कार्य != 60 - 45 = 15! इकाई।<br>A और B की संयुक्त कार्यक्षमता != 2 + 3 = 5! इकाई/दिन।<br>A द्वारा कार्य किए गए दिनों की संख्या != \\\\dfrac{15}{5} = 3! दिन।<br><br><b>Short Trick:</b><br>B does !\\\\dfrac{15}{20} = \\\\dfrac{3}{4}! of the work alone, so !\\\\dfrac{1}{4}! work was done together.<br>Time together != \\\\dfrac{1}{4} \\\\times \\\\dfrac{30 \\\\times 20}{30 + 20} = \\\\dfrac{1}{4} \\\\times 12 = 3! days.<br><br><b>Final Answer:</b> !3!"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Simplification",
+    "difficulty": "Easy",
+    "q_en": "Simplify: !13 \\\\times (20 \\\\times 4^2) \\\\div 12 + 66 - 24!",
+    "q_hi": "सरल करें: !13 \\\\times (20 \\\\times 4^2) \\\\div 12 + 66 - 24!",
+    "op_en": [
+      "!\\\\dfrac{1,166}{3}!",
+      "<img name=\"32923_441009_0_28159491_gqa_at_740_set1_q580_ob.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/aad5970d980222064d8b3dab64f52ce9e8b9a1db195e938713189d6d57dbff37.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "!\\\\dfrac{1,165}{3}!",
+      "<img name=\"32923_441009_0_28159491_gqa_at_740_set1_q580_od.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/197f24355d6db591f9e0eda10529f7cb5901a66d0540211c594d94ef4b021fe1.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">"
+    ],
+    "op_hi": [
+      "!\\\\dfrac{1,166}{3}!",
+      "<img name=\"32923_441009_0_28159491_gqa_at_740_set1_q580_ob.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/aad5970d980222064d8b3dab64f52ce9e8b9a1db195e938713189d6d57dbff37.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "!\\\\dfrac{1,165}{3}!",
+      "<img name=\"32923_441009_0_28159491_gqa_at_740_set1_q580_od.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/197f24355d6db591f9e0eda10529f7cb5901a66d0540211c594d94ef4b021fe1.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Evaluate the bracket first: !20 \\\\times 4^2 = 20 \\\\times 16 = 320!.<br>Now multiply and divide: !13 \\\\times 320 \\\\div 12 = \\\\dfrac{4,160}{12} = \\\\dfrac{1,040}{3}!.<br>Add and subtract the remaining constants: !66 - 24 = 42!.<br>!\\\\dfrac{1,040}{3} + 42 = \\\\dfrac{1,040 + 126}{3} = \\\\dfrac{1,166}{3}!.<br><br><b>Solution (HI):</b><br>पहले कोष्ठक को हल करें: !20 \\\\times 4^2 = 20 \\\\times 16 = 320!।<br>अब गुणा और भाग करें: !13 \\\\times 320 \\\\div 12 = \\\\dfrac{4,160}{12} = \\\\dfrac{1,040}{3}!।<br>शेष संख्याओं को जोड़ें और घटाएँ: !66 - 24 = 42!।<br>!\\\\dfrac{1,040}{3} + 42 = \\\\dfrac{1,040 + 126}{3} = \\\\dfrac{1,166}{3}!।<br><br><b>Short Trick:</b><br>!\\\\dfrac{13 \\\\times 20 \\\\times 16}{12} + 42 = \\\\dfrac{1,040}{3} + 42 \\\\Rightarrow \\\\dfrac{1,166}{3}!.<br><br><b>Final Answer:</b> !\\\\dfrac{1,166}{3}!"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Successive Discount",
+    "difficulty": "Easy",
+    "q_en": "Manoj offers a 24% rebate on the marked price of a product and sell it to Sunil. Sunil offers a 15% rebate on the reduced price. The two reductions are equivalent to a single reduction of:",
+    "q_hi": "मनोज एक उत्पाद के अंकित मूल्य पर 24% की छूट देता है और इसे सुनील को बेचता है। सुनील घटे हुए मूल्य पर 15% की छूट देता है। ये दोनों कटौतियाँ किस एकल कटौती के समतुल्य हैं?",
+    "op_en": [
+      "32.4%",
+      "35.4%",
+      "36%",
+      "38%"
+    ],
+    "op_hi": [
+      "32.4%",
+      "35.4%",
+      "36%",
+      "38%"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Equivalent single discount for two successive discounts !d_1! and !d_2! is !d_1 + d_2 - \\\\dfrac{d_1 \\\\times d_2}{100}!.<br>Here !d_1 = 24!% and !d_2 = 15!%.<br>Single equivalent discount != 24 + 15 - \\\\dfrac{24 \\\\times 15}{100}!.<br>!39 - \\\\dfrac{360}{100} = 39 - 3.6 = 35.4!%.<br><br><b>Solution (HI):</b><br>दो क्रमिक छूट !d_1! और !d_2! के समतुल्य एकल छूट != d_1 + d_2 - \\\\dfrac{d_1 \\\\times d_2}{100}! होती है।<br>यहाँ !d_1 = 24!% और !d_2 = 15!% है।<br>एकल समतुल्य छूट != 24 + 15 - \\\\dfrac{24 \\\\times 15}{100}!।<br>!39 - \\\\dfrac{360}{100} = 39 - 3.6 = 35.4!%।<br><br><b>Short Trick:</b><br>!24 + 15 - 3.6 = 35.4!%.<br><br><b>Final Answer:</b> !35.4!%"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Pipes and Cisterns",
+    "difficulty": "Easy",
+    "q_en": "Pipe A can fill a tank in 12 hours, pipe B can fill the same tank in 27 hours and pipe C can fill the same tank in 12 hours. The time taken by them to fill the same tank if they operate together is",
+    "q_hi": "पाइप A एक टंकी को 12 घंटे में भर सकता है, पाइप B उसी टंकी को 27 घंटे में भर सकता है और पाइप C उसी टंकी को 12 घंटे में भर सकता है। यदि वे एक साथ कार्य करें, तो उसी टंकी को भरने में उनके द्वारा लिया गया समय क्या है?",
+    "op_en": [
+      "<img name=\"32923_441009_0_28159491_gqa_m_3_nov_q1848_oa.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/f89edf27c867d75d21b1ce0c952b3c25dcfc610f6fec5a1310045dc1e7da2ae3.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img name=\"32923_441009_0_28159491_gqa_m_3_nov_q1848_oc.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/adf843991eaddfe1bfd7808839b368bda43fff006b75fe440e1848296a5f8a6f.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img name=\"32923_441009_0_28159491_gqa_m_3_nov_q1848_ob.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/3c54e7dd9644c77926ee48360e8895d2d4dd1b01c0a496aa8eac9c67093a1227.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img name=\"32923_441009_0_28159491_gqa_m_3_nov_q1848_od.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/5b826197c2c10c4144290127732291c625f1c3c81e5d1561c985f37bcfca0de0.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">"
+    ],
+    "op_hi": [
+      "<img name=\"32923_441009_0_28159491_gqa_m_3_nov_q1848_oa.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/f89edf27c867d75d21b1ce0c952b3c25dcfc610f6fec5a1310045dc1e7da2ae3.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img name=\"32923_441009_0_28159491_gqa_m_3_nov_q1848_oc.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/adf843991eaddfe1bfd7808839b368bda43fff006b75fe440e1848296a5f8a6f.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img name=\"32923_441009_0_28159491_gqa_m_3_nov_q1848_ob.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/3c54e7dd9644c77926ee48360e8895d2d4dd1b01c0a496aa8eac9c67093a1227.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img name=\"32923_441009_0_28159491_gqa_m_3_nov_q1848_od.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/5b826197c2c10c4144290127732291c625f1c3c81e5d1561c985f37bcfca0de0.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Let total tank capacity != \\\\text{LCM}(12, 27, 12) = 108! units.<br>Efficiency of A != \\\\dfrac{108}{12} = 9! units/hour.<br>Efficiency of B != \\\\dfrac{108}{27} = 4! units/hour.<br>Efficiency of C != \\\\dfrac{108}{12} = 9! units/hour.<br>Combined efficiency != 9 + 4 + 9 = 22! units/hour.<br>Total time taken != \\\\dfrac{108}{22} = \\\\dfrac{54}{11} = 4\\\\dfrac{10}{11}! hours.<br><br><b>Solution (HI):</b><br>माना टंकी की कुल क्षमता != \\\\text{LCM}(12, 27, 12) = 108! इकाई है।<br>A की कार्यक्षमता != \\\\dfrac{108}{12} = 9! इकाई/घंटा।<br>B की कार्यक्षमता != \\\\dfrac{108}{27} = 4! इकाई/घंटा।<br>C की कार्यक्षमता != \\\\dfrac{108}{12} = 9! इकाई/घंटा।<br>संयुक्त कार्यक्षमता != 9 + 4 + 9 = 22! इकाई/घंटा।<br>कुल लगा समय != \\\\dfrac{108}{22} = \\\\dfrac{54}{11} = 4\\\\dfrac{10}{11}! घंटे।<br><br><b>Short Trick:</b><br>A and C together fill in !\\\\dfrac{12}{2} = 6! hours; with B (!27! hours): !\\\\dfrac{6 \\\\times 27}{6 + 27} = \\\\dfrac{162}{33} = \\\\dfrac{54}{11} = 4\\\\dfrac{10}{11}! hours.<br><br><b>Final Answer:</b> !4\\\\dfrac{10}{11}! hours"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Medium",
+    "q_en": "₹5609 is divided among A, B, C and D in such a way that the shares of A and B, B and C, and C and D are in the ratios of 2 : 3, 4 : 5 and 10 : 3, respectively. The share of A (in ₹) is",
+    "q_hi": "₹5,609 को A, B, C और D के बीच इस प्रकार विभाजित किया जाता है कि A और B, B और C, तथा C और D के हिस्से क्रमशः 2 : 3, 4 : 5 और 10 : 3 के अनुपात में हैं। A का हिस्सा (₹ में) है:",
+    "op_en": [
+      "1046",
+      "1206",
+      "1136",
+      "1256"
+    ],
+    "op_hi": [
+      "1046",
+      "1206",
+      "1136",
+      "1256"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Combine the ratios !A:B = 2:3!, !B:C = 4:5!, and !C:D = 10:3!:<br>• First combine !B:C = 4:5 = 8:10! with !C:D = 10:3 \\\\Rightarrow B:C:D = 8:10:3!.<br>• Now combine !A:B = 2:3! with !B:C:D = 8:10:3! (multiply first by !8! and second by !3!):<br>!A : B : C : D = 16 : 24 : 30 : 9!.<br>Sum of ratio parts != 16 + 24 + 30 + 9 = 79!.<br>Share of A != 5,609 \\\\times \\\\dfrac{16}{79} = 71 \\\\times 16 = 1,136!.<br><br><b>Solution (HI):</b><br>अनुपातों !A:B = 2:3!, !B:C = 4:5! और !C:D = 10:3! को संयोजित करें:<br>• पहले !B:C = 4:5 = 8:10! को !C:D = 10:3! से मिलाएँ !\\\\Rightarrow B:C:D = 8:10:3!।<br>• अब !A:B = 2:3! को !B:C:D = 8:10:3! से मिलाएँ (पहले को !8! से और दूसरे को !3! से गुणा करें):<br>!A : B : C : D = 16 : 24 : 30 : 9!।<br>अनुपातिक भागों का योग != 16 + 24 + 30 + 9 = 79!।<br>A का हिस्सा != 5,609 \\\\times \\\\dfrac{16}{79} = 71 \\\\times 16 = 1,136!।<br><br><b>Short Trick:</b><br>!A : B : C : D = 16 : 24 : 30 : 9! (Total != 79! units).<br>!1! unit != \\\\dfrac{5,609}{79} = 71 \\\\Rightarrow A = 16 \\\\times 71 = 1,136!.<br><br><b>Final Answer:</b> ₹!1,136!"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Profit and Loss",
+    "difficulty": "Easy",
+    "q_en": "A trader offers a 34% discount on the marked price of his goods yet still earns a profit of 32% on the cost price. If he had sold the goods at the full marked price, what would his profit percentage have been?",
+    "q_hi": "एक व्यापारी अपने माल के अंकित मूल्य पर 34% की छूट देता है और फिर भी क्रय मूल्य पर 32% का लाभ अर्जित करता है। यदि उसने माल को पूरे अंकित मूल्य पर बेचा होता, तो उसका लाभ प्रतिशत क्या होता?",
+    "op_en": [
+      "103%",
+      "97%",
+      "100%",
+      "98%"
+    ],
+    "op_hi": [
+      "103%",
+      "97%",
+      "100%",
+      "98%"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Using the CP to MP relation: !\\\\dfrac{\\\\text{CP}}{\\\\text{MP}} = \\\\dfrac{100 - \\\\text{Discount}\\\\%}{100 + \\\\text{Profit}\\\\%}!.<br>!\\\\dfrac{\\\\text{CP}}{\\\\text{MP}} = \\\\dfrac{100 - 34}{100 + 32} = \\\\dfrac{66}{132} = \\\\dfrac{1}{2}!.<br>If CP != 1! and MP != 2!, selling at full MP gives profit != 2 - 1 = 1!.<br>Profit percentage != \\\\dfrac{1}{1} \\\\times 100 = 100!%.<br><br><b>Solution (HI):</b><br>CP और MP के संबंध से: !\\\\dfrac{\\\\text{CP}}{\\\\text{MP}} = \\\\dfrac{100 - \\\\text{छूट}\\\\%}{100 + \\\\text{लाभ}\\\\%}!।<br>!\\\\dfrac{\\\\text{CP}}{\\\\text{MP}} = \\\\dfrac{100 - 34}{100 + 32} = \\\\dfrac{66}{132} = \\\\dfrac{1}{2}!।<br>यदि CP != 1! और MP != 2! है, तो पूरे MP पर बेचने पर लाभ != 2 - 1 = 1! होगा।<br>लाभ प्रतिशत != \\\\dfrac{1}{1} \\\\times 100 = 100!%।<br><br><b>Short Trick:</b><br>!66!% of MP != 132!% of CP !\\\\Rightarrow \\\\text{MP} = 2 \\\\times \\\\text{CP} \\\\Rightarrow 100!% profit.<br><br><b>Final Answer:</b> !100!%"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Easy",
+    "q_en": "A contractor in Lucknow planned to complete a boundary wall using bricks, cement, and sand in a fixed ratio of 6 : 4 : 3.<br data-end=\"378\" data-start=\"375\">However, due to a delivery issue, only 72 units of bricks were available. To maintain the same proportion, what should be the total units of material used?",
+    "q_hi": "लखनऊ में एक ठेकेदार ने 6 : 4 : 3 के निश्चित अनुपात में ईंट, सीमेंट और रेत का उपयोग करके एक चारदीवारी बनाने की योजना बनाई।<br>हालांकि, डिलीवरी की समस्या के कारण केवल 72 इकाई ईंटें ही उपलब्ध हो सकीं। समान अनुपात बनाए रखने के लिए, उपयोग की जाने वाली सामग्री की कुल इकाइयाँ कितनी होनी चाहिए?",
+    "op_en": [
+      "170",
+      "162",
+      "175",
+      "156"
+    ],
+    "op_hi": [
+      "170",
+      "162",
+      "175",
+      "156"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Ratio of bricks : cement : sand != 6 : 4 : 3!.<br>Total ratio parts != 6 + 4 + 3 = 13!.<br>Given !6! units of bricks != 72 \\\\Rightarrow 1! unit != \\\\dfrac{72}{6} = 12!.<br>Total units of material != 13 \\\\times 12 = 156!.<br><br><b>Solution (HI):</b><br>ईंट : सीमेंट : रेत का अनुपात != 6 : 4 : 3! है।<br>कुल अनुपातिक भाग != 6 + 4 + 3 = 13!।<br>दिया है ईंट के !6! भाग != 72 \\\\Rightarrow 1! भाग != \\\\dfrac{72}{6} = 12!।<br>सामग्री की कुल इकाइयाँ != 13 \\\\times 12 = 156!।<br><br><b>Short Trick:</b><br>!6! parts != 72 \\\\Rightarrow 13! parts != \\\\dfrac{72}{6} \\\\times 13 = 12 \\\\times 13 = 156!.<br><br><b>Final Answer:</b> !156!"
+  },
+  {
+    "section": "Quantitative Ability1",
+    "topic": "Profit and Loss",
+    "difficulty": "Easy",
+    "q_en": "A furniture store marks its products 75% above the cost price. During a clearance sale, it offers 30% discount on the marked price. If the store earns a profit of ₹1,575 on selling a dining table, then what is its cost price?",
+    "q_hi": "एक फर्नीचर स्टोर अपने उत्पादों का मूल्य क्रय मूल्य से 75% अधिक अंकित करता है। क्लीयरेंस सेल के दौरान, यह अंकित मूल्य पर 30% की छूट देता है। यदि स्टोर को एक डाइनिंग टेबल बेचने पर ₹1,575 का लाभ होता है, तो इसका क्रय मूल्य क्या है?",
+    "op_en": [
+      "₹7,000",
+      "₹7,800",
+      "₹7,500",
+      "₹7,200"
+    ],
+    "op_hi": [
+      "₹7,000",
+      "₹7,800",
+      "₹7,500",
+      "₹7,200"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Let the Cost Price (CP) != 100! units.<br>Marked Price (MP) != 100 + 75 = 175! units.<br>After !30!% discount, Selling Price (SP) != 175 \\\\times \\\\dfrac{70}{100} = 122.5! units.<br>Profit != 122.5 - 100 = 22.5! units.<br>Given !22.5! units != 1,575 \\\\Rightarrow 1! unit != \\\\dfrac{1,575}{22.5} = 70!.<br>Cost Price != 100 \\\\times 70 =! ₹!7,000!.<br><br><b>Solution (HI):</b><br>माना क्रय मूल्य (CP) != 100! इकाई है।<br>अंकित मूल्य (MP) != 100 + 75 = 175! इकाई।<br>!30!% छूट के बाद, विक्रय मूल्य (SP) != 175 \\\\times \\\\dfrac{70}{100} = 122.5! इकाई।<br>लाभ != 122.5 - 100 = 22.5! इकाई।<br>दिया है !22.5! इकाई != 1,575 \\\\Rightarrow 1! इकाई != \\\\dfrac{1,575}{22.5} = 70!।<br>क्रय मूल्य != 100 \\\\times 70 =! ₹!7,000!।<br><br><b>Short Trick:</b><br>Net profit\\\\% != 75 - 30 - \\\\dfrac{75 \\\\times 30}{100} = 45 - 22.5 = 22.5!%.<br>CP != \\\\dfrac{1,575}{22.5} \\\\times 100 =! ₹!7,000!.<br><br><b>Final Answer:</b> ₹!7,000!"
+  }
+]
