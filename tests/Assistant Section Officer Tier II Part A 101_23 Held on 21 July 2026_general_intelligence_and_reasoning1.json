@@ -1,0 +1,422 @@
+[
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Alphanumeric Series",
+    "difficulty": "Easy",
+    "q_en": "Which of the following letter-number clusters will replace the question mark “?” in the given series to make it logically complete?<br><br>TBX 12, WEA 19, ZHD 26, CKG 33, ?",
+    "q_hi": "दी गई श्रृंखला को तार्किक रूप से पूरा करने के लिए निम्नलिखित में से कौन-सा अक्षर-संख्या समूह प्रश्नवाचक चिह्न “?” को प्रतिस्थापित करेगा?<br><br>TBX 12, WEA 19, ZHD 26, CKG 33, ?",
+    "op_en": [
+      "EMI 40",
+      "DMJ 42",
+      "FNJ 40",
+      "FMH 39"
+    ],
+    "op_hi": [
+      "EMI 40",
+      "DMJ 42",
+      "FNJ 40",
+      "FMH 39"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Each letter in the cluster moves !+3! positions forward in alphabetical order:<br>• First letter: T (!20!) !\\\\xrightarrow{+3}! W (!23!) !\\\\xrightarrow{+3}! Z (!26!) !\\\\xrightarrow{+3}! C (!3!) !\\\\xrightarrow{+3}! F (!6!).<br>• Second letter: B (!2!) !\\\\xrightarrow{+3}! E (!5!) !\\\\xrightarrow{+3}! H (!8!) !\\\\xrightarrow{+3}! K (!11!) !\\\\xrightarrow{+3}! N (!14!).<br>• Third letter: X (!24!) !\\\\xrightarrow{+3}! A (!1!) !\\\\xrightarrow{+3}! D (!4!) !\\\\xrightarrow{+3}! G (!7!) !\\\\xrightarrow{+3}! J (!10!).<br>• Number: !12 \\\\xrightarrow{+7} 19 \\\\xrightarrow{+7} 26 \\\\xrightarrow{+7} 33 \\\\xrightarrow{+7} 40!.<br>Hence, the missing cluster is FNJ 40.<br><br><b>Solution (HI):</b><br>समूह का प्रत्येक अक्षर वर्णमाला क्रम में !+3! स्थान आगे बढ़ता है:<br>• पहला अक्षर: T (!20!) !\\\\xrightarrow{+3}! W (!23!) !\\\\xrightarrow{+3}! Z (!26!) !\\\\xrightarrow{+3}! C (!3!) !\\\\xrightarrow{+3}! F (!6!)।<br>• दूसरा अक्षर: B (!2!) !\\\\xrightarrow{+3}! E (!5!) !\\\\xrightarrow{+3}! H (!8!) !\\\\xrightarrow{+3}! K (!11!) !\\\\xrightarrow{+3}! N (!14!)।<br>• तीसरा अक्षर: X (!24!) !\\\\xrightarrow{+3}! A (!1!) !\\\\xrightarrow{+3}! D (!4!) !\\\\xrightarrow{+3}! G (!7!) !\\\\xrightarrow{+3}! J (!10!)।<br>• संख्या: !12 \\\\xrightarrow{+7} 19 \\\\xrightarrow{+7} 26 \\\\xrightarrow{+7} 33 \\\\xrightarrow{+7} 40!।<br>अतः लुप्त समूह FNJ 40 है।<br><br><b>Short Trick:</b><br>Add !+3! to each letter of CKG !\\\\Rightarrow! FNJ, and !33 + 7 = 40 \\\\Rightarrow! FNJ 40.<br><br><b>Final Answer:</b> FNJ 40"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Letter Analogy",
+    "difficulty": "Easy",
+    "q_en": "In the following triad, each group of letters is related to the subsequent one following a certain logic. Select from the given options, the one which follows the same logic.<br><br>MAPS - AMPS - MPSA<br>FUME - UFME - FMEU",
+    "q_hi": "निम्नलिखित त्रिक में, अक्षरों का प्रत्येक समूह एक निश्चित तर्क के अनुसार अगले समूह से संबंधित है। दिए गए विकल्पों में से उस विकल्प का चयन करें जो समान तर्क का अनुसरण करता है।<br><br>MAPS - AMPS - MPSA<br>FUME - UFME - FMEU",
+    "op_en": [
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">DEWS - EDWS - SEWD</span></span></span>",
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">SAID - ASID - AIDS</span></span></span>",
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">LOVE - LVOE - EVOL</span></span></span>",
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">LIST - ILST - LSTI</span></span></span>"
+    ],
+    "op_hi": [
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">DEWS - EDWS - SEWD</span></span></span>",
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">SAID - ASID - AIDS</span></span></span>",
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">LOVE - LVOE - EVOL</span></span></span>",
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">LIST - ILST - LSTI</span></span></span>"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Observe the letter position rearrangement (!1!-!2!-!3!-!4!):<br>• MAPS (!1!-!2!-!3!-!4!) !\\\\Rightarrow! AMPS (!2!-!1!-!3!-!4!) !\\\\Rightarrow! MPSA (!1!-!3!-!4!-!2!).<br>• FUME (!1!-!2!-!3!-!4!) !\\\\Rightarrow! UFME (!2!-!1!-!3!-!4!) !\\\\Rightarrow! FMEU (!1!-!3!-!4!-!2!).<br>Applying the same pattern to Option 4:<br>• LIST (!1!-!2!-!3!-!4!) !\\\\Rightarrow! ILST (!2!-!1!-!3!-!4!) !\\\\Rightarrow! LSTI (!1!-!3!-!4!-!2!).<br><br><b>Solution (HI):</b><br>अक्षरों के स्थान परिवर्तन (!1!-!2!-!3!-!4!) का क्रम देखें:<br>• MAPS (!1!-!2!-!3!-!4!) !\\\\Rightarrow! AMPS (!2!-!1!-!3!-!4!) !\\\\Rightarrow! MPSA (!1!-!3!-!4!-!2!)।<br>• FUME (!1!-!2!-!3!-!4!) !\\\\Rightarrow! UFME (!2!-!1!-!3!-!4!) !\\\\Rightarrow! FMEU (!1!-!3!-!4!-!2!)।<br>विकल्प 4 पर यही नियम लागू करने पर:<br>• LIST (!1!-!2!-!3!-!4!) !\\\\Rightarrow! ILST (!2!-!1!-!3!-!4!) !\\\\Rightarrow! LSTI (!1!-!3!-!4!-!2!)।<br><br><b>Short Trick:</b><br>Pattern is !1234 \\\\rightarrow 2134 \\\\rightarrow 1342!: LIST !\\\\rightarrow! ILST !\\\\rightarrow! LSTI.<br><br><b>Final Answer:</b> LIST - ILST - LSTI"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Letter Analogy",
+    "difficulty": "Easy",
+    "q_en": "In the following triad, each group of letters is related to the subsequent one following a certain logic. Select from the given options, the one which follows the same logic.<br><br>HERS - HSRE - SREH<br>SORE - SERO - EROS",
+    "q_hi": "निम्नलिखित त्रिक में, अक्षरों का प्रत्येक समूह एक निश्चित तर्क के अनुसार अगले समूह से संबंधित है। दिए गए विकल्पों में से उस विकल्प का चयन करें जो समान तर्क का अनुसरण करता है।<br><br>HERS - HSRE - SREH<br>SORE - SERO - EROS",
+    "op_en": [
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">WINK - WKNI - KNIW</span></span></span>",
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">NUTS - UNTS - SUTN</span></span></span>",
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">ROSE - RSOE - ESOR</span></span></span>",
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">WAIT - WATI - AITW</span></span></span>"
+    ],
+    "op_hi": [
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">WINK - WKNI - KNIW</span></span></span>",
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">NUTS - UNTS - SUTN</span></span></span>",
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">ROSE - RSOE - ESOR</span></span></span>",
+      "<span lang=\"EN-US\" style=\"font-size:11.0pt\"><span style=\"line-height:107%\"><span style=\"font-family:&quot;Calibri&quot;,sans-serif\">WAIT - WATI - AITW</span></span></span>"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Observe the letter position rearrangement (!1!-!2!-!3!-!4!):<br>• HERS (!1!-!2!-!3!-!4!) !\\\\Rightarrow! HSRE (!1!-!4!-!3!-!2!) !\\\\Rightarrow! SREH (!4!-!3!-!2!-!1!).<br>• SORE (!1!-!2!-!3!-!4!) !\\\\Rightarrow! SERO (!1!-!4!-!3!-!2!) !\\\\Rightarrow! EROS (!4!-!3!-!2!-!1!).<br>Applying the same pattern to Option 1:<br>• WINK (!1!-!2!-!3!-!4!) !\\\\Rightarrow! WKNI (!1!-!4!-!3!-!2!) !\\\\Rightarrow! KNIW (!4!-!3!-!2!-!1!).<br><br><b>Solution (HI):</b><br>अक्षरों के स्थान परिवर्तन (!1!-!2!-!3!-!4!) का क्रम देखें:<br>• HERS (!1!-!2!-!3!-!4!) !\\\\Rightarrow! HSRE (!1!-!4!-!3!-!2!) !\\\\Rightarrow! SREH (!4!-!3!-!2!-!1!)।<br>• SORE (!1!-!2!-!3!-!4!) !\\\\Rightarrow! SERO (!1!-!4!-!3!-!2!) !\\\\Rightarrow! EROS (!4!-!3!-!2!-!1!)।<br>विकल्प 1 पर यही नियम लागू करने पर:<br>• WINK (!1!-!2!-!3!-!4!) !\\\\Rightarrow! WKNI (!1!-!4!-!3!-!2!) !\\\\Rightarrow! KNIW (!4!-!3!-!2!-!1!)।<br><br><b>Short Trick:</b><br>Pattern is !1234 \\\\rightarrow 1432 \\\\rightarrow 4321! (full reverse in 3rd term): WINK !\\\\rightarrow! WKNI !\\\\rightarrow! KNIW.<br><br><b>Final Answer:</b> WINK - WKNI - KNIW"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Letter Series",
+    "difficulty": "Easy",
+    "q_en": "What should come in place of ? in the given series based on the English alphabetical order? <br>FIM CFJ ZCG WZD ?",
+    "q_hi": "अंग्रेजी वर्णमाला क्रम के आधार पर दी गई श्रृंखला में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आना चाहिए? <br>FIM CFJ ZCG WZD ?",
+    "op_en": [
+      "TWA",
+      "TWB",
+      "SVB",
+      "SVA"
+    ],
+    "op_hi": [
+      "TWA",
+      "TWB",
+      "SVB",
+      "SVA"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Each letter moves !3! steps backward (!-3!) in every next term:<br>• First letter: F (!6!) !\\\\xrightarrow{-3}! C (!3!) !\\\\xrightarrow{-3}! Z (!26!) !\\\\xrightarrow{-3}! W (!23!) !\\\\xrightarrow{-3}! T (!20!).<br>• Second letter: I (!9!) !\\\\xrightarrow{-3}! F (!6!) !\\\\xrightarrow{-3}! C (!3!) !\\\\xrightarrow{-3}! Z (!26!) !\\\\xrightarrow{-3}! W (!23!).<br>• Third letter: M (!13!) !\\\\xrightarrow{-3}! J (!10!) !\\\\xrightarrow{-3}! G (!7!) !\\\\xrightarrow{-3}! D (!4!) !\\\\xrightarrow{-3}! A (!1!).<br>Thus, the missing term is TWA.<br><br><b>Solution (HI):</b><br>प्रत्येक अगले पद में हर अक्षर !3! स्थान पीछे (!-3!) जाता है:<br>• पहला अक्षर: F (!6!) !\\\\xrightarrow{-3}! C (!3!) !\\\\xrightarrow{-3}! Z (!26!) !\\\\xrightarrow{-3}! W (!23!) !\\\\xrightarrow{-3}! T (!20!)।<br>• दूसरा अक्षर: I (!9!) !\\\\xrightarrow{-3}! F (!6!) !\\\\xrightarrow{-3}! C (!3!) !\\\\xrightarrow{-3}! Z (!26!) !\\\\xrightarrow{-3}! W (!23!)।<br>• तीसरा अक्षर: M (!13!) !\\\\xrightarrow{-3}! J (!10!) !\\\\xrightarrow{-3}! G (!7!) !\\\\xrightarrow{-3}! D (!4!) !\\\\xrightarrow{-3}! A (!1!)।<br>अतः लुप्त पद TWA है।<br><br><b>Short Trick:</b><br>Subtract !3! from each letter of WZD (!23, 26, 4!) !\\\\Rightarrow (20, 23, 1) =! TWA.<br><br><b>Final Answer:</b> TWA"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Mathematical Operations",
+    "difficulty": "Easy",
+    "q_en": "If ‘A’ stands for ‘÷’ , ‘B’ stands for ‘x’, ‘C’ stands for ‘+’ and ‘D’ stands for ‘-‘ , what will come in place of the question mark ‘?’ in the following equation?<br><br>21 C 44 A 4 D 13 B 2 = ?",
+    "q_hi": "यदि ‘A’ का अर्थ ‘÷’ है, ‘B’ का अर्थ ‘×’ है, ‘C’ का अर्थ ‘+’ है और ‘D’ का अर्थ ‘-’ है, तो निम्नलिखित समीकरण में प्रश्नवाचक चिह्न ‘?’ के स्थान पर क्या आएगा?<br><br>21 C 44 A 4 D 13 B 2 = ?",
+    "op_en": [
+      "11",
+      "14",
+      "19",
+      "6"
+    ],
+    "op_hi": [
+      "11",
+      "14",
+      "19",
+      "6"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Substitute the operators: A != \\\\div!, B != \\\\times!, C != +!, D != -!.<br>Expression: !21 + 44 \\\\div 4 - 13 \\\\times 2!.<br>Applying BODMAS rule:<br>!21 + 11 - 26 \\\\Rightarrow 32 - 26 = 6!.<br><br><b>Solution (HI):</b><br>चिह्नों को प्रतिस्थापित करने पर: A != \\\\div!, B != \\\\times!, C != +!, D != -!।<br>समीकरण: !21 + 44 \\\\div 4 - 13 \\\\times 2!।<br>BODMAS नियम लागू करने पर:<br>!21 + 11 - 26 \\\\Rightarrow 32 - 26 = 6!।<br><br><b>Short Trick:</b><br>!21 + 11 - 26 = 6!.<br><br><b>Final Answer:</b> !6!"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Letter Analogy",
+    "difficulty": "Easy",
+    "q_en": "Select the triad that follows the same pattern as that followed by the two triads given below. Both triads follow the same pattern. <br><br>FH – IK – LN <br>GI – JL – MO",
+    "q_hi": "उस त्रिक का चयन करें जो नीचे दिए गए दो त्रिकों के समान पैटर्न का अनुसरण करता है। दोनों त्रिक समान पैटर्न का अनुसरण करते हैं। <br><br>FH – IK – LN <br>GI – JL – MO",
+    "op_en": [
+      "LN – OQ – RT",
+      "NF – RJ – TL",
+      "HM – KP – NT",
+      "JP – MS – OU"
+    ],
+    "op_hi": [
+      "LN – OQ – RT",
+      "NF – RJ – TL",
+      "HM – KP – NT",
+      "JP – MS – OU"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Check the alphabetical shift between consecutive pairs:<br>• FH (!6, 8!) !\\\\xrightarrow{+3}! IK (!9, 11!) !\\\\xrightarrow{+3}! LN (!12, 14!).<br>• GI (!7, 9!) !\\\\xrightarrow{+3}! JL (!10, 12!) !\\\\xrightarrow{+3}! MO (!13, 15!).<br>Checking Option 1:<br>• LN (!12, 14!) !\\\\xrightarrow{+3}! OQ (!15, 17!) !\\\\xrightarrow{+3}! RT (!18, 20!).<br>Hence, LN – OQ – RT follows the exact same !+3! pattern.<br><br><b>Solution (HI):</b><br>क्रमागत युग्मों के बीच अक्षरों का अंतर देखें:<br>• FH (!6, 8!) !\\\\xrightarrow{+3}! IK (!9, 11!) !\\\\xrightarrow{+3}! LN (!12, 14!)।<br>• GI (!7, 9!) !\\\\xrightarrow{+3}! JL (!10, 12!) !\\\\xrightarrow{+3}! MO (!13, 15!)।<br>विकल्प 1 की जाँच करने पर:<br>• LN (!12, 14!) !\\\\xrightarrow{+3}! OQ (!15, 17!) !\\\\xrightarrow{+3}! RT (!18, 20!)।<br>अतः LN – OQ – RT समान !+3! पैटर्न का अनुसरण करता है।<br><br><b>Short Trick:</b><br>Every letter increases by !+3! in each step: LN !\\\\xrightarrow{+3}! OQ !\\\\xrightarrow{+3}! RT.<br><br><b>Final Answer:</b> LN – OQ – RT"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Embedded Figures",
+    "difficulty": "Easy",
+    "q_en": "Select the option in which the given figure is embedded (rotation is NOT allowed).<br><br><img height=\"110\" name=\"32923_441009_0_27566386_4410091471510.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/3aa4e85266852e82cae3934e8098eb5596fc46b5d997b4103ecd782d972ba86a.png\" width=\"122\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+    "q_hi": "उस विकल्प का चयन करें जिसमें दी गई आकृति अंतर्निहित है (घूर्णन की अनुमति नहीं है)।<br><br><img height=\"110\" name=\"32923_441009_0_27566386_4410091471510.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/3aa4e85266852e82cae3934e8098eb5596fc46b5d997b4103ecd782d972ba86a.png\" width=\"122\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+    "op_en": [
+      "<img height=\"102\" name=\"32923_441009_0_27566386_4410091471510.o2.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/3c3b479a0e0543be211a2e8b9355417f96d1c3a5dffb9ab7fba4a0f08ec0aed1.png\" width=\"92\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img height=\"96\" name=\"32923_441009_0_27566386_4410091471510.o3.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/eb662646613475184f9930bea3f51195c7fbea9c25633ecbc10aee0dfa47c9f2.png\" width=\"94\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img height=\"106\" name=\"32923_441009_0_27566386_4410091471510.o1.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/42d230cf6878a5613a5e0a00ecb451d69a0aca6b9de25bd36f7ce05127abd5cb.png\" width=\"100\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img height=\"110\" name=\"32923_441009_0_27566386_4410091471510.o4.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/c85396623f643e1f16b7af6cb183e33d473837a4b885c2fb5bb8b78fd55e1cdf.png\" width=\"143\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">"
+    ],
+    "op_hi": [
+      "<img height=\"102\" name=\"32923_441009_0_27566386_4410091471510.o2.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/3c3b479a0e0543be211a2e8b9355417f96d1c3a5dffb9ab7fba4a0f08ec0aed1.png\" width=\"92\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img height=\"96\" name=\"32923_441009_0_27566386_4410091471510.o3.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/eb662646613475184f9930bea3f51195c7fbea9c25633ecbc10aee0dfa47c9f2.png\" width=\"94\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img height=\"106\" name=\"32923_441009_0_27566386_4410091471510.o1.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/42d230cf6878a5613a5e0a00ecb451d69a0aca6b9de25bd36f7ce05127abd5cb.png\" width=\"100\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img height=\"110\" name=\"32923_441009_0_27566386_4410091471510.o4.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/c85396623f643e1f16b7af6cb183e33d473837a4b885c2fb5bb8b78fd55e1cdf.png\" width=\"143\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>The given question figure is a vertical line ending in a downward-pointing arrowhead (!\\\\downarrow!) without rotation.<br>Checking all options, Option 1, Option 2 (points upward), and Option 3 do not contain this exact downward arrow.<br>In Option 4, the central vertical line extending down into the bottom inverted triangle forms the exact embedded figure.<br><br><b>Solution (HI):</b><br>दी गई प्रश्न आकृति बिना घूर्णन के नीचे की ओर इशारा करती हुई एक ऊर्ध्वाधर तीर (!\\\\downarrow!) है।<br>सभी विकल्पों की जाँच करने पर, विकल्प 1, विकल्प 2 (ऊपर की ओर इशारा करता है) और विकल्प 3 में यह सटीक नीचे की ओर तीर मौजूद नहीं है।<br>विकल्प 4 में, नीचे बने उल्टे त्रिभुज तक जाती हुई मध्य ऊर्ध्वाधर रेखा ठीक यही अंतर्निहित आकृति बनाती है।<br><br><b>Short Trick:</b><br>Look directly for a vertical stem meeting a downward V-tip at the bottom without rotating !\\\\Rightarrow! Option 4.<br><br><b>Final Answer:</b> Option !4!"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Alphanumeric Symbol Series",
+    "difficulty": "Easy",
+    "q_en": "Refer to the following letter, number, symbol series and answer the question. Counting to be done from left to right only. (Note: All numbers are single digit numbers only)<br><br>(Left) M 5 @ L # 7 F 2 ! K 9 &amp; D 1 * X (Right)<br><br>How many such numbers are there which are immediately preceded by a symbol and also immediately followed by a letter?",
+    "q_hi": "निम्नलिखित अक्षर, संख्या, प्रतीक श्रृंखला का संदर्भ लें और प्रश्न का उत्तर दें। गिनती केवल बाएँ से दाएँ की जानी है। (नोट: सभी संख्याएँ केवल एक-अंकीय संख्याएँ हैं)<br><br>(बाएँ) M 5 @ L # 7 F 2 ! K 9 &amp; D 1 * X (दाएँ)<br><br>ऐसी कितनी संख्याएँ हैं जिनके ठीक पहले एक प्रतीक है और ठीक बाद एक अक्षर भी है?",
+    "op_en": [
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "op_hi": [
+      "3",
+      "1",
+      "4",
+      "2"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Required pattern: <b>Symbol — [Number] — Letter</b>.<br>Check every number from left to right:<br>• !5!: preceded by M (letter) !\\\\Rightarrow! No.<br>• !7!: preceded by # (symbol) and followed by F (letter) !\\\\Rightarrow! <b># 7 F</b> (Yes).<br>• !2!: preceded by F (letter) !\\\\Rightarrow! No.<br>• !9!: preceded by K (letter) !\\\\Rightarrow! No.<br>• !1!: preceded by D (letter) !\\\\Rightarrow! No.<br>Only !1! number (!7!) satisfies the condition.<br><br><b>Solution (HI):</b><br>आवश्यक क्रम: <b>प्रतीक — [संख्या] — अक्षर</b>।<br>बाएँ से दाएँ प्रत्येक संख्या की जाँच करें:<br>• !5!: ठीक पहले M (अक्षर) है !\\\\Rightarrow! नहीं।<br>• !7!: ठीक पहले # (प्रतीक) और ठीक बाद F (अक्षर) है !\\\\Rightarrow! <b># 7 F</b> (हाँ)।<br>• !2!: ठीक पहले F (अक्षर) है !\\\\Rightarrow! नहीं।<br>• !9!: ठीक पहले K (अक्षर) है !\\\\Rightarrow! नहीं।<br>• !1!: ठीक पहले D (अक्षर) है !\\\\Rightarrow! नहीं।<br>केवल !1! संख्या (!7!) इस शर्त को पूरा करती है।<br><br><b>Short Trick:</b><br>Scan for Symbol + Digit + Letter: only <b># 7 F</b> matches !\\\\Rightarrow 1!.<br><br><b>Final Answer:</b> !1!"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Letter Analogy",
+    "difficulty": "Easy",
+    "q_en": "Select the pair which follows the same pattern as that followed by the two pairs given below. Both pairs follow the same pattern.<br>PSP−TWT<br>ADA−EHE",
+    "q_hi": "उस युग्म का चयन करें जो नीचे दिए गए दो युग्मों के समान पैटर्न का अनुसरण करता है। दोनों युग्म समान पैटर्न का अनुसरण करते हैं।<br>PSP−TWT<br>ADA−EHE",
+    "op_en": [
+      "JLH−MPM",
+      "JMJ−NQN",
+      "JMJ−MQM",
+      "JLH−NQN"
+    ],
+    "op_hi": [
+      "JLH−MPM",
+      "JMJ−NQN",
+      "JMJ−MQM",
+      "JLH−NQN"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Check the shift from the first cluster to the second cluster:<br>• PSP (!16, 19, 16!) !\\\\xrightarrow{+4}! TWT (!20, 23, 20!).<br>• ADA (!1, 4, 1!) !\\\\xrightarrow{+4}! EHE (!5, 8, 5!).<br>Applying !+4! to each letter in Option 2:<br>• JMJ (!10, 13, 10!) !\\\\xrightarrow{+4}! NQN (!14, 17, 14!).<br>Thus, JMJ−NQN follows the same pattern.<br><br><b>Solution (HI):</b><br>पहले समूह से दूसरे समूह में अक्षरों का परिवर्तन देखें:<br>• PSP (!16, 19, 16!) !\\\\xrightarrow{+4}! TWT (!20, 23, 20!)।<br>• ADA (!1, 4, 1!) !\\\\xrightarrow{+4}! EHE (!5, 8, 5!)।<br>विकल्प 2 के प्रत्येक अक्षर में !+4! जोड़ने पर:<br>• JMJ (!10, 13, 10!) !\\\\xrightarrow{+4}! NQN (!14, 17, 14!)।<br>अतः JMJ−NQN समान पैटर्न का अनुसरण करता है।<br><br><b>Short Trick:</b><br>Add !+4! to every letter of JMJ (!10, 13, 10!) !\\\\Rightarrow (14, 17, 14) =! NQN.<br><br><b>Final Answer:</b> JMJ−NQN"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Number and Symbol Series",
+    "difficulty": "Easy",
+    "q_en": "Refer to the following number, symbol series and answer the question. Counting to be done from left to right only. All numbers are single digit numbers only.<br>(Left) \\\\ ! 4 ! + ? 5 \\\\ ? 4 \\\\ &lt; ? % + ^ % 4 8 ? ? (Right)<br><br>How many such symbols are there each of which is immediately preceded by a number and also immediately followed by a number?",
+    "q_hi": "निम्नलिखित संख्या, प्रतीक श्रृंखला का संदर्भ लें और प्रश्न का उत्तर दें। गिनती केवल बाएँ से दाएँ की जानी है। सभी संख्याएँ केवल एक-अंकीय संख्याएँ हैं।<br>(बाएँ) \\\\ ! 4 ! + ? 5 \\\\ ? 4 \\\\ &lt; ? % + ^ % 4 8 ? ? (दाएँ)<br><br>ऐसे कितने प्रतीक हैं जिनमें से प्रत्येक के ठीक पहले एक संख्या है और ठीक बाद एक संख्या भी है?",
+    "op_en": [
+      "One",
+      "Three",
+      "Two",
+      "None"
+    ],
+    "op_hi": [
+      "एक",
+      "तीन",
+      "दो",
+      "कोई नहीं"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Required pattern: <b>Number — [Symbol] — Number</b> (a single symbol sandwiched between two numbers).<br>Check the gaps between consecutive numbers in the series:<br>• Between !4! and !5!: `! + ?` (!3! symbols) !\\\\Rightarrow! No.<br>• Between !5! and !4!: `\\\\ ?` (!2! symbols) !\\\\Rightarrow! No.<br>• Between !4! and !4!: `\\\\ &lt; ? % + ^ %` (!7! symbols) !\\\\Rightarrow! No.<br>• Between !4! and !8!: no symbol between them !\\\\Rightarrow! No.<br>Therefore, no symbol satisfies the condition.<br><br><b>Solution (HI):</b><br>आवश्यक क्रम: <b>संख्या — [प्रतीक] — संख्या</b> (दो संख्याओं के बीच केवल एक प्रतीक)।<br>श्रृंखला में क्रमागत संख्याओं के बीच प्रतीकों की जाँच करें:<br>• !4! और !5! के बीच: `! + ?` (!3! प्रतीक) !\\\\Rightarrow! नहीं।<br>• !5! और !4! के बीच: `\\\\ ?` (!2! प्रतीक) !\\\\Rightarrow! नहीं।<br>• !4! और !4! के बीच: `\\\\ &lt; ? % + ^ %` (!7! प्रतीक) !\\\\Rightarrow! नहीं।<br>• !4! और !8! के बीच: कोई प्रतीक नहीं है !\\\\Rightarrow! नहीं।<br>अतः ऐसा कोई प्रतीक नहीं है।<br><br><b>Short Trick:</b><br>Check pairs of digits separated by exactly !1! symbol: none exist in the series !\\\\Rightarrow! None.<br><br><b>Final Answer:</b> None"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Alphanumeric Symbol Series",
+    "difficulty": "Easy",
+    "q_en": "Refer to the following letter, number, symbol series and answer the question:<br>(Left) 6 % K 5 # L 4 ! M 3 ! N F 9 &amp; G 8 * H 7 @ J (Right)<br>If all the numbers are dropped, which of the following will be third from the right?",
+    "q_hi": "निम्नलिखित अक्षर, संख्या, प्रतीक श्रृंखला का संदर्भ लें और प्रश्न का उत्तर दें:<br>(बाएँ) 6 % K 5 # L 4 ! M 3 ! N F 9 &amp; G 8 * H 7 @ J (दाएँ)<br>यदि सभी संख्याओं को हटा दिया जाए, तो निम्नलिखित में से कौन दाएँ से तीसरा होगा?",
+    "op_en": [
+      "*",
+      "G",
+      "@",
+      "H"
+    ],
+    "op_hi": [
+      "*",
+      "G",
+      "@",
+      "H"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Given series: 6 % K 5 # L 4 ! M 3 ! N F 9 &amp; G 8 * H 7 @ J.<br>After dropping all numbers (!6, 5, 4, 3, 9, 8, 7!), the remaining elements from left to right are:<br>% K # L ! M ! N F &amp; G * H @ J.<br>Counting from the right end: !1!st != J!, !2!nd != @!, !3!rd != H!.<br><br><b>Solution (HI):</b><br>दी गई श्रृंखला: 6 % K 5 # L 4 ! M 3 ! N F 9 &amp; G 8 * H 7 @ J।<br>सभी संख्याओं (!6, 5, 4, 3, 9, 8, 7!) को हटाने के बाद बाएँ से दाएँ शेष तत्व:<br>% K # L ! M ! N F &amp; G * H @ J।<br>दाएँ छोर से गिनने पर: पहला != J!, दूसरा != @!, तीसरा != H!।<br><br><b>Short Trick:</b><br>Count non-digit elements from the right: J (!1!), @ (!2!), H (!3!) !\\\\Rightarrow! H.<br><br><b>Final Answer:</b> H"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Odd One Out",
+    "difficulty": "Easy",
+    "q_en": "Based on the English alphabetical order, three of the following four letter cluster pairs are alike in a certain way and thus form a group. Which is the one that does not belong to that group?",
+    "q_hi": "अंग्रेजी वर्णमाला क्रम के आधार पर, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन एक निश्चित तरीके से समान हैं और इस प्रकार एक समूह बनाते हैं। वह कौन-सा है जो उस समूह से संबंधित नहीं है?",
+    "op_en": [
+      "GC−ZY",
+      "FB−ZV",
+      "JF−DZ",
+      "NJ−HD"
+    ],
+    "op_hi": [
+      "GC−ZY",
+      "FB−ZV",
+      "JF−DZ",
+      "NJ−HD"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Check the alphabetical position shift from the first cluster to the second cluster in each pair:<br>• FB (!6, 2!) !\\\\xrightarrow{-6}! ZV (!26, 22!).<br>• JF (!10, 6!) !\\\\xrightarrow{-6}! DZ (!4, 26!).<br>• NJ (!14, 10!) !\\\\xrightarrow{-6}! HD (!8, 4!).<br>• GC (!7, 3!) !\\\\rightarrow! ZY (!26, 25!): here G !\\\\xrightarrow{-7}! Z and C !\\\\xrightarrow{-4}! Y.<br>Therefore, GC−ZY does not belong to the group.<br><br><b>Solution (HI):</b><br>प्रत्येक युग्म में पहले समूह से दूसरे समूह में अक्षरों की स्थिति का अंतर देखें:<br>• FB (!6, 2!) !\\\\xrightarrow{-6}! ZV (!26, 22!)।<br>• JF (!10, 6!) !\\\\xrightarrow{-6}! DZ (!4, 26!)।<br>• NJ (!14, 10!) !\\\\xrightarrow{-6}! HD (!8, 4!)।<br>• GC (!7, 3!) !\\\\rightarrow! ZY (!26, 25!): यहाँ G !\\\\xrightarrow{-7}! Z और C !\\\\xrightarrow{-4}! Y है।<br>अतः GC−ZY उस समूह से संबंधित नहीं है।<br><br><b>Short Trick:</b><br>In FB−ZV, JF−DZ, and NJ−HD, each letter shifts by !-6! (and internal gap is !-4!), whereas GC−ZY breaks this pattern !\\\\Rightarrow! GC−ZY.<br><br><b>Final Answer:</b> GC−ZY"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Odd One Out",
+    "difficulty": "Easy",
+    "q_en": "Based on the alphabetical order, three of the following four are alike in a certain way and thus form a group. Which is the one that does not belong to that group?<br>(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter cluster)",
+    "q_hi": "वर्णमाला क्रम के आधार पर, निम्नलिखित चार में से तीन एक निश्चित तरीके से समान हैं और इस प्रकार एक समूह बनाते हैं। वह कौन-सा है जो उस समूह से संबंधित नहीं है?<br>(नोट: असंगत विकल्प व्यंजनों/स्वरों की संख्या या अक्षर-समूह में उनकी स्थिति पर आधारित नहीं है)",
+    "op_en": [
+      "RLIF",
+      "QKHE",
+      "DXUR",
+      "WQMK"
+    ],
+    "op_hi": [
+      "RLIF",
+      "QKHE",
+      "DXUR",
+      "WQMK"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Check the pattern of alphabetical positions in each cluster:<br>• RLIF: R (!18!) !\\\\xrightarrow{-6}! L (!12!) !\\\\xrightarrow{-3}! I (!9!) !\\\\xrightarrow{-3}! F (!6!).<br>• QKHE: Q (!17!) !\\\\xrightarrow{-6}! K (!11!) !\\\\xrightarrow{-3}! H (!8!) !\\\\xrightarrow{-3}! E (!5!).<br>• DXUR: D (!4!) !\\\\xrightarrow{-6}! X (!24!) !\\\\xrightarrow{-3}! U (!21!) !\\\\xrightarrow{-3}! R (!18!).<br>• WQMK: W (!23!) !\\\\xrightarrow{-6}! Q (!17!) !\\\\xrightarrow{-4}! M (!13!) !\\\\xrightarrow{-2}! K (!11!).<br>Thus, WQMK does not follow the (!-6, -3, -3!) pattern.<br><br><b>Solution (HI):</b><br>प्रत्येक समूह में अक्षरों के वर्णमाला क्रम का पैटर्न देखें:<br>• RLIF: R (!18!) !\\\\xrightarrow{-6}! L (!12!) !\\\\xrightarrow{-3}! I (!9!) !\\\\xrightarrow{-3}! F (!6!)।<br>• QKHE: Q (!17!) !\\\\xrightarrow{-6}! K (!11!) !\\\\xrightarrow{-3}! H (!8!) !\\\\xrightarrow{-3}! E (!5!)।<br>• DXUR: D (!4!) !\\\\xrightarrow{-6}! X (!24!) !\\\\xrightarrow{-3}! U (!21!) !\\\\xrightarrow{-3}! R (!18!)।<br>• WQMK: W (!23!) !\\\\xrightarrow{-6}! Q (!17!) !\\\\xrightarrow{-4}! M (!13!) !\\\\xrightarrow{-2}! K (!11!)।<br>अतः WQMK (!-6, -3, -3!) पैटर्न का अनुसरण नहीं करता है।<br><br><b>Short Trick:</b><br>Check the last two letters: I–F (!-3!), H–E (!-3!), U–R (!-3!), whereas M–K is !-2! !\\\\Rightarrow! WQMK.<br><br><b>Final Answer:</b> WQMK"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Odd One Out",
+    "difficulty": "Easy",
+    "q_en": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group? <br>(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+    "q_hi": "अंग्रेजी वर्णमाला क्रम के आधार पर, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन एक निश्चित तरीके से समान हैं और इस प्रकार एक समूह बनाते हैं। कौन-सा अक्षर-समूह युग्म उस समूह से संबंधित नहीं है? <br>(नोट: असंगत विकल्प व्यंजनों/स्वरों की संख्या या अक्षर-समूह में उनकी स्थिति पर आधारित नहीं है।)",
+    "op_en": [
+      "OC – SG",
+      "RL – WP",
+      "BY – FC",
+      "UF – YJ"
+    ],
+    "op_hi": [
+      "OC – SG",
+      "RL – WP",
+      "BY – FC",
+      "UF – YJ"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Check the alphabetical shift between the corresponding letters of each pair:<br>• OC (!15, 3!) !\\\\xrightarrow{+4}! SG (!19, 7!).<br>• RL (!18, 12!) !\\\\rightarrow! WP (!23, 16!): here R !\\\\xrightarrow{+5}! W and L !\\\\xrightarrow{+4}! P.<br>• BY (!2, 25!) !\\\\xrightarrow{+4}! FC (!6, 3!).<br>• UF (!21, 6!) !\\\\xrightarrow{+4}! YJ (!25, 10!).<br>Hence, RL – WP does not belong to the group.<br><br><b>Solution (HI):</b><br>प्रत्येक युग्म के संगत अक्षरों के बीच का अंतर देखें:<br>• OC (!15, 3!) !\\\\xrightarrow{+4}! SG (!19, 7!)।<br>• RL (!18, 12!) !\\\\rightarrow! WP (!23, 16!): यहाँ R !\\\\xrightarrow{+5}! W और L !\\\\xrightarrow{+4}! P है।<br>• BY (!2, 25!) !\\\\xrightarrow{+4}! FC (!6, 3!)।<br>• UF (!21, 6!) !\\\\xrightarrow{+4}! YJ (!25, 10!)।<br>अतः RL – WP उस समूह से संबंधित नहीं है।<br><br><b>Short Trick:</b><br>All pairs follow (!+4, +4!) except R (!18!) to W (!23!), which is !+5! !\\\\Rightarrow! RL – WP.<br><br><b>Final Answer:</b> RL – WP"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Number and Symbol Series",
+    "difficulty": "Easy",
+    "q_en": "Refer to the following number, symbol series and answer the question. Counting to be done from left to right only. All numbers are single digit numbers only.<br><br>(Left) ^ # + * ^ 2 @ 3 8 / &amp; ? * @ 5 1 8 + &gt; + ^ (Right)<br><br>How many such numbers are there, each of which is immediately preceded by a symbol and also immediately followed by a symbol?",
+    "q_hi": "निम्नलिखित संख्या, प्रतीक श्रृंखला का संदर्भ लें और प्रश्न का उत्तर दें। गिनती केवल बाएँ से दाएँ की जानी है। सभी संख्याएँ केवल एक-अंकीय संख्याएँ हैं।<br><br>(बाएँ) ^ # + * ^ 2 @ 3 8 / &amp; ? * @ 5 1 8 + &gt; + ^ (दाएँ)<br><br>ऐसी कितनी संख्याएँ हैं, जिनमें से प्रत्येक के ठीक पहले एक प्रतीक है और ठीक बाद भी एक प्रतीक है?",
+    "op_en": [
+      "One",
+      "Two",
+      "Three",
+      "None"
+    ],
+    "op_hi": [
+      "एक",
+      "दो",
+      "तीन",
+      "कोई नहीं"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Required pattern: <b>Symbol — [Number] — Symbol</b>.<br>Check every number in the series from left to right:<br>• !2!: preceded by `^` (symbol) and followed by `@` (symbol) !\\\\Rightarrow! <b>^ 2 @</b> (Yes).<br>• !3!: followed by !8! (number) !\\\\Rightarrow! No.<br>• !8!: preceded by !3! (number) !\\\\Rightarrow! No.<br>• !5!: followed by !1! (number) !\\\\Rightarrow! No.<br>• !1!: preceded by !5! (number) !\\\\Rightarrow! No.<br>• !8!: preceded by !1! (number) !\\\\Rightarrow! No.<br>Thus, only !1! number (!2!) satisfies the condition.<br><br><b>Solution (HI):</b><br>आवश्यक क्रम: <b>प्रतीक — [संख्या] — प्रतीक</b>।<br>बाएँ से दाएँ श्रृंखला की प्रत्येक संख्या की जाँच करें:<br>• !2!: ठीक पहले `^` (प्रतीक) और ठीक बाद `@` (प्रतीक) है !\\\\Rightarrow! <b>^ 2 @</b> (हाँ)।<br>• !3!: ठीक बाद !8! (संख्या) है !\\\\Rightarrow! नहीं।<br>• !8!: ठीक पहले !3! (संख्या) है !\\\\Rightarrow! नहीं।<br>• !5!: ठीक बाद !1! (संख्या) है !\\\\Rightarrow! नहीं।<br>• !1!: ठीक पहले !5! (संख्या) है !\\\\Rightarrow! नहीं।<br>• !8!: ठीक पहले !1! (संख्या) है !\\\\Rightarrow! नहीं।<br>अतः केवल !1! संख्या (!2!) इस शर्त को पूरा करती है।<br><br><b>Short Trick:</b><br>Look for isolated single digits surrounded by symbols: only <b>^ 2 @</b> matches !\\\\Rightarrow! One.<br><br><b>Final Answer:</b> One (!1!)"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Odd One Out",
+    "difficulty": "Easy",
+    "q_en": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group? <br>(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+    "q_hi": "अंग्रेजी वर्णमाला क्रम के आधार पर, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन एक निश्चित तरीके से समान हैं और इस प्रकार एक समूह बनाते हैं। कौन-सा अक्षर-समूह युग्म उस समूह से संबंधित नहीं है? <br>(नोट: असंगत विकल्प व्यंजनों/स्वरों की संख्या या अक्षर-समूह में उनकी स्थिति पर आधारित नहीं है।)",
+    "op_en": [
+      "JL – MP",
+      "LF – OJ",
+      "NU – QY",
+      "MZ – PC"
+    ],
+    "op_hi": [
+      "JL – MP",
+      "LF – OJ",
+      "NU – QY",
+      "MZ – PC"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Check the shift from the first cluster to the second cluster in each pair:<br>• JL (!10, 12!) !\\\\rightarrow! MP (!13, 16!): shift is (!+3, +4!).<br>• LF (!12, 6!) !\\\\rightarrow! OJ (!15, 10!): shift is (!+3, +4!).<br>• NU (!14, 21!) !\\\\rightarrow! QY (!17, 25!): shift is (!+3, +4!).<br>• MZ (!13, 26!) !\\\\rightarrow! PC (!16, 3!): shift is (!+3, +3!).<br>Therefore, MZ – PC does not belong to the group.<br><br><b>Solution (HI):</b><br>प्रत्येक युग्म में पहले समूह से दूसरे समूह में अक्षरों का अंतर देखें:<br>• JL (!10, 12!) !\\\\rightarrow! MP (!13, 16!): अंतर (!+3, +4!) है।<br>• LF (!12, 6!) !\\\\rightarrow! OJ (!15, 10!): अंतर (!+3, +4!) है।<br>• NU (!14, 21!) !\\\\rightarrow! QY (!17, 25!): अंतर (!+3, +4!) है।<br>• MZ (!13, 26!) !\\\\rightarrow! PC (!16, 3!): अंतर (!+3, +3!) है।<br>अतः MZ – PC उस समूह से संबंधित नहीं है।<br><br><b>Short Trick:</b><br>Second letters shift by !+4! in JL–MP, LF–OJ, and NU–QY, whereas Z (!26!) to C (!3!) is !+3! !\\\\Rightarrow! MZ – PC.<br><br><b>Final Answer:</b> MZ – PC"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Number Operations",
+    "difficulty": "Easy",
+    "q_en": "This question is based on the five, three-digit numbers given below:<br>(Left) 192 641 378 534 463 (Right)<br>NOTE - All operations to be done from left to right.<br>If all the numbers are arranged in ascending order, the position of how many numbers will remain unchanged?",
+    "q_hi": "यह प्रश्न नीचे दी गई पाँच तीन-अंकीय संख्याओं पर आधारित है:<br>(बाएँ) 192 641 378 534 463 (दाएँ)<br>नोट - सभी संक्रियाएँ बाएँ से दाएँ की जानी हैं।<br>यदि सभी संख्याओं को आरोही क्रम में व्यवस्थित किया जाए, तो कितनी संख्याओं का स्थान अपरिवर्तित रहेगा?",
+    "op_en": [
+      "Two",
+      "None",
+      "Three",
+      "One"
+    ],
+    "op_hi": [
+      "दो",
+      "कोई नहीं",
+      "तीन",
+      "एक"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Original order: !192, 641, 378, 534, 463!.<br>Arranging in ascending (increasing) order: !192, 378, 463, 534, 641!.<br>Comparing positions:<br>• 1st position: !192 = 192! (Unchanged).<br>• 2nd position: !641 \\\\neq 378!.<br>• 3rd position: !378 \\\\neq 463!.<br>• 4th position: !534 = 534! (Unchanged).<br>• 5th position: !463 \\\\neq 641!.<br>Thus, the positions of !2! numbers (!192! and !534!) remain unchanged.<br><br><b>Solution (HI):</b><br>मूल क्रम: !192, 641, 378, 534, 463!।<br>आरोही (बढ़ते) क्रम में व्यवस्थित करने पर: !192, 378, 463, 534, 641!।<br>स्थानों की तुलना करने पर:<br>• पहला स्थान: !192 = 192! (अपरिवर्तित)।<br>• दूसरा स्थान: !641 \\\\neq 378!।<br>• तीसरा स्थान: !378 \\\\neq 463!।<br>• चौथा स्थान: !534 = 534! (अपरिवर्तित)।<br>• पाँचवाँ स्थान: !463 \\\\neq 641!।<br>अतः !2! संख्याओं (!192! और !534!) का स्थान अपरिवर्तित रहेगा।<br><br><b>Short Trick:</b><br>!192! is smallest (!1!st) and !534! is second largest (!4!th) in both lists !\\\\Rightarrow! Two.<br><br><b>Final Answer:</b> Two (!2!)"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Letter Analogy",
+    "difficulty": "Easy",
+    "q_en": "Select the pair which follows the same pattern as that followed by the two set of pairs given below. Both pairs follow the same pattern.<br>GSN : LOS<br>QKX : VGC",
+    "q_hi": "उस युग्म का चयन करें जो नीचे दिए गए युग्मों के दो सेटों के समान पैटर्न का अनुसरण करता है। दोनों युग्म समान पैटर्न का अनुसरण करते हैं।<br>GSN : LOS<br>QKX : VGC",
+    "op_en": [
+      "ACH : FYM",
+      "QHP : TDS",
+      "DUT : HPX",
+      "GWZ : KTD"
+    ],
+    "op_hi": [
+      "ACH : FYM",
+      "QHP : TDS",
+      "DUT : HPX",
+      "GWZ : KTD"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Check the alphabetical shift between the given pairs:<br>• G (!7!) !\\\\xrightarrow{+5}! L (!12!), S (!19!) !\\\\xrightarrow{-4}! O (!15!), N (!14!) !\\\\xrightarrow{+5}! S (!19!).<br>• Q (!17!) !\\\\xrightarrow{+5}! V (!22!), K (!11!) !\\\\xrightarrow{-4}! G (!7!), X (!24!) !\\\\xrightarrow{+5}! C (!3!).<br>Applying the (!+5, -4, +5!) pattern to Option 1:<br>• A (!1!) !\\\\xrightarrow{+5}! F (!6!), C (!3!) !\\\\xrightarrow{-4}! Y (!25!), H (!8!) !\\\\xrightarrow{+5}! M (!13!).<br>Thus, ACH : FYM follows the exact same logic.<br><br><b>Solution (HI):</b><br>दिए गए युग्मों के बीच अक्षरों का परिवर्तन देखें:<br>• G (!7!) !\\\\xrightarrow{+5}! L (!12!), S (!19!) !\\\\xrightarrow{-4}! O (!15!), N (!14!) !\\\\xrightarrow{+5}! S (!19!)।<br>• Q (!17!) !\\\\xrightarrow{+5}! V (!22!), K (!11!) !\\\\xrightarrow{-4}! G (!7!), X (!24!) !\\\\xrightarrow{+5}! C (!3!)।<br>विकल्प 1 पर (!+5, -4, +5!) पैटर्न लागू करने पर:<br>• A (!1!) !\\\\xrightarrow{+5}! F (!6!), C (!3!) !\\\\xrightarrow{-4}! Y (!25!), H (!8!) !\\\\xrightarrow{+5}! M (!13!)।<br>अतः ACH : FYM समान तर्क का अनुसरण करता है।<br><br><b>Short Trick:</b><br>Pattern is (!+5, -4, +5!): A !\\\\xrightarrow{+5}! F, C !\\\\xrightarrow{-4}! Y, H !\\\\xrightarrow{+5}! M !\\\\Rightarrow! ACH : FYM.<br><br><b>Final Answer:</b> ACH : FYM"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Alphanumeric Series",
+    "difficulty": "Medium",
+    "q_en": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete?<br><br>IEZS 13 DAWQ 19 YWTO 25 TSQM 31 ?",
+    "q_hi": "दी गई श्रृंखला को तार्किक रूप से पूरा करने के लिए निम्नलिखित में से कौन-सा अक्षर-संख्या समूह प्रश्नवाचक चिह्न (?) को प्रतिस्थापित करेगा?<br><br>IEZS 13 DAWQ 19 YWTO 25 TSQM 31 ?",
+    "op_en": [
+      "PPMJ 37",
+      "OONK 37",
+      "OPMK 37",
+      "PONJ 36"
+    ],
+    "op_hi": [
+      "PPMJ 37",
+      "OONK 37",
+      "OPMK 37",
+      "PONJ 36"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Analyze each component from one term to the next:<br>• 1st letter: I (!9!) !\\\\xrightarrow{-5}! D (!4!) !\\\\xrightarrow{-5}! Y (!25!) !\\\\xrightarrow{-5}! T (!20!) !\\\\xrightarrow{-5}! O (!15!).<br>• 2nd letter: E (!5!) !\\\\xrightarrow{-4}! A (!1!) !\\\\xrightarrow{-4}! W (!23!) !\\\\xrightarrow{-4}! S (!19!) !\\\\xrightarrow{-4}! O (!15!).<br>• 3rd letter: Z (!26!) !\\\\xrightarrow{-3}! W (!23!) !\\\\xrightarrow{-3}! T (!20!) !\\\\xrightarrow{-3}! Q (!17!) !\\\\xrightarrow{-3}! N (!14!).<br>• 4th letter: S (!19!) !\\\\xrightarrow{-2}! Q (!17!) !\\\\xrightarrow{-2}! O (!15!) !\\\\xrightarrow{-2}! M (!13!) !\\\\xrightarrow{-2}! K (!11!).<br>• Number: !13 \\\\xrightarrow{+6} 19 \\\\xrightarrow{+6} 25 \\\\xrightarrow{+6} 31 \\\\xrightarrow{+6} 37!.<br>Combining all gives OONK 37.<br><br><b>Solution (HI):</b><br>एक पद से अगले पद में प्रत्येक घटक का विश्लेषण करें:<br>• पहला अक्षर: I (!9!) !\\\\xrightarrow{-5}! D (!4!) !\\\\xrightarrow{-5}! Y (!25!) !\\\\xrightarrow{-5}! T (!20!) !\\\\xrightarrow{-5}! O (!15!)।<br>• दूसरा अक्षर: E (!5!) !\\\\xrightarrow{-4}! A (!1!) !\\\\xrightarrow{-4}! W (!23!) !\\\\xrightarrow{-4}! S (!19!) !\\\\xrightarrow{-4}! O (!15!)।<br>• तीसरा अक्षर: Z (!26!) !\\\\xrightarrow{-3}! W (!23!) !\\\\xrightarrow{-3}! T (!20!) !\\\\xrightarrow{-3}! Q (!17!) !\\\\xrightarrow{-3}! N (!14!)।<br>• चौथा अक्षर: S (!19!) !\\\\xrightarrow{-2}! Q (!17!) !\\\\xrightarrow{-2}! O (!15!) !\\\\xrightarrow{-2}! M (!13!) !\\\\xrightarrow{-2}! K (!11!)।<br>• संख्या: !13 \\\\xrightarrow{+6} 19 \\\\xrightarrow{+6} 25 \\\\xrightarrow{+6} 31 \\\\xrightarrow{+6} 37!।<br>सभी को मिलाने पर OONK 37 प्राप्त होता है।<br><br><b>Short Trick:</b><br>Apply (!-5, -4, -3, -2!) to TSQM (!20, 19, 17, 13!) !\\\\Rightarrow (15, 15, 14, 11) =! OONK, and !31 + 6 = 37!.<br><br><b>Final Answer:</b> OONK 37"
+  },
+  {
+    "section": "General Intelligence and Reasoning1",
+    "topic": "Mirror Image",
+    "difficulty": "Easy",
+    "q_en": "Select the correct mirror image of the given combination when the mirror is placed at PQ as shown below.<br><img height=\"161\" name=\"32923_441009_0_27566386_4410091471427.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/76dae78236e132a84ac80326b40a8815bec68c47f1bf2d6401a2103f512c3247.png\" width=\"150\" loading=\"lazy\" style=\"max-width:100%;height:auto;\"><br><br>",
+    "q_hi": "नीचे दिखाए गए अनुसार दर्पण को PQ पर रखे जाने पर दिए गए संयोजन के सही दर्पण प्रतिबिंब का चयन करें।<br><img height=\"161\" name=\"32923_441009_0_27566386_4410091471427.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/76dae78236e132a84ac80326b40a8815bec68c47f1bf2d6401a2103f512c3247.png\" width=\"150\" loading=\"lazy\" style=\"max-width:100%;height:auto;\"><br><br>",
+    "op_en": [
+      "<img height=\"27\" name=\"32923_441009_0_27566386_4410091471427.o3.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/6fba5a8aa8e043d1e605d6aee5b4771eca591b599e6343937f7c54f4772a3262.png\" width=\"119\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img height=\"30\" name=\"32923_441009_0_27566386_4410091471427.o4.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/49936ccd204b196124920015a372b9f943e87da9870196237420e05419884951.png\" width=\"121\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img height=\"31\" name=\"32923_441009_0_27566386_4410091471427.o1.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/3843497e55e2879958e1163070e988192f4217c55c7deef09da08935de3beb4f.png\" width=\"120\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img height=\"28\" name=\"32923_441009_0_27566372_4410091471427.o2.f.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/63613a01d7979f045075282ad429d22e393d40ce382413e7c4fb938448beec70.png\" width=\"123\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">"
+    ],
+    "op_hi": [
+      "<img height=\"27\" name=\"32923_441009_0_27566386_4410091471427.o3.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/6fba5a8aa8e043d1e605d6aee5b4771eca591b599e6343937f7c54f4772a3262.png\" width=\"119\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img height=\"30\" name=\"32923_441009_0_27566386_4410091471427.o4.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/49936ccd204b196124920015a372b9f943e87da9870196237420e05419884951.png\" width=\"121\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img height=\"31\" name=\"32923_441009_0_27566386_4410091471427.o1.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/3843497e55e2879958e1163070e988192f4217c55c7deef09da08935de3beb4f.png\" width=\"120\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+      "<img height=\"28\" name=\"32923_441009_0_27566372_4410091471427.o2.f.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/63613a01d7979f045075282ad429d22e393d40ce382413e7c4fb938448beec70.png\" width=\"123\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>When a vertical mirror PQ is placed on the right of !\\\\text{RC23SH}!, the characters appear in reverse order from left to right starting with !\\\\text{H}!, followed by !\\\\text{S}!, !3!, !2!, !\\\\text{C}!, and !\\\\text{R}!.<br>Each character undergoes lateral (left-to-right) inversion while top and bottom remain unchanged.<br>Only Option 2 correctly shows the lateral inversion of all six characters in the exact sequence.<br><br><b>Solution (HI):</b><br>जब ऊर्ध्वाधर दर्पण PQ को !\\\\text{RC23SH}! के दाईं ओर रखा जाता है, तो अक्षर और अंक बाएँ से दाएँ उल्टे क्रम में !\\\\text{H}! से शुरू होकर !\\\\text{S}!, !3!, !2!, !\\\\text{C}! और !\\\\text{R}! के रूप में दिखाई देते हैं।<br>प्रत्येक अक्षर का पार्श्व (बाएँ-दाएँ) व्युत्क्रमण होता है जबकि ऊपर और नीचे का भाग समान रहता है।<br>केवल विकल्प 2 में सभी छह अक्षरों और अंकों का सही पार्श्व दर्पण प्रतिबिंब दिया गया है।<br><br><b>Short Trick:</b><br>Mirror is on the right !\\\\Rightarrow! image starts with laterally inverted !\\\\text{H}! and ends with laterally inverted !\\\\text{R}! !\\\\Rightarrow! Option 2.<br><br><b>Final Answer:</b> Option !2!"
+  }
+]
