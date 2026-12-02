@@ -1,0 +1,422 @@
+[
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Alphabet Test",
+    "difficulty": "Easy",
+    "q_en": "This question is based on the following words.<br>BOX GAP LEG FRY <br>How many letters are there between the first letter of the first word from the left and the second letter of the second word from the right as per the English alphabetical order?",
+    "q_hi": "यह प्रश्न निम्नलिखित शब्दों पर आधारित है।<br>BOX GAP LEG FRY <br>अंग्रेजी वर्णमाला क्रम के अनुसार, बाएँ से पहले शब्द के पहले अक्षर और दाएँ से दूसरे शब्द के दूसरे अक्षर के बीच कितने अक्षर हैं?",
+    "op_en": [
+      "Three",
+      "One",
+      "Four",
+      "Two"
+    ],
+    "op_hi": [
+      "तीन",
+      "एक",
+      "चार",
+      "दो"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Given words from left to right: BOX, GAP, LEG, FRY.<br>First word from the left is BOX, and its first letter is B (position !2!).<br>Second word from the right is LEG, and its second letter is E (position !5!).<br>Letters between B and E in English alphabetical order are C and D, which is !2! letters.<br><br><b>Solution (HI):</b><br>बाएँ से दाएँ दिए गए शब्द: BOX, GAP, LEG, FRY।<br>बाएँ से पहला शब्द BOX है, और इसका पहला अक्षर B (स्थान !2!) है।<br>दाएँ से दूसरा शब्द LEG है, और इसका दूसरा अक्षर E (स्थान !5!) है।<br>अंग्रेजी वर्णमाला क्रम में B और E के बीच C और D हैं, अर्थात् !2! अक्षर हैं।<br><br><b>Short Trick:</b><br>Alphabetical positions: !\\\\text{E} (5) - \\\\text{B} (2) - 1 = 2! letters.<br><br><b>Final Answer:</b> Two (!2!)"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Blood Relations",
+    "difficulty": "Easy",
+    "q_en": "A is the brother of B and C is the brother of B. B is the daughter of D and E is the wife of D. E is the mother of C. K is the son of C. How is K related to D?",
+    "q_hi": "A, B का भाई है और C, B का भाई है। B, D की पुत्री है और E, D की पत्नी है। E, C की माता है। K, C का पुत्र है। K, D से किस प्रकार संबंधित है?",
+    "op_en": [
+      "Father",
+      "Daughter's son",
+      "Son",
+      "Son's son"
+    ],
+    "op_hi": [
+      "पिता",
+      "बेटी का बेटा",
+      "बेटा",
+      "बेटे का बेटा"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>A and C are brothers of B, and B is the daughter of D.<br>Since E is the wife of D and mother of C, D is the father of A, B, and C.<br>K is the son of C, which means K is the son of D's son.<br>Therefore, K is D's son's son.<br><br><b>Solution (HI):</b><br>A और C, B के भाई हैं, तथा B, D की पुत्री है।<br>चूँकि E, D की पत्नी और C की माता है, इसलिए D, A, B और C के पिता हैं।<br>K, C का पुत्र है, जिसका अर्थ है कि K, D के बेटे का बेटा है।<br>अतः K, D के बेटे का बेटा है।<br><br><b>Short Trick:</b><br>D is father of C, and K is son of C !\\\\Rightarrow! K is D's son's son.<br><br><b>Final Answer:</b> Son's son"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "q_en": "In a certain code language,<br>‘red green apples’ is coded as ‘ab cd mn’,<br>‘mango apples yellow’ is coded as ‘cd ef gh’.<br>How is ‘apples’ coded in the given language?",
+    "q_hi": "एक निश्चित कूट भाषा में,<br>‘red green apples’ को ‘ab cd mn’ लिखा जाता है,<br>‘mango apples yellow’ को ‘cd ef gh’ लिखा जाता है।<br>दी गई भाषा में ‘apples’ को किस प्रकार कूटबद्ध किया गया है?",
+    "op_en": [
+      "ab",
+      "gh",
+      "cd",
+      "ef"
+    ],
+    "op_hi": [
+      "ab",
+      "gh",
+      "cd",
+      "ef"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Statement 1: ‘red green <b>apples</b>’ !\\\\Rightarrow! ‘ab <b>cd</b> mn’.<br>Statement 2: ‘mango <b>apples</b> yellow’ !\\\\Rightarrow! ‘<b>cd</b> ef gh’.<br>The only common word in both statements is ‘apples’, and the only common code is ‘cd’.<br>Hence, ‘apples’ is coded as ‘cd’.<br><br><b>Solution (HI):</b><br>कथन 1: ‘red green <b>apples</b>’ !\\\\Rightarrow! ‘ab <b>cd</b> mn’।<br>कथन 2: ‘mango <b>apples</b> yellow’ !\\\\Rightarrow! ‘<b>cd</b> ef gh’।<br>दोनों कथनों में एकमात्र उभयनिष्ठ शब्द ‘apples’ है और एकमात्र उभयनिष्ठ कूट ‘cd’ है।<br>अतः ‘apples’ का कूट ‘cd’ है।<br><br><b>Short Trick:</b><br>Match common word ‘apples’ across both lines !\\\\Rightarrow! common code ‘cd’.<br><br><b>Final Answer:</b> cd"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Number Series and Operations",
+    "difficulty": "Easy",
+    "q_en": "This question is based on the five, three-digit numbers given below. <br>(Left) 813 264 415 731 529 (Right) <br>(Example: 697 – First digit = 6, second digit = 9 and third digit = 7)<br>NOTE - All operations to be done from left to right. <br>If 1 is added to the second digit of every number, in how many numbers will the third digit be exactly divisible by the new second digit?",
+    "q_hi": "यह प्रश्न नीचे दी गई पाँच तीन-अंकीय संख्याओं पर आधारित है। <br>(बाएँ) 813 264 415 731 529 (दाएँ) <br>(उदाहरण: 697 – पहला अंक = 6, दूसरा अंक = 9 और तीसरा अंक = 7)<br>नोट - सभी संक्रियाएँ बाएँ से दाएँ की जानी हैं। <br>यदि प्रत्येक संख्या के दूसरे अंक में 1 जोड़ा जाए, तो कितनी संख्याओं में तीसरा अंक नए दूसरे अंक से पूर्णतः विभाज्य होगा?",
+    "op_en": [
+      "One",
+      "Two",
+      "None",
+      "Three"
+    ],
+    "op_hi": [
+      "एक",
+      "दो",
+      "कोई नहीं",
+      "तीन"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Adding !1! to the second digit of each number:<br>!813 \\\\Rightarrow 823!: !3! is not divisible by !2!.<br>!264 \\\\Rightarrow 274!: !4! is not divisible by !7!.<br>!415 \\\\Rightarrow 425!: !5! is not divisible by !2!.<br>!731 \\\\Rightarrow 741!: !1! is not divisible by !4!.<br>!529 \\\\Rightarrow 539!: !9! is divisible by !3! (!9 \\\\div 3 = 3!).<br>Thus, only !1! number satisfies the condition.<br><br><b>Solution (HI):</b><br>प्रत्येक संख्या के दूसरे अंक में !1! जोड़ने पर:<br>!813 \\\\Rightarrow 823!: !3!, !2! से विभाज्य नहीं है।<br>!264 \\\\Rightarrow 274!: !4!, !7! से विभाज्य नहीं है।<br>!415 \\\\Rightarrow 425!: !5!, !2! से विभाज्य नहीं है।<br>!731 \\\\Rightarrow 741!: !1!, !4! से विभाज्य नहीं है।<br>!529 \\\\Rightarrow 539!: !9!, !3! से पूर्णतः विभाज्य है (!9 \\\\div 3 = 3!)।<br>अतः केवल !1! संख्या इस शर्त को पूरा करती है।<br><br><b>Short Trick:</b><br>Check (3rd digit) !\\\\div! (2nd digit !+ 1!): only in !529!, !9 \\\\div (2+1) = 3! is an integer !\\\\Rightarrow! One.<br><br><b>Final Answer:</b> One (!1!)"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Alphanumeric Symbol Series",
+    "difficulty": "Easy",
+    "q_en": "Refer to the following letter, number, symbol series and answer the question. Counting to be done from left to right only. (All numbers are single-digit numbers only.)<br><br>(Left) J &amp; # B 9 N 8 = T N &lt; % 2 U 4 % 6 Q &gt; V * + 6 (Right)<br><br>How many such symbols are there, each of which is immediately preceded by a symbol and immediately followed by a number?",
+    "q_hi": "निम्नलिखित अक्षर, संख्या, प्रतीक श्रृंखला का संदर्भ लें और प्रश्न का उत्तर दें। गिनती केवल बाएँ से दाएँ की जानी है। (सभी संख्याएँ केवल एक-अंकीय संख्याएँ हैं।)<br><br>(बाएँ) J &amp; # B 9 N 8 = T N &lt; % 2 U 4 % 6 Q &gt; V * + 6 (दाएँ)<br><br>ऐसे कितने प्रतीक हैं, जिनमें से प्रत्येक के ठीक पहले एक प्रतीक है और ठीक बाद एक संख्या है?",
+    "op_en": [
+      "Four",
+      "Two",
+      "One",
+      "Three"
+    ],
+    "op_hi": [
+      "चार",
+      "दो",
+      "एक",
+      "तीन"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Required pattern: <b>Symbol — [Symbol] — Number</b>.<br>Scanning the series from left to right:<br>1. <b>&lt; % 2</b>: ‘%’ is immediately preceded by ‘&lt;’ (symbol) and followed by ‘2’ (number).<br>2. <b>* + 6</b>: ‘+’ is immediately preceded by ‘*’ (symbol) and followed by ‘6’ (number).<br>No other symbol satisfies both conditions. Hence, there are !2! such symbols.<br><br><b>Solution (HI):</b><br>आवश्यक क्रम: <b>प्रतीक — [प्रतीक] — संख्या</b>।<br>श्रृंखला को बाएँ से दाएँ देखने पर:<br>1. <b>&lt; % 2</b>: ‘%’ के ठीक पहले ‘&lt;’ (प्रतीक) और ठीक बाद ‘2’ (संख्या) है।<br>2. <b>* + 6</b>: ‘+’ के ठीक पहले ‘*’ (प्रतीक) और ठीक बाद ‘6’ (संख्या) है।<br>अन्य कोई प्रतीक दोनों शर्तों को पूरा नहीं करता। अतः ऐसे !2! प्रतीक हैं।<br><br><b>Short Trick:</b><br>Look for consecutive symbol pairs followed by a digit: <b>&lt; % 2</b> and <b>* + 6</b> !\\\\Rightarrow! Two.<br><br><b>Final Answer:</b> Two (!2!)"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "q_en": "In a certain code language, ‘his blue shirt’ is coded as ‘se ic hd’ and ‘blue looks great’ is coded as ‘kp bo se’. How is ‘blue’ coded in the given language? (All codes are two-letter codes)",
+    "q_hi": "एक निश्चित कूट भाषा में, ‘his blue shirt’ को ‘se ic hd’ और ‘blue looks great’ को ‘kp bo se’ लिखा जाता है। दी गई भाषा में ‘blue’ को किस प्रकार कूटबद्ध किया गया है? (सभी कूट दो-अक्षरीय हैं)",
+    "op_en": [
+      "se",
+      "kp",
+      "ic",
+      "bo"
+    ],
+    "op_hi": [
+      "se",
+      "kp",
+      "ic",
+      "bo"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Statement 1: ‘his <b>blue</b> shirt’ !\\\\Rightarrow! ‘<b>se</b> ic hd’.<br>Statement 2: ‘<b>blue</b> looks great’ !\\\\Rightarrow! ‘kp bo <b>se</b>’.<br>The common word in both phrases is ‘blue’, and the common code is ‘se’.<br>Thus, ‘blue’ is coded as ‘se’.<br><br><b>Solution (HI):</b><br>कथन 1: ‘his <b>blue</b> shirt’ !\\\\Rightarrow! ‘<b>se</b> ic hd’।<br>कथन 2: ‘<b>blue</b> looks great’ !\\\\Rightarrow! ‘kp bo <b>se</b>’।<br>दोनों वाक्यांशों में उभयनिष्ठ शब्द ‘blue’ है और उभयनिष्ठ कूट ‘se’ है।<br>अतः ‘blue’ का कूट ‘se’ है।<br><br><b>Short Trick:</b><br>Common word ‘blue’ !\\\\Rightarrow! common two-letter code ‘se’.<br><br><b>Final Answer:</b> se"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Seating Arrangement",
+    "difficulty": "Medium",
+    "q_en": "M, N, O, P, Q and R are sitting around a circular table facing the centre. N is an immediate neighbour of both M and P. Q is sitting second to the left of M. R is sitting to the immediate right of P. What is the position of O with respect to N?",
+    "q_hi": "M, N, O, P, Q और R एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। N, M और P दोनों का निकटतम पड़ोसी है। Q, M के बाएँ से दूसरे स्थान पर बैठा है। R, P के ठीक दाएँ बैठा है। N के संदर्भ में O की स्थिति क्या है?",
+    "op_en": [
+      "Second to the right",
+      "Immediate left",
+      "Third to the right",
+      "Second to the left"
+    ],
+    "op_hi": [
+      "दाएँ से दूसरा",
+      "ठीक बाएँ",
+      "दाएँ से तीसरा",
+      "बाएँ से दूसरा"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Arrange !6! people clockwise around the circle facing the centre (left = clockwise, right = anticlockwise):<br>1. Place M at position !1!. Q sits second to the left of M !\\\\Rightarrow! Q is at position !3!.<br>2. N is an immediate neighbour of both M and P. Since position !2! lies between M (!1!) and Q (!3!), N must sit at position !6! and P at position !5!.<br>3. R sits to the immediate right of P (!5!) !\\\\Rightarrow! R is at position !4!.<br>4. The remaining person O sits at position !2!.<br>Clockwise order: M (!1!), O (!2!), Q (!3!), R (!4!), P (!5!), N (!6!).<br>Counting left (clockwise) from N (!6!), M is first and O is second.<br>Therefore, O is second to the left of N.<br><br><b>Solution (HI):</b><br>केंद्र की ओर मुख करके बैठे !6! व्यक्तियों को दक्षिणावर्त (बाएँ = दक्षिणावर्त, दाएँ = वामावर्त) व्यवस्थित करें:<br>1. M को स्थान !1! पर रखें। Q, M के बाएँ से दूसरे स्थान पर है !\\\\Rightarrow! Q स्थान !3! पर है।<br>2. N, M और P दोनों का निकटतम पड़ोसी है। चूँकि स्थान !2!, M (!1!) और Q (!3!) के बीच है, इसलिए N स्थान !6! पर और P स्थान !5! पर होगा।<br>3. R, P (!5!) के ठीक दाएँ बैठा है !\\\\Rightarrow! R स्थान !4! पर है।<br>4. शेष व्यक्ति O स्थान !2! पर बैठता है।<br>दक्षिणावर्त क्रम: M (!1!), O (!2!), Q (!3!), R (!4!), P (!5!), N (!6!)।<br>N (!6!) के बाएँ (दक्षिणावर्त) गिनने पर पहला M और दूसरा O है।<br>अतः O, N के बाएँ से दूसरे स्थान पर है।<br><br><b>Short Trick:</b><br>Clockwise sequence: M – O – Q – R – P – N. Moving clockwise (left) from N: !1!st is M, !2!nd is O !\\\\Rightarrow! Second to the left.<br><br><b>Final Answer:</b> Second to the left"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Seating Arrangement",
+    "difficulty": "Medium",
+    "q_en": "P, Q, R, S, T and U are sitting around a circular table facing the centre. U is an immediate neighbour of both T and P. S is sitting second to the right of T. R is an immediate neighbour of P. How many people sit between Q and P when counted from the left of Q?",
+    "q_hi": "P, Q, R, S, T और U एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। U, T और P दोनों का निकटतम पड़ोसी है। S, T के दाएँ से दूसरे स्थान पर बैठा है। R, P का निकटतम पड़ोसी है। Q के बाएँ से गिनने पर Q और P के बीच कितने व्यक्ति बैठे हैं?",
+    "op_en": [
+      "Three",
+      "One",
+      "None",
+      "Two"
+    ],
+    "op_hi": [
+      "तीन",
+      "एक",
+      "कोई नहीं",
+      "दो"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Arrange !6! people clockwise around the table facing the centre (left = clockwise, right = anticlockwise):<br>1. Place T at position !1!. S sits second to the right (anticlockwise) of T !\\\\Rightarrow! S is at position !5!.<br>2. U is an immediate neighbour of both T (!1!) and P. Since position !5! is occupied by S, U cannot be at position !6!; hence U is at position !2! and P is at position !3!.<br>3. R is an immediate neighbour of P (!3!) !\\\\Rightarrow! R is at position !4!.<br>4. The remaining person Q sits at position !6!.<br>Clockwise order: T (!1!), U (!2!), P (!3!), R (!4!), S (!5!), Q (!6!).<br>Counting from the left (clockwise) of Q (!6!) to P (!3!), T (!1!) and U (!2!) sit between them, which is !2! people.<br><br><b>Solution (HI):</b><br>केंद्र की ओर मुख करके मेज के चारों ओर बैठे !6! व्यक्तियों को दक्षिणावर्त (बाएँ = दक्षिणावर्त, दाएँ = वामावर्त) व्यवस्थित करें:<br>1. T को स्थान !1! पर रखें। S, T के दाएँ (वामावर्त) से दूसरे स्थान पर है !\\\\Rightarrow! S स्थान !5! पर है।<br>2. U, T (!1!) और P दोनों का निकटतम पड़ोसी है। चूँकि स्थान !5! पर S बैठा है, इसलिए U स्थान !6! पर नहीं हो सकता; अतः U स्थान !2! पर और P स्थान !3! पर है।<br>3. R, P (!3!) का निकटतम पड़ोसी है !\\\\Rightarrow! R स्थान !4! पर है।<br>4. शेष व्यक्ति Q स्थान !6! पर बैठता है।<br>दक्षिणावर्त क्रम: T (!1!), U (!2!), P (!3!), R (!4!), S (!5!), Q (!6!)।<br>Q (!6!) के बाएँ (दक्षिणावर्त) से P (!3!) तक गिनने पर उनके बीच T (!1!) और U (!2!) बैठे हैं, अर्थात् !2! व्यक्ति।<br><br><b>Short Trick:</b><br>Clockwise order: T – U – P – R – S – Q. From Q moving clockwise (left) to P: T and U !\\\\Rightarrow! Two.<br><br><b>Final Answer:</b> Two (!2!)"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Box Puzzle",
+    "difficulty": "Medium",
+    "q_en": "Seven boxes D, E, F, G, H, I and J are kept one over the other but not necessarily in the same order. H is kept third from the bottom. Only two boxes are kept between H and E. F is kept immediately above E. Only two boxes are kept between F and J. D is kept immediately below I. How many boxes are kept between G and I?",
+    "q_hi": "सात डिब्बे D, E, F, G, H, I और J एक के ऊपर एक रखे गए हैं लेकिन जरूरी नहीं कि इसी क्रम में हों। H नीचे से तीसरे स्थान पर रखा है। H और E के बीच केवल दो डिब्बे रखे हैं। F, E के ठीक ऊपर रखा है। F और J के बीच केवल दो डिब्बे रखे हैं। D, I के ठीक नीचे रखा है। G और I के बीच कितने डिब्बे रखे हैं?",
+    "op_en": [
+      "Three",
+      "Two",
+      "Four",
+      "One"
+    ],
+    "op_hi": [
+      "तीन",
+      "दो",
+      "चार",
+      "एक"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Number the stack positions from !1! (bottom) to !7! (top):<br>1. H is third from the bottom !\\\\Rightarrow! Position !3 =! H.<br>2. Only two boxes are between H (!3!) and E !\\\\Rightarrow! Position !6 =! E.<br>3. F is immediately above E (!6!) !\\\\Rightarrow! Position !7 =! F.<br>4. Only two boxes are between F (!7!) and J !\\\\Rightarrow! Position !4 =! J.<br>5. D is immediately below I, and remaining positions are !5, 2, 1! !\\\\Rightarrow! Position !2 =! I and Position !1 =! D.<br>6. The remaining box G takes Position !5!.<br>Order from top (!7!) to bottom (!1!): F, E, G, J, H, I, D.<br>Between G (!5!) and I (!2!), there are !2! boxes (J and H).<br><br><b>Solution (HI):</b><br>नीचे (!1!) से ऊपर (!7!) तक स्थानों को क्रमांकित करें:<br>1. H नीचे से तीसरे स्थान पर है !\\\\Rightarrow! स्थान !3 =! H।<br>2. H (!3!) और E के बीच केवल दो डिब्बे हैं !\\\\Rightarrow! स्थान !6 =! E।<br>3. F, E (!6!) के ठीक ऊपर है !\\\\Rightarrow! स्थान !7 =! F।<br>4. F (!7!) और J के बीच केवल दो डिब्बे हैं !\\\\Rightarrow! स्थान !4 =! J।<br>5. D, I के ठीक नीचे है और शेष स्थान !5, 2, 1! हैं !\\\\Rightarrow! स्थान !2 =! I तथा स्थान !1 =! D।<br>6. शेष डिब्बा G स्थान !5! पर आता है।<br>ऊपर (!7!) से नीचे (!1!) का क्रम: F, E, G, J, H, I, D।<br>G (!5!) और I (!2!) के बीच !2! डिब्बे (J और H) रखे हैं।<br><br><b>Short Trick:</b><br>Top to bottom: F – E – G – J – H – I – D. Boxes between G and I = J, H !\\\\Rightarrow! Two.<br><br><b>Final Answer:</b> Two (!2!)"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "q_en": "In a certain code language, ‘CITY’ is coded as ‘7614’ and ‘ITCH’ is coded as ‘8146’. What is the code for ‘H’ in the given code language?",
+    "q_hi": "एक निश्चित कूट भाषा में, ‘CITY’ को ‘7614’ और ‘ITCH’ को ‘8146’ लिखा जाता है। दी गई कूट भाषा में ‘H’ का कूट क्या है?",
+    "op_en": [
+      "1",
+      "6",
+      "4",
+      "8"
+    ],
+    "op_hi": [
+      "1",
+      "6",
+      "4",
+      "8"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Word 1: <b>C I T</b> Y !\\\\Rightarrow! 7 <b>6 1 4</b>.<br>Word 2: <b>I T C</b> H !\\\\Rightarrow! 8 <b>1 4 6</b>.<br>The common letters C, I, and T correspond to the common digits !1, 4,! and !6!.<br>The remaining letter in ‘ITCH’ is ‘H’, which corresponds to the remaining digit !8!.<br><br><b>Solution (HI):</b><br>शब्द 1: <b>C I T</b> Y !\\\\Rightarrow! 7 <b>6 1 4</b>।<br>शब्द 2: <b>I T C</b> H !\\\\Rightarrow! 8 <b>1 4 6</b>।<br>उभयनिष्ठ अक्षर C, I और T उभयनिष्ठ अंकों !1, 4! और !6! के संगत हैं।<br>‘ITCH’ में शेष अक्षर ‘H’ है, जो शेष अंक !8! के संगत है।<br><br><b>Short Trick:</b><br>Cancel common letters {C, I, T} with common digits {1, 4, 6} !\\\\Rightarrow! H != 8!.<br><br><b>Final Answer:</b> !8!"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Scheduling Puzzle",
+    "difficulty": "Medium",
+    "q_en": "Each of A, B, C, D, E, F and G goes to school on a different day of a week, starting from Monday and ending on Sunday of the same week. There are only three people who go to school on days between F and B. G goes to school on the day immediately before D. A goes to school on Wednesday. Only one person goes to school on a day between C and E.<br>Who among the following goes to school on Sunday?",
+    "q_hi": "A, B, C, D, E, F और G में से प्रत्येक सप्ताह के एक अलग दिन स्कूल जाता है, जो सोमवार से शुरू होकर उसी सप्ताह के रविवार को समाप्त होता है। F और B के बीच के दिनों में केवल तीन व्यक्ति स्कूल जाते हैं। G, D के ठीक पहले वाले दिन स्कूल जाता है। A बुधवार को स्कूल जाता है। C और E के बीच एक दिन में केवल एक व्यक्ति स्कूल जाता है।<br>निम्नलिखित में से कौन रविवार को स्कूल जाता है?",
+    "op_en": [
+      "D",
+      "E",
+      "B",
+      "C"
+    ],
+    "op_hi": [
+      "D",
+      "E",
+      "B",
+      "C"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Days from Monday (!1!) to Sunday (!7!):<br>1. A goes on Wednesday (!3!).<br>2. Three people go between F and B, so {F, B} must occupy {Monday (!1!), Friday (!5!)} (since Tuesday–Saturday leaves no consecutive pair with a !1!-day gap for C and E).<br>3. G goes immediately before D, which fits the only remaining consecutive days: Saturday (!6!) !=! G and Sunday (!7!) !=! D.<br>4. C and E take Tuesday (!2!) and Thursday (!4!), having !1! person (A) between them.<br>Thus, D goes to school on Sunday.<br><br><b>Solution (HI):</b><br>सोमवार (!1!) से रविवार (!7!) तक के दिन:<br>1. A बुधवार (!3!) को जाता है।<br>2. F और B के बीच तीन व्यक्ति जाते हैं, इसलिए {F, B} सोमवार (!1!) और शुक्रवार (!5!) को जाते हैं (क्योंकि मंगलवार–शनिवार लेने पर C और E के लिए !1! दिन के अंतराल वाला स्थान नहीं बचता)।<br>3. G, D के ठीक पहले जाता है, जो केवल शेष लगातार दिनों शनिवार (!6!) !=! G और रविवार (!7!) !=! D पर बैठता है।<br>4. C और E मंगलवार (!2!) और गुरुवार (!4!) को जाते हैं, जिनके बीच !1! व्यक्ति (A) है।<br>अतः D रविवार को स्कूल जाता है।<br><br><b>Short Trick:</b><br>Order (Mon to Sun): F/B – C/E – A – E/C – B/F – G – D !\\\\Rightarrow! Sunday !=! D.<br><br><b>Final Answer:</b> D"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "q_en": "In a certain code language, ‘her short reply’ is coded as ‘vi au wm’ and ‘life is short’ is coded as ‘wm gc hz’. How is ‘short’ coded in the given language? (All codes are two-letter codes.)",
+    "q_hi": "एक निश्चित कूट भाषा में, ‘her short reply’ को ‘vi au wm’ और ‘life is short’ को ‘wm gc hz’ लिखा जाता है। दी गई भाषा में ‘short’ को किस प्रकार कूटबद्ध किया गया है? (सभी कूट दो-अक्षरीय हैं।)",
+    "op_en": [
+      "wm",
+      "gc",
+      "au",
+      "hz"
+    ],
+    "op_hi": [
+      "wm",
+      "gc",
+      "au",
+      "hz"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Statement 1: ‘her <b>short</b> reply’ !\\\\Rightarrow! ‘vi au <b>wm</b>’.<br>Statement 2: ‘life is <b>short</b>’ !\\\\Rightarrow! ‘<b>wm</b> gc hz’.<br>The only common word in both statements is ‘short’, and the only common code is ‘wm’.<br>Hence, ‘short’ is coded as ‘wm’.<br><br><b>Solution (HI):</b><br>कथन 1: ‘her <b>short</b> reply’ !\\\\Rightarrow! ‘vi au <b>wm</b>’।<br>कथन 2: ‘life is <b>short</b>’ !\\\\Rightarrow! ‘<b>wm</b> gc hz’।<br>दोनों कथनों में एकमात्र उभयनिष्ठ शब्द ‘short’ है और एकमात्र उभयनिष्ठ कूट ‘wm’ है।<br>अतः ‘short’ का कूट ‘wm’ है।<br><br><b>Short Trick:</b><br>Common word ‘short’ !\\\\Rightarrow! common two-letter code ‘wm’.<br><br><b>Final Answer:</b> wm"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Floor Puzzle",
+    "difficulty": "Easy",
+    "q_en": "A, B, C, D, E, F and G live on six different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it, number 2 and so on till the topmost floor is numbered 6. <br>A lives on the topmost floor. D lives on floor number 3. Only one person lives between D and B where B lives on an odd numbered floor. C lives on an even numbered floor below D. E lives immediately below C. Who lives on floor number 4?",
+    "q_hi": "A, B, C, D, E, F और G एक ही इमारत की छह अलग-अलग मंजिलों पर रहते हैं। इमारत की सबसे निचली मंजिल की संख्या 1 है, उसके ऊपर की मंजिल की संख्या 2 है और इसी प्रकार सबसे ऊपरी मंजिल की संख्या 6 है। <br>A सबसे ऊपरी मंजिल पर रहता है। D मंजिल संख्या 3 पर रहता है। D और B के बीच केवल एक व्यक्ति रहता है जहाँ B एक विषम संख्या वाली मंजिल पर रहता है। C, D के नीचे एक सम संख्या वाली मंजिल पर रहता है। E, C के ठीक नीचे रहता है। मंजिल संख्या 4 पर कौन रहता है?",
+    "op_en": [
+      "B",
+      "E",
+      "C",
+      "F"
+    ],
+    "op_hi": [
+      "B",
+      "E",
+      "C",
+      "F"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Arrange the !6! floors from top (!6!) to bottom (!1!):<br>1. A lives on the topmost floor !\\\\Rightarrow! Floor !6 =! A.<br>2. D lives on Floor !3!.<br>3. C lives on an even-numbered floor below D (!3!) !\\\\Rightarrow! Floor !2 =! C.<br>4. E lives immediately below C (!2!) !\\\\Rightarrow! Floor !1 =! E.<br>5. Only one person lives between D (!3!) and B (on an odd floor) !\\\\Rightarrow! Floor !5 =! B.<br>6. The remaining person among the options, F, lives on Floor !4!.<br><br><b>Solution (HI):</b><br>ऊपर (!6!) से नीचे (!1!) तक !6! मंजिलों को व्यवस्थित करें:<br>1. A सबसे ऊपरी मंजिल पर रहता है !\\\\Rightarrow! मंजिल !6 =! A।<br>2. D मंजिल !3! पर रहता है।<br>3. C, D (!3!) के नीचे सम संख्या वाली मंजिल पर रहता है !\\\\Rightarrow! मंजिल !2 =! C।<br>4. E, C (!2!) के ठीक नीचे रहता है !\\\\Rightarrow! मंजिल !1 =! E।<br>5. D (!3!) और B (विषम मंजिल) के बीच केवल एक व्यक्ति रहता है !\\\\Rightarrow! मंजिल !5 =! B।<br>6. विकल्पों में शेष व्यक्ति F मंजिल !4! पर रहता है।<br><br><b>Short Trick:</b><br>Floors !6! to !1!: A, B, F, D, C, E !\\\\Rightarrow! Floor !4 =! F.<br><br><b>Final Answer:</b> F"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Floor Puzzle",
+    "difficulty": "Medium",
+    "q_en": "A, B, C, D, E and F live on six different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it is numbered 2 and so on till the topmost floor is numbered 6. E lives on an even-numbered floor but not 6. The sum of floors on which C and E live is 7. B lives immediately above A. The sum of floors on which E and D live is 3. ​How many people live between B and D?",
+    "q_hi": "A, B, C, D, E और F एक ही इमारत की छह अलग-अलग मंजिलों पर रहते हैं। इमारत की सबसे निचली मंजिल की संख्या 1 है, उसके ऊपर की मंजिल की संख्या 2 है और इसी प्रकार सबसे ऊपरी मंजिल की संख्या 6 है। E एक सम संख्या वाली मंजिल पर रहता है लेकिन 6 पर नहीं। जिन मंजिलों पर C और E रहते हैं उनका योग 7 है। B, A के ठीक ऊपर रहता है। जिन मंजिलों पर E और D रहते हैं उनका योग 3 है। B और D के बीच कितने व्यक्ति रहते हैं?",
+    "op_en": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "op_hi": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>1. E lives on an even floor other than !6!, so E is on Floor !2! or !4!.<br>2. Sum of floors of E and D != 3 \\\\Rightarrow! E must be on Floor !2! and D on Floor !1! (!2 + 1 = 3!).<br>3. Sum of floors of C and E != 7 \\\\Rightarrow \\\\text{C} + 2 = 7 \\\\Rightarrow! Floor !5 =! C.<br>4. B lives immediately above A; the only remaining consecutive floors are !4! and !3! !\\\\Rightarrow! Floor !4 =! B and Floor !3 =! A.<br>5. Remaining Floor !6 =! F.<br>Order from top (!6!) to bottom (!1!): F, C, B, A, E, D.<br>Between B (!4!) and D (!1!), there are !2! people (A and E).<br><br><b>Solution (HI):</b><br>1. E, !6! को छोड़कर किसी सम मंजिल पर रहता है, इसलिए E मंजिल !2! या !4! पर है।<br>2. E और D की मंजिलों का योग != 3 \\\\Rightarrow! E मंजिल !2! पर और D मंजिल !1! पर होगा (!2 + 1 = 3!)।<br>3. C और E की मंजिलों का योग != 7 \\\\Rightarrow \\\\text{C} + 2 = 7 \\\\Rightarrow! मंजिल !5 =! C।<br>4. B, A के ठीक ऊपर रहता है; शेष लगातार मंजिलें !4! और !3! हैं !\\\\Rightarrow! मंजिल !4 =! B और मंजिल !3 =! A।<br>5. शेष मंजिल !6 =! F।<br>ऊपर (!6!) से नीचे (!1!) का क्रम: F, C, B, A, E, D।<br>B (!4!) और D (!1!) के बीच !2! व्यक्ति (A और E) रहते हैं।<br><br><b>Short Trick:</b><br>Floors !6! to !1!: F, C, B, A, E, D !\\\\Rightarrow! between B (!4!) and D (!1!) != 4 - 1 - 1 = 2!.<br><br><b>Final Answer:</b> !2!"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Blood Relations",
+    "difficulty": "Easy",
+    "q_en": "A is the husband of B. C is the father of A. D is the sister of C. E is the mother of B. F is the husband of E. How is F related to A?",
+    "q_hi": "A, B का पति है। C, A का पिता है। D, C की बहन है। E, B की माता है। F, E का पति है। F, A से किस प्रकार संबंधित है?",
+    "op_en": [
+      "Father’s brother",
+      "Wife’s brother",
+      "Mother’s father",
+      "Wife’s father"
+    ],
+    "op_hi": [
+      "पिता का भाई",
+      "पत्नी का भाई",
+      "माता का पिता",
+      "पत्नी का पिता"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>A is the husband of B, which means B is A's wife.<br>E is the mother of B and F is the husband of E, which means F is B's father.<br>Therefore, F is A's wife's father.<br><br><b>Solution (HI):</b><br>A, B का पति है, जिसका अर्थ है कि B, A की पत्नी है।<br>E, B की माता है और F, E का पति है, जिसका अर्थ है कि F, B का पिता है।<br>अतः F, A की पत्नी का पिता है।<br><br><b>Short Trick:</b><br>B is A's wife, and F is B's father !\\\\Rightarrow! F is A's wife's father.<br><br><b>Final Answer:</b> Wife’s father"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Coded Blood Relations",
+    "difficulty": "Easy",
+    "q_en": "In a certain code language, <br>J ÷ Q means ‘J is the brother of Q’<br>J x Q means ‘J is the mother of Q’ <br>J - Q means ‘J is the husband of Q’ <br>J + Q means ‘J is the father of Q’<br>Based on the above, how is S related to W if ‘S + T ÷ U - V x W’?",
+    "q_hi": "एक निश्चित कूट भाषा में, <br>J ÷ Q का अर्थ है ‘J, Q का भाई है’<br>J x Q का अर्थ है ‘J, Q की माता है’ <br>J - Q का अर्थ है ‘J, Q का पति है’ <br>J + Q का अर्थ है ‘J, Q का पिता है’<br>उपरोक्त के आधार पर, यदि ‘S + T ÷ U - V x W’ है, तो S, W से किस प्रकार संबंधित है?",
+    "op_en": [
+      "Father's father",
+      "Wife's father",
+      "Mother's brother",
+      "Mother's father"
+    ],
+    "op_hi": [
+      "पिता का पिता",
+      "पत्नी का पिता",
+      "माता का भाई",
+      "माता का पिता"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Decode ‘S + T ÷ U - V x W’ step by step:<br>• S !+! T !\\\\Rightarrow! S is the father of T.<br>• T !\\\\div! U !\\\\Rightarrow! T is the brother of U (so S is also the father of U).<br>• U !-! V !\\\\Rightarrow! U is the husband of V.<br>• V !\\\\times! W !\\\\Rightarrow! V is the mother of W (so U is the father of W).<br>Since S is the father of U and U is the father of W, S is W's father's father.<br><br><b>Solution (HI):</b><br>‘S + T ÷ U - V x W’ को चरणबद्ध रूप से हल करें:<br>• S !+! T !\\\\Rightarrow! S, T का पिता है।<br>• T !\\\\div! U !\\\\Rightarrow! T, U का भाई है (अतः S, U का भी पिता है)।<br>• U !-! V !\\\\Rightarrow! U, V का पति है।<br>• V !\\\\times! W !\\\\Rightarrow! V, W की माता है (अतः U, W का पिता है)।<br>चूँकि S, U का पिता है और U, W का पिता है, इसलिए S, W के पिता का पिता है।<br><br><b>Short Trick:</b><br>S is father of U, and U is father of W !\\\\Rightarrow! S is W's father's father.<br><br><b>Final Answer:</b> Father's father"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Coded Blood Relations",
+    "difficulty": "Medium",
+    "q_en": "In a certain code language,<br>A + B means ‘A is the mother of B’<br>A – B means ‘A is the brother of B’<br>A x B means ‘A is the wife of B’<br>A % B means ‘A is the father of B’<br>A # B means ‘A is the daughter of B’<br>Based on the above, how is Lg related to Pt if ‘Nk x Lg % Rc – Wt x Nd % Pt’?",
+    "q_hi": "एक निश्चित कूट भाषा में,<br>A + B का अर्थ है ‘A, B की माता है’<br>A – B का अर्थ है ‘A, B का भाई है’<br>A x B का अर्थ है ‘A, B की पत्नी है’<br>A % B का अर्थ है ‘A, B का पिता है’<br>A # B का अर्थ है ‘A, B की पुत्री है’<br>उपरोक्त के आधार पर, यदि ‘Nk x Lg % Rc – Wt x Nd % Pt’ है, तो Lg, Pt से किस प्रकार संबंधित है?",
+    "op_en": [
+      "Daughter’s husband",
+      "Mother’s father",
+      "Wife’s father",
+      "Father’s mother"
+    ],
+    "op_hi": [
+      "बेटी का पति",
+      "माता का पिता",
+      "पत्नी का पिता",
+      "पिता की माता"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Decode ‘Nk x Lg % Rc – Wt x Nd % Pt’:<br>• Nk !\\\\times! Lg !\\\\Rightarrow! Nk is the wife of Lg (Lg is male).<br>• Lg % Rc !\\\\Rightarrow! Lg is the father of Rc.<br>• Rc !-! Wt !\\\\Rightarrow! Rc is the brother of Wt (so Lg is the father of Wt).<br>• Wt !\\\\times! Nd !\\\\Rightarrow! Wt is the wife of Nd.<br>• Nd % Pt !\\\\Rightarrow! Nd is the father of Pt (so Wt is the mother of Pt).<br>Since Lg is the father of Wt and Wt is the mother of Pt, Lg is Pt's mother's father.<br><br><b>Solution (HI):</b><br>‘Nk x Lg % Rc – Wt x Nd % Pt’ को हल करें:<br>• Nk !\\\\times! Lg !\\\\Rightarrow! Nk, Lg की पत्नी है (Lg पुरुष है)।<br>• Lg % Rc !\\\\Rightarrow! Lg, Rc का पिता है।<br>• Rc !-! Wt !\\\\Rightarrow! Rc, Wt का भाई है (अतः Lg, Wt का पिता है)।<br>• Wt !\\\\times! Nd !\\\\Rightarrow! Wt, Nd की पत्नी है।<br>• Nd % Pt !\\\\Rightarrow! Nd, Pt का पिता है (अतः Wt, Pt की माता है)।<br>चूँकि Lg, Wt का पिता है और Wt, Pt की माता है, इसलिए Lg, Pt की माता का पिता है।<br><br><b>Short Trick:</b><br>Lg is father of Wt, and Wt is mother of Pt !\\\\Rightarrow! Lg is Pt's mother's father.<br><br><b>Final Answer:</b> Mother’s father"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Box Puzzle",
+    "difficulty": "Medium",
+    "q_en": "Seven boxes, A, B, C, D, E, F and G, are kept one over the other but not necessarily in the same order.<br>Only three boxes are kept above G. Only one box is kept between C and G. Only three boxes are kept between C and B. B is kept at some place above G. F is kept immediately below B. A is kept at one of the places above D. E is not kept immediately above or below C.<br>How many boxes are kept above B?<br>",
+    "q_hi": "सात डिब्बे A, B, C, D, E, F और G एक के ऊपर एक रखे गए हैं लेकिन जरूरी नहीं कि इसी क्रम में हों।<br>G के ऊपर केवल तीन डिब्बे रखे हैं। C और G के बीच केवल एक डिब्बा रखा है। C और B के बीच केवल तीन डिब्बे रखे हैं। B, G के ऊपर किसी स्थान पर रखा है। F, B के ठीक नीचे रखा है। A, D के ऊपर किसी एक स्थान पर रखा है। E, C के ठीक ऊपर या नीचे नहीं रखा है।<br>B के ऊपर कितने डिब्बे रखे हैं?",
+    "op_en": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "op_hi": [
+      "2",
+      "3",
+      "4",
+      "1"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Number the positions from !1! (bottom) to !7! (top):<br>1. Only three boxes are above G !\\\\Rightarrow! Position !4 =! G.<br>2. One box is between C and G (!4!), and B is !3! boxes away from C and above G (!4!) !\\\\Rightarrow! Position !2 =! C and Position !6 =! B.<br>3. F is immediately below B (!6!) !\\\\Rightarrow! Position !5 =! F.<br>4. Remaining positions are !7, 3, 1! for E, A, D. Since E is not adjacent to C (!2!), Position !7 =! E.<br>5. A is above D !\\\\Rightarrow! Position !3 =! A and Position !1 =! D.<br>Top (!7!) to bottom (!1!): E, B, F, G, A, C, D.<br>Only !1! box (E) is kept above B.<br><br><b>Solution (HI):</b><br>नीचे (!1!) से ऊपर (!7!) तक स्थानों को क्रमांकित करें:<br>1. G के ऊपर केवल तीन डिब्बे हैं !\\\\Rightarrow! स्थान !4 =! G।<br>2. C और G (!4!) के बीच एक डिब्बा है, तथा B, C से !3! डिब्बे दूर और G (!4!) के ऊपर है !\\\\Rightarrow! स्थान !2 =! C तथा स्थान !6 =! B।<br>3. F, B (!6!) के ठीक नीचे है !\\\\Rightarrow! स्थान !5 =! F।<br>4. शेष स्थान !7, 3, 1! पर E, A, D हैं। चूँकि E, C (!2!) के ठीक ऊपर या नीचे नहीं है, इसलिए स्थान !7 =! E।<br>5. A, D के ऊपर है !\\\\Rightarrow! स्थान !3 =! A और स्थान !1 =! D।<br>ऊपर (!7!) से नीचे (!1!) का क्रम: E, B, F, G, A, C, D।<br>B के ऊपर केवल !1! डिब्बा (E) रखा है।<br><br><b>Short Trick:</b><br>Top to bottom: E – B – F – G – A – C – D !\\\\Rightarrow! boxes above B != 1!.<br><br><b>Final Answer:</b> !1!"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Number and Symbol Series",
+    "difficulty": "Easy",
+    "q_en": "Refer to the following number, symbol series and answer the question. Counting to be done from left to right. All numbers are single-digit numbers.<br><br>(Left) 6 &amp; 9 % 4 1 @ 8 ! 5 &amp; Ω 3 # 2 * £ 7 (Right) <br><br>If all the symbols are dropped from the series, which of the following will be fifth from the left?",
+    "q_hi": "निम्नलिखित संख्या, प्रतीक श्रृंखला का संदर्भ लें और प्रश्न का उत्तर दें। गिनती बाएँ से दाएँ की जानी है। सभी संख्याएँ एक-अंकीय संख्याएँ हैं।<br><br>(बाएँ) 6 &amp; 9 % 4 1 @ 8 ! 5 &amp; Ω 3 # 2 * £ 7 (दाएँ) <br><br>यदि श्रृंखला से सभी प्रतीकों को हटा दिया जाए, तो निम्नलिखित में से कौन बाएँ से पाँचवाँ होगा?",
+    "op_en": [
+      "8",
+      "1",
+      "3",
+      "5"
+    ],
+    "op_hi": [
+      "8",
+      "1",
+      "3",
+      "5"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Given series: 6 &amp; 9 % 4 1 @ 8 ! 5 &amp; Ω 3 # 2 * £ 7.<br>After dropping all symbols, the remaining digits from left to right are:<br>!6, 9, 4, 1, 8, 5, 3, 2, 7!.<br>Counting from the left: !1!st != 6!, !2!nd != 9!, !3!rd != 4!, !4!th != 1!, !5!th != 8!.<br><br><b>Solution (HI):</b><br>दी गई श्रृंखला: 6 &amp; 9 % 4 1 @ 8 ! 5 &amp; Ω 3 # 2 * £ 7।<br>सभी प्रतीकों को हटाने के बाद बाएँ से दाएँ शेष अंक:<br>!6, 9, 4, 1, 8, 5, 3, 2, 7!।<br>बाएँ से गिनने पर: पहला != 6!, दूसरा != 9!, तीसरा != 4!, चौथा != 1!, पाँचवाँ != 8!।<br><br><b>Short Trick:</b><br>Count only the !5!th digit from the left directly: !6 (1), 9 (2), 4 (3), 1 (4), 8 (5) \\\\Rightarrow 8!.<br><br><b>Final Answer:</b> !8!"
+  },
+  {
+    "section": "General Intelligence and Reasoning",
+    "topic": "Seating Arrangement",
+    "difficulty": "Medium",
+    "q_en": "Seven people I, J, K, L, U, V and W are sitting around a circular table facing the center of the table. I sits to the immediate left of K. J sits to the immediate left of W. W sits second to the left of U. L sits third to the left of K. Who sits fourth to the left of V?",
+    "q_hi": "सात व्यक्ति I, J, K, L, U, V और W एक वृत्ताकार मेज के चारों ओर मेज के केंद्र की ओर मुख करके बैठे हैं। I, K के ठीक बाएँ बैठा है। J, W के ठीक बाएँ बैठा है। W, U के बाएँ से दूसरे स्थान पर बैठा है। L, K के बाएँ से तीसरे स्थान पर बैठा है। V के बाएँ से चौथे स्थान पर कौन बैठा है?",
+    "op_en": [
+      "J",
+      "W",
+      "U",
+      "L"
+    ],
+    "op_hi": [
+      "J",
+      "W",
+      "U",
+      "L"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Arrange !7! people clockwise around the circle facing the centre (left = clockwise):<br>1. Place U at position !1!. W sits second to the left of U !\\\\Rightarrow! W is at position !3!.<br>2. J sits to the immediate left of W (!3!) !\\\\Rightarrow! J is at position !4!.<br>3. I sits to the immediate left of K, and L sits third to the left of K. Placing K at position !6! puts I at position !7! and L at position !2! (third clockwise from !6!).<br>4. The remaining person V takes position !5!.<br>Clockwise order: U (!1!), L (!2!), W (!3!), J (!4!), V (!5!), K (!6!), I (!7!).<br>Counting !4! places clockwise (left) from V (!5!): K (!1!), I (!2!), U (!3!), L (!4!).<br><br><b>Solution (HI):</b><br>केंद्र की ओर मुख करके बैठे !7! व्यक्तियों को दक्षिणावर्त (बाएँ = दक्षिणावर्त) व्यवस्थित करें:<br>1. U को स्थान !1! पर रखें। W, U के बाएँ से दूसरे स्थान पर है !\\\\Rightarrow! W स्थान !3! पर है।<br>2. J, W (!3!) के ठीक बाएँ बैठा है !\\\\Rightarrow! J स्थान !4! पर है।<br>3. I, K के ठीक बाएँ है और L, K के बाएँ से तीसरे स्थान पर है। K को स्थान !6! पर रखने से I स्थान !7! पर और L स्थान !2! (!6! से तीसरा दक्षिणावर्त) पर आता है।<br>4. शेष व्यक्ति V स्थान !5! पर बैठता है।<br>दक्षिणावर्त क्रम: U (!1!), L (!2!), W (!3!), J (!4!), V (!5!), K (!6!), I (!7!)।<br>V (!5!) के बाएँ (दक्षिणावर्त) से चौथा व्यक्ति: K (!1!), I (!2!), U (!3!), L (!4!)।<br><br><b>Short Trick:</b><br>Clockwise sequence: U – L – W – J – V – K – I. Moving !4! steps clockwise from V lands on L.<br><br><b>Final Answer:</b> L"
+  }
+]
