@@ -1,0 +1,212 @@
+[
+  {
+    "section": "General Intelligence and Reasoning2",
+    "topic": "Mathematical Operations",
+    "difficulty": "Easy",
+    "q_en": "If ‘A’ stands for ‘÷’ , ‘B’ stands for ‘x’, ‘C’ stands for ‘+’ and ‘D’ stands for ‘-‘ , what will come in place of the question mark ‘?’ in the following equation?<br>127 B 7 C 149 D 364 A 4 = ?",
+    "q_hi": "यदि ‘A’ का अर्थ ‘÷’ है, ‘B’ का अर्थ ‘×’ है, ‘C’ का अर्थ ‘+’ है और ‘D’ का अर्थ ‘-’ है, तो निम्नलिखित समीकरण में प्रश्नवाचक चिह्न ‘?’ के स्थान पर क्या आएगा?<br>127 B 7 C 149 D 364 A 4 = ?",
+    "op_en": [
+      "926",
+      "947",
+      "933",
+      "915"
+    ],
+    "op_hi": [
+      "926",
+      "947",
+      "933",
+      "915"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Replace letters with operators: A != \\\\div!, B != \\\\times!, C != +!, D != -!.<br>Equation: !127 \\\\times 7 + 149 - 364 \\\\div 4!.<br>Applying BODMAS rule:<br>Division: !364 \\\\div 4 = 91!.<br>Multiplication: !127 \\\\times 7 = 889!.<br>Addition and subtraction: !889 + 149 - 91 \\\\Rightarrow 1,038 - 91 = 947!.<br><br><b>Solution (HI):</b><br>अक्षरों को चिह्नों से बदलने पर: A != \\\\div!, B != \\\\times!, C != +!, D != -!।<br>समीकरण: !127 \\\\times 7 + 149 - 364 \\\\div 4!।<br>BODMAS नियम लागू करने पर:<br>भाग: !364 \\\\div 4 = 91!।<br>गुणा: !127 \\\\times 7 = 889!।<br>जोड़ और घटाव: !889 + 149 - 91 \\\\Rightarrow 1,038 - 91 = 947!।<br><br><b>Short Trick:</b><br>!889 + (149 - 91) = 889 + 58 = 947!.<br><br><b>Final Answer:</b> !947!"
+  },
+  {
+    "section": "General Intelligence and Reasoning2",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "q_en": "What should come in place of '?' in the given series?<br>95 92.7 90.4 88.1 85.8 ?",
+    "q_hi": "दी गई श्रृंखला में '?' के स्थान पर क्या आना चाहिए?<br>95 92.7 90.4 88.1 85.8 ?",
+    "op_en": [
+      "81.4",
+      "82.1",
+      "83.5",
+      "83.8"
+    ],
+    "op_hi": [
+      "81.4",
+      "82.1",
+      "83.5",
+      "83.8"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Find the common difference between consecutive terms:<br>!95 - 92.7 = 2.3!.<br>!92.7 - 90.4 = 2.3!.<br>!90.4 - 88.1 = 2.3!.<br>!88.1 - 85.8 = 2.3!.<br>Each term decreases by !2.3!, so the next term != 85.8 - 2.3 = 83.5!.<br><br><b>Solution (HI):</b><br>क्रमागत पदों के बीच का अंतर ज्ञात करें:<br>!95 - 92.7 = 2.3!।<br>!92.7 - 90.4 = 2.3!।<br>!90.4 - 88.1 = 2.3!।<br>!88.1 - 85.8 = 2.3!।<br>प्रत्येक पद !2.3! कम हो रहा है, अतः अगला पद != 85.8 - 2.3 = 83.5!।<br><br><b>Short Trick:</b><br>Subtract !2.3! from the last term: !85.8 - 2.3 = 83.5!.<br><br><b>Final Answer:</b> !83.5!"
+  },
+  {
+    "section": "General Intelligence and Reasoning2",
+    "topic": "Mathematical Operations",
+    "difficulty": "Easy",
+    "q_en": "What will come in the place of ‘?’ in the following equation, if ‘+’ and ‘÷‘ are interchanged and ‘-’ and ‘x’ are interchanged?<br>15 x 13 - 2 ÷ 44 + 2 = ?",
+    "q_hi": "यदि ‘+’ और ‘÷’ को आपस में बदल दिया जाए तथा ‘-’ और ‘×’ को आपस में बदल दिया जाए, तो निम्नलिखित समीकरण में ‘?’ के स्थान पर क्या आएगा?<br>15 × 13 - 2 ÷ 44 + 2 = ?",
+    "op_en": [
+      "23",
+      "11",
+      "14",
+      "19"
+    ],
+    "op_hi": [
+      "23",
+      "11",
+      "14",
+      "19"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Interchanging ‘+’ with ‘÷’ and ‘-’ with ‘×’ gives:<br>!15 - 13 \\\\times 2 + 44 \\\\div 2!.<br>Applying BODMAS rule:<br>Division: !44 \\\\div 2 = 22!.<br>Multiplication: !13 \\\\times 2 = 26!.<br>Addition and subtraction: !15 - 26 + 22 \\\\Rightarrow 37 - 26 = 11!.<br><br><b>Solution (HI):</b><br>‘+’ को ‘÷’ से तथा ‘-’ को ‘×’ से आपस में बदलने पर:<br>!15 - 13 \\\\times 2 + 44 \\\\div 2!।<br>BODMAS नियम लागू करने पर:<br>भाग: !44 \\\\div 2 = 22!।<br>गुणा: !13 \\\\times 2 = 26!।<br>जोड़ और घटाव: !15 - 26 + 22 \\\\Rightarrow 37 - 26 = 11!।<br><br><b>Short Trick:</b><br>!15 - 26 + 22 = 11!.<br><br><b>Final Answer:</b> !11!"
+  },
+  {
+    "section": "General Intelligence and Reasoning2",
+    "topic": "Mathematical Operations",
+    "difficulty": "Easy",
+    "q_en": "If + means - , - means × , × means ÷ , ÷ means +, then what will come in place of the question mark (?) in the following equation?<br>194+24-5÷75 ×5=?",
+    "q_hi": "यदि + का अर्थ - है, - का अर्थ × है, × का अर्थ ÷ है, और ÷ का अर्थ + है, तो निम्नलिखित समीकरण में प्रश्नवाचक चिह्न (?) के स्थान पर क्या आएगा?<br>194+24-5÷75 ×5=?",
+    "op_en": [
+      "86",
+      "89",
+      "92",
+      "83"
+    ],
+    "op_hi": [
+      "86",
+      "89",
+      "92",
+      "83"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Substitute the operators as instructed:<br>!194 - 24 \\\\times 5 + 75 \\\\div 5!.<br>Applying BODMAS rule:<br>Division: !75 \\\\div 5 = 15!.<br>Multiplication: !24 \\\\times 5 = 120!.<br>Subtraction and addition: !194 - 120 + 15 \\\\Rightarrow 74 + 15 = 89!.<br><br><b>Solution (HI):</b><br>निर्देशानुसार चिह्नों को बदलने पर:<br>!194 - 24 \\\\times 5 + 75 \\\\div 5!।<br>BODMAS नियम लागू करने पर:<br>भाग: !75 \\\\div 5 = 15!।<br>गुणा: !24 \\\\times 5 = 120!।<br>घटाव और जोड़: !194 - 120 + 15 \\\\Rightarrow 74 + 15 = 89!।<br><br><b>Short Trick:</b><br>!194 - 120 + 15 = 89!.<br><br><b>Final Answer:</b> !89!"
+  },
+  {
+    "section": "General Intelligence and Reasoning2",
+    "topic": "Number Series",
+    "difficulty": "Medium",
+    "q_en": "Which numbers should come in place of ‘?’ in the same sequence to make the series logically complete?<br>1 2 2 6 5 38 ? ? 677",
+    "q_hi": "दी गई श्रृंखला को तार्किक रूप से पूरा करने के लिए उसी क्रम में ‘?’ के स्थान पर कौन-सी संख्याएँ आनी चाहिए?<br>1 2 2 6 5 38 ? ? 677",
+    "op_en": [
+      "26, 1446",
+      "27, 1449",
+      "25, 1450",
+      "28, 1448"
+    ],
+    "op_hi": [
+      "26, 1446",
+      "27, 1449",
+      "25, 1450",
+      "28, 1448"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>This is an alternating series of two patterns:<br>• Odd positions (!1, 2, 5, ?, 677!): each term is !(\\\\text{previous term})^2 + 1!.<br>!1^2 + 1 = 2!, !2^2 + 1 = 5!, !5^2 + 1 = 26!, and !26^2 + 1 = 677!.<br>• Even positions (!2, 6, 38, ?!): each term is !(\\\\text{previous term})^2 + 2!.<br>!2^2 + 2 = 6!, !6^2 + 2 = 38!, and !38^2 + 2 = 1,444 + 2 = 1,446!.<br>Thus, the missing numbers are !26, 1446!.<br><br><b>Solution (HI):</b><br>यह दो पैटर्न वाली एक एकांतर श्रृंखला है:<br>• विषम स्थान (!1, 2, 5, ?, 677!): प्रत्येक पद != (\\\\text{पिछला पद})^2 + 1!।<br>!1^2 + 1 = 2!, !2^2 + 1 = 5!, !5^2 + 1 = 26!, और !26^2 + 1 = 677!।<br>• सम स्थान (!2, 6, 38, ?!): प्रत्येक पद != (\\\\text{पिछला पद})^2 + 2!।<br>!2^2 + 2 = 6!, !6^2 + 2 = 38!, और !38^2 + 2 = 1,444 + 2 = 1,446!।<br>अतः लुप्त संख्याएँ !26, 1446! हैं।<br><br><b>Short Trick:</b><br>First missing != 5^2 + 1 = 26!; second missing != 38^2 + 2 = 1,446!.<br><br><b>Final Answer:</b> !26, 1446!"
+  },
+  {
+    "section": "General Intelligence and Reasoning2",
+    "topic": "Number Set Analogy",
+    "difficulty": "Easy",
+    "q_en": "Below are given two sets of numbers. In each set of numbers, a certain mathematical operation on first number results in the second number. Similarly, certain mathematical operation on second number results in the third number and so on. Which of the given options follows the same set of operations as in question? (NOTE – A two/three digit number cannot be broken into individual digits for operations e.g. if 37 is followed by 10, the operation cannot be 3+7 as a two digit number cannot be broken into individual digits)<br>8 - 32 - 128 - 139<br>16 - 64 - 256 - 267",
+    "q_hi": "नीचे संख्याओं के दो समुच्चय दिए गए हैं। संख्याओं के प्रत्येक समुच्चय में, पहली संख्या पर एक निश्चित गणितीय संक्रिया करने से दूसरी संख्या प्राप्त होती है। इसी प्रकार, दूसरी संख्या पर एक निश्चित गणितीय संक्रिया करने से तीसरी संख्या प्राप्त होती है और आगे भी यही क्रम चलता है। दिए गए विकल्पों में से कौन-सा प्रश्न में दी गई संक्रियाओं के समान समुच्चय का अनुसरण करता है? (नोट – संक्रियाओं के लिए दो/तीन अंकों की संख्या को अलग-अलग अंकों में नहीं तोड़ा जा सकता है, उदाहरण के लिए यदि 37 के बाद 10 आता है, तो संक्रिया 3+7 नहीं हो सकती क्योंकि दो अंकों की संख्या को अलग-अलग अंकों में नहीं तोड़ा जा सकता है)<br>8 - 32 - 128 - 139<br>16 - 64 - 256 - 267",
+    "op_en": [
+      "50 - 155 - 775 - 787",
+      "28 - 112 - 784 - 795",
+      "41 - 205 - 1025 - 1036",
+      "34 - 136 - 544 - 555"
+    ],
+    "op_hi": [
+      "50 - 155 - 775 - 787",
+      "28 - 112 - 784 - 795",
+      "41 - 205 - 1025 - 1036",
+      "34 - 136 - 544 - 555"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Observe the sequence of operations (!\\\\times 4, \\\\times 4, + 11!):<br>• !8 \\\\xrightarrow{\\\\times 4} 32 \\\\xrightarrow{\\\\times 4} 128 \\\\xrightarrow{+11} 139!.<br>• !16 \\\\xrightarrow{\\\\times 4} 64 \\\\xrightarrow{\\\\times 4} 256 \\\\xrightarrow{+11} 267!.<br>Checking Option 4:<br>• !34 \\\\xrightarrow{\\\\times 4} 136 \\\\xrightarrow{\\\\times 4} 544 \\\\xrightarrow{+11} 555!.<br>Hence, !34 - 136 - 544 - 555! follows the exact same operations.<br><br><b>Solution (HI):</b><br>संक्रियाओं का क्रम (!\\\\times 4, \\\\times 4, + 11!) देखें:<br>• !8 \\\\xrightarrow{\\\\times 4} 32 \\\\xrightarrow{\\\\times 4} 128 \\\\xrightarrow{+11} 139!।<br>• !16 \\\\xrightarrow{\\\\times 4} 64 \\\\xrightarrow{\\\\times 4} 256 \\\\xrightarrow{+11} 267!।<br>विकल्प 4 की जाँच करने पर:<br>• !34 \\\\xrightarrow{\\\\times 4} 136 \\\\xrightarrow{\\\\times 4} 544 \\\\xrightarrow{+11} 555!।<br>अतः !34 - 136 - 544 - 555! समान संक्रियाओं का अनुसरण करता है।<br><br><b>Short Trick:</b><br>Rule is (!\\\\times 4, \\\\times 4, + 11!): !34 \\\\times 4 = 136!, !136 \\\\times 4 = 544!, !544 + 11 = 555!.<br><br><b>Final Answer:</b> !34 - 136 - 544 - 555!"
+  },
+  {
+    "section": "General Intelligence and Reasoning2",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "q_en": "What should come in place of ‘?’ in the given series?<br>717 718 726 753 817 ?",
+    "q_hi": "दी गई श्रृंखला में ‘?’ के स्थान पर क्या आना चाहिए?<br>717 718 726 753 817 ?",
+    "op_en": [
+      "942",
+      "940",
+      "944",
+      "946"
+    ],
+    "op_hi": [
+      "942",
+      "940",
+      "944",
+      "946"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Find the difference between consecutive terms:<br>!718 - 717 = 1 = 1^3!.<br>!726 - 718 = 8 = 2^3!.<br>!753 - 726 = 27 = 3^3!.<br>!817 - 753 = 64 = 4^3!.<br>The next difference will be !5^3 = 125!.<br>Missing term != 817 + 125 = 942!.<br><br><b>Solution (HI):</b><br>क्रमागत पदों के बीच का अंतर ज्ञात करें:<br>!718 - 717 = 1 = 1^3!।<br>!726 - 718 = 8 = 2^3!।<br>!753 - 726 = 27 = 3^3!।<br>!817 - 753 = 64 = 4^3!।<br>अगला अंतर !5^3 = 125! होगा।<br>लुप्त पद != 817 + 125 = 942!।<br><br><b>Short Trick:</b><br>Add consecutive cubes (!1^3, 2^3, 3^3, 4^3, 5^3!): !817 + 125 = 942!.<br><br><b>Final Answer:</b> !942!"
+  },
+  {
+    "section": "General Intelligence and Reasoning2",
+    "topic": "Number Set Analogy",
+    "difficulty": "Easy",
+    "q_en": "<span style=\"font-size:11pt\"><span style=\"line-height:107%\"><span style=\"font-family:Calibri,&quot;sans-serif&quot;\">Select the set in which the numbers are related in the same way as the numbers of the following sets.<br>(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g., 13 – Operations on 13 such as adding, subtracting, multiplying, etc., can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)<br>20 - 5 - 6<br>9 - 3 - 5</span></span></span>",
+    "q_hi": "उस समुच्चय का चयन करें जिसमें संख्याएँ उसी प्रकार संबंधित हैं जैसे निम्नलिखित समुच्चयों की संख्याएँ संबंधित हैं।<br>(नोट: संख्याओं को उनके घटक अंकों में तोड़े बिना, पूर्ण संख्याओं पर संक्रियाएँ की जानी चाहिए। उदाहरण के लिए, 13 – 13 पर जोड़ने, घटाने, गुणा करने आदि जैसी संक्रियाएँ की जा सकती हैं। 13 को 1 और 3 में तोड़ना और फिर 1 और 3 पर गणितीय संक्रियाएँ करना अनुमत नहीं है।)<br>20 - 5 - 6<br>9 - 3 - 5",
+    "op_en": [
+      "18 - 9 - 4",
+      "24 - 3 - 12",
+      "12 - 3 - 4",
+      "21 - 7 - 7"
+    ],
+    "op_hi": [
+      "18 - 9 - 4",
+      "24 - 3 - 12",
+      "12 - 3 - 4",
+      "21 - 7 - 7"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Logic: !(\\\\text{First number} \\\\div \\\\text{Second number}) + 2 = \\\\text{Third number}!.<br>• Set 1: !(20 \\\\div 5) + 2 = 4 + 2 = 6!.<br>• Set 2: !(9 \\\\div 3) + 2 = 3 + 2 = 5!.<br>Checking Option 1 (!18 - 9 - 4!):<br>• !(18 \\\\div 9) + 2 = 2 + 2 = 4!.<br>Hence, !18 - 9 - 4! follows the same relation.<br><br><b>Solution (HI):</b><br>तर्क: !(\\\\text{पहली संख्या} \\\\div \\\\text{दूसरी संख्या}) + 2 = \\\\text{तीसरी संख्या}!।<br>• समुच्चय 1: !(20 \\\\div 5) + 2 = 4 + 2 = 6!।<br>• समुच्चय 2: !(9 \\\\div 3) + 2 = 3 + 2 = 5!।<br>विकल्प 1 (!18 - 9 - 4!) की जाँच करने पर:<br>• !(18 \\\\div 9) + 2 = 2 + 2 = 4!।<br>अतः !18 - 9 - 4! समान संबंध का अनुसरण करता है।<br><br><b>Short Trick:</b><br>Divide 1st by 2nd and add !2!: !(18 \\\\div 9) + 2 = 4 \\\\Rightarrow 18 - 9 - 4!.<br><br><b>Final Answer:</b> !18 - 9 - 4!"
+  },
+  {
+    "section": "General Intelligence and Reasoning2",
+    "topic": "Number Set Analogy",
+    "difficulty": "Easy",
+    "q_en": "Below are given two sets of numbers. In each set of numbers, a certain mathematical operation on the first number results in the second number. Similarly, certain mathematical operation on the second number results in the third number and so on. Which of the given options follows the same set of operations as in question?<br>(NOTE – A two/three digit number cannot be broken into individual digits for operations, e.g., if 37 is followed by 10, the operation cannot be 3+7 as a two digit number cannot be broken into individual digits.)<br>10 - 17 - 102 - 93<br>38 - 45 - 270 - 261",
+    "q_hi": "नीचे संख्याओं के दो समुच्चय दिए गए हैं। संख्याओं के प्रत्येक समुच्चय में, पहली संख्या पर एक निश्चित गणितीय संक्रिया करने से दूसरी संख्या प्राप्त होती है। इसी प्रकार, दूसरी संख्या पर एक निश्चित गणितीय संक्रिया करने से तीसरी संख्या प्राप्त होती है और आगे भी यही क्रम चलता है। दिए गए विकल्पों में से कौन-सा प्रश्न में दी गई संक्रियाओं के समान समुच्चय का अनुसरण करता है?<br>(नोट – संक्रियाओं के लिए दो/तीन अंकों की संख्या को अलग-अलग अंकों में नहीं तोड़ा जा सकता है, उदाहरण के लिए यदि 37 के बाद 10 आता है, तो संक्रिया 3+7 नहीं हो सकती क्योंकि दो अंकों की संख्या को अलग-अलग अंकों में नहीं तोड़ा जा सकता है।)<br>10 - 17 - 102 - 93<br>38 - 45 - 270 - 261",
+    "op_en": [
+      "45 - 52 - 312 - 303",
+      "42 - 48 - 240 - 231",
+      "22 - 29 - 232 - 224",
+      "41 - 49 - 294 - 286"
+    ],
+    "op_hi": [
+      "45 - 52 - 312 - 303",
+      "42 - 48 - 240 - 231",
+      "22 - 29 - 232 - 224",
+      "41 - 49 - 294 - 286"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Observe the sequence of operations (!+ 7, \\\\times 6, - 9!):<br>• !10 \\\\xrightarrow{+7} 17 \\\\xrightarrow{\\\\times 6} 102 \\\\xrightarrow{-9} 93!.<br>• !38 \\\\xrightarrow{+7} 45 \\\\xrightarrow{\\\\times 6} 270 \\\\xrightarrow{-9} 261!.<br>Checking Option 1:<br>• !45 \\\\xrightarrow{+7} 52 \\\\xrightarrow{\\\\times 6} 312 \\\\xrightarrow{-9} 303!.<br>Thus, !45 - 52 - 312 - 303! follows the exact same operations.<br><br><b>Solution (HI):</b><br>संक्रियाओं का क्रम (!+ 7, \\\\times 6, - 9!) देखें:<br>• !10 \\\\xrightarrow{+7} 17 \\\\xrightarrow{\\\\times 6} 102 \\\\xrightarrow{-9} 93!।<br>• !38 \\\\xrightarrow{+7} 45 \\\\xrightarrow{\\\\times 6} 270 \\\\xrightarrow{-9} 261!।<br>विकल्प 1 की जाँच करने पर:<br>• !45 \\\\xrightarrow{+7} 52 \\\\xrightarrow{\\\\times 6} 312 \\\\xrightarrow{-9} 303!।<br>अतः !45 - 52 - 312 - 303! समान संक्रियाओं का अनुसरण करता है।<br><br><b>Short Trick:</b><br>Rule is (!+ 7, \\\\times 6, - 9!): !45 + 7 = 52!, !52 \\\\times 6 = 312!, !312 - 9 = 303!.<br><br><b>Final Answer:</b> !45 - 52 - 312 - 303!"
+  },
+  {
+    "section": "General Intelligence and Reasoning2",
+    "topic": "Number Set Analogy",
+    "difficulty": "Easy",
+    "q_en": "Below are given two sets of numbers. In each set of numbers, a certain mathematical operation on first number results in the second number. Similarly, certain mathematical operation on second number results in the third number and so on. Which of the given options follows the same set of operations as in question? (NOTE – A two/three digit number cannot be broken into individual digits for operations e.g. if 37 is followed by 10, the operation cannot be 3+7 as a two digit number cannot be broken into individual digits)<br>40 - 41 - 32 - 64<br>12 - 13 - 4 - 8",
+    "q_hi": "नीचे संख्याओं के दो समुच्चय दिए गए हैं। संख्याओं के प्रत्येक समुच्चय में, पहली संख्या पर एक निश्चित गणितीय संक्रिया करने से दूसरी संख्या प्राप्त होती है। इसी प्रकार, दूसरी संख्या पर एक निश्चित गणितीय संक्रिया करने से तीसरी संख्या प्राप्त होती है और आगे भी यही क्रम चलता है। दिए गए विकल्पों में से कौन-सा प्रश्न में दी गई संक्रियाओं के समान समुच्चय का अनुसरण करता है? (नोट – संक्रियाओं के लिए दो/तीन अंकों की संख्या को अलग-अलग अंकों में नहीं तोड़ा जा सकता है, उदाहरण के लिए यदि 37 के बाद 10 आता है, तो संक्रिया 3+7 नहीं हो सकती क्योंकि दो अंकों की संख्या को अलग-अलग अंकों में नहीं तोड़ा जा सकता है)<br>40 - 41 - 32 - 64<br>12 - 13 - 4 - 8",
+    "op_en": [
+      "50 - 51 - 42 - 84",
+      "41 - 42 - 31 - 93",
+      "17 - 17 - 8 - 16",
+      "9 - 11 - 2 - 6"
+    ],
+    "op_hi": [
+      "50 - 51 - 42 - 84",
+      "41 - 42 - 31 - 93",
+      "17 - 17 - 8 - 16",
+      "9 - 11 - 2 - 6"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Observe the sequence of operations (!+ 1, - 9, \\\\times 2!):<br>• !40 \\\\xrightarrow{+1} 41 \\\\xrightarrow{-9} 32 \\\\xrightarrow{\\\\times 2} 64!.<br>• !12 \\\\xrightarrow{+1} 13 \\\\xrightarrow{-9} 4 \\\\xrightarrow{\\\\times 2} 8!.<br>Checking Option 1:<br>• !50 \\\\xrightarrow{+1} 51 \\\\xrightarrow{-9} 42 \\\\xrightarrow{\\\\times 2} 84!.<br>Hence, !50 - 51 - 42 - 84! follows the exact same operations.<br><br><b>Solution (HI):</b><br>संक्रियाओं का क्रम (!+ 1, - 9, \\\\times 2!) देखें:<br>• !40 \\\\xrightarrow{+1} 41 \\\\xrightarrow{-9} 32 \\\\xrightarrow{\\\\times 2} 64!।<br>• !12 \\\\xrightarrow{+1} 13 \\\\xrightarrow{-9} 4 \\\\xrightarrow{\\\\times 2} 8!।<br>विकल्प 1 की जाँच करने पर:<br>• !50 \\\\xrightarrow{+1} 51 \\\\xrightarrow{-9} 42 \\\\xrightarrow{\\\\times 2} 84!।<br>अतः !50 - 51 - 42 - 84! समान संक्रियाओं का अनुसरण करता है।<br><br><b>Short Trick:</b><br>Rule is (!+ 1, - 9, \\\\times 2!): !50 + 1 = 51!, !51 - 9 = 42!, !42 \\\\times 2 = 84!.<br><br><b>Final Answer:</b> !50 - 51 - 42 - 84!"
+  }
+]
