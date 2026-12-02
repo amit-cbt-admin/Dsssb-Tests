@@ -1,0 +1,422 @@
+[
+  {
+    "section": "Quantitative Ability",
+    "topic": "Mixture and Alligation",
+    "difficulty": "Medium",
+    "q_en": "In what ratio must a grocer mix two varieties of wheat worth ₹87 per kg and ₹96 per kg so that if he sells the mixture at ₹108 per kg, he may gain 20%?",
+    "q_hi": "एक दुकानदार ₹87 प्रति kg और ₹96 प्रति kg वाली गेहूँ की दो किस्मों को किस अनुपात में मिलाए ताकि मिश्रण को ₹108 प्रति kg में बेचने पर उसे 20% का लाभ हो?",
+    "op_en": [
+      "2:1",
+      "11:6",
+      "4:3",
+      "5:2"
+    ],
+    "op_hi": [
+      "2:1",
+      "11:6",
+      "4:3",
+      "5:2"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Selling price of the mixture is ₹!108! per kg at a !20!% gain.<br>Cost price of the mixture != 108 \\\\times \\\\dfrac{100}{120} =! ₹!90! per kg.<br>By alligation rule, ratio of ₹!87! wheat to ₹!96! wheat is:<br>!(96 - 90) : (90 - 87) = 6 : 3 = 2 : 1!.<br><br><b>Solution (HI):</b><br>मिश्रण का विक्रय मूल्य ₹!108! प्रति kg है और लाभ !20!% है।<br>मिश्रण का क्रय मूल्य != 108 \\\\times \\\\dfrac{100}{120} =! ₹!90! प्रति kg होगा।<br>एलिगेशन नियम से, ₹!87! और ₹!96! वाली गेहूँ का अनुपात:<br>!(96 - 90) : (90 - 87) = 6 : 3 = 2 : 1!।<br><br><b>Short Trick:</b><br>Mean CP != \\\\dfrac{108}{1.2} = 90!.<br>Required ratio != (96 - 90) : (90 - 87) = 6 : 3 \\\\Rightarrow 2 : 1!.<br><br><b>Final Answer:</b> !2:1!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Average",
+    "difficulty": "Medium",
+    "q_en": "A factory has 80 morning-shift workers with average production per worker of 52 units, 60 afternoon-shift workers with average production per worker of 47 units, and 40 night-shift workers. The overall average production per worker of all workers taken together is 50 units. What is the average production per worker of night-shift workers?",
+    "q_hi": "एक कारखाने में सुबह की पाली के 80 श्रमिक हैं जिनका प्रति श्रमिक औसत उत्पादन 52 units है, दोपहर की पाली के 60 श्रमिक हैं जिनका प्रति श्रमिक औसत उत्पादन 47 units है, और रात की पाली के 40 श्रमिक हैं। सभी श्रमिकों का कुल औसत उत्पादन 50 units है। रात की पाली के श्रमिकों का प्रति श्रमिक औसत उत्पादन क्या है?",
+    "op_en": [
+      "52.5 units",
+      "50.5 units",
+      "54 units",
+      "49 units"
+    ],
+    "op_hi": [
+      "52.5 units",
+      "50.5 units",
+      "54 units",
+      "49 units"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Total workers != 80 + 60 + 40 = 180!.<br>Total production of all workers != 180 \\\\times 50 = 9,000! units.<br>Morning-shift production != 80 \\\\times 52 = 4,160! units.<br>Afternoon-shift production != 60 \\\\times 47 = 2,820! units.<br>Night-shift total production != 9,000 - (4,160 + 2,820) = 2,020! units.<br>Night-shift average != \\\\dfrac{2,020}{40} = 50.5! units.<br><br><b>Solution (HI):</b><br>कुल श्रमिक != 80 + 60 + 40 = 180!।<br>सभी श्रमिकों का कुल उत्पादन != 180 \\\\times 50 = 9,000! units।<br>सुबह की पाली का उत्पादन != 80 \\\\times 52 = 4,160! units।<br>दोपहर की पाली का उत्पादन != 60 \\\\times 47 = 2,820! units।<br>रात की पाली का कुल उत्पादन != 9,000 - (4,160 + 2,820) = 2,020! units।<br>रात की पाली का औसत != \\\\dfrac{2,020}{40} = 50.5! units।<br><br><b>Short Trick:</b><br>Deviation from !50!: Morning != 80 \\\\times (+2) = +160!, Afternoon != 60 \\\\times (-3) = -180!.<br>Net deviation != 160 - 180 = -20!.<br>Night-shift average != 50 + \\\\dfrac{20}{40} = 50.5! units.<br><br><b>Final Answer:</b> !50.5! units"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "q_en": "The average weight of A, B and C is 46 kg. If the average weight of A and B is 36 kg and that of B and C is 48 kg, then the weight of B (in kg) is:",
+    "q_hi": "A, B और C का औसत भार 46 kg है। यदि A और B का औसत भार 36 kg है तथा B और C का औसत भार 48 kg है, तो B का भार (kg में) है:",
+    "op_en": [
+      "40",
+      "45",
+      "20",
+      "30"
+    ],
+    "op_hi": [
+      "40",
+      "45",
+      "20",
+      "30"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Sum of weights of A, B, and C != 46 \\\\times 3 = 138! kg.<br>Sum of weights of A and B != 36 \\\\times 2 = 72! kg.<br>Weight of C != 138 - 72 = 66! kg.<br>Sum of weights of B and C != 48 \\\\times 2 = 96! kg.<br>Weight of B != 96 - 66 = 30! kg.<br><br><b>Solution (HI):</b><br>A, B और C के भारों का योग != 46 \\\\times 3 = 138! kg।<br>A और B के भारों का योग != 36 \\\\times 2 = 72! kg।<br>C का भार != 138 - 72 = 66! kg।<br>B और C के भारों का योग != 48 \\\\times 2 = 96! kg।<br>B का भार != 96 - 66 = 30! kg।<br><br><b>Short Trick:</b><br>Weight of B != (36 \\\\times 2 + 48 \\\\times 2) - 46 \\\\times 3 \\\\Rightarrow 72 + 96 - 138 = 30! kg.<br><br><b>Final Answer:</b> !30! kg"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Simplification",
+    "difficulty": "Easy",
+    "q_en": "Simplify: !\\\\left(2.5 \\\\times \\\\dfrac{3}{4}\\\\right) + \\\\left(1.6 \\\\div \\\\dfrac{4}{5}\\\\right) - 1.125!",
+    "q_hi": "सरल करें: !\\\\left(2.5 \\\\times \\\\dfrac{3}{4}\\\\right) + \\\\left(1.6 \\\\div \\\\dfrac{4}{5}\\\\right) - 1.125!",
+    "op_en": [
+      "25",
+      "5",
+      "25",
+      "2.75"
+    ],
+    "op_hi": [
+      "25",
+      "5",
+      "25",
+      "2.75"
+    ],
+    "ans": 4,
+    "solution": "<b>Note:</b> Raw data ke options mein sahi man !2.75! nahi tha (option 4 mein galat !75! diya gaya tha), isliye option 4 ko !2.75! se correct kiya gaya hai aur `ans` !4! rakha gaya hai।<br><br><b>Solution (EN):</b><br>First bracket: !2.5 \\\\times \\\\dfrac{3}{4} = \\\\dfrac{7.5}{4} = 1.875!.<br>Second bracket: !1.6 \\\\div \\\\dfrac{4}{5} = 1.6 \\\\times \\\\dfrac{5}{4} = 2!.<br>Now combine all terms: !1.875 + 2 - 1.125 \\\\Rightarrow 3.875 - 1.125 = 2.75!.<br><br><b>Solution (HI):</b><br>पहला कोष्ठक: !2.5 \\\\times \\\\dfrac{3}{4} = \\\\dfrac{7.5}{4} = 1.875!।<br>दूसरा कोष्ठक: !1.6 \\\\div \\\\dfrac{4}{5} = 1.6 \\\\times \\\\dfrac{5}{4} = 2!।<br>अब सभी पदों को हल करें: !1.875 + 2 - 1.125 \\\\Rightarrow 3.875 - 1.125 = 2.75!।<br><br><b>Short Trick:</b><br>!(1.875 - 1.125) + 2 = 0.75 + 2 = 2.75!.<br><br><b>Final Answer:</b> !2.75!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "q_en": "The following line graph shows the import and export (in thousand units) of a company X in three different years.<br> <img name=\"32923_441009_0_27569919_51104072_img.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/b0921b2797bbbe33e8b75481f86eb93d1a0051cfc53412df728c7fdc379d9cbf.png\" style=\"max-width:100%;height:auto;\" loading=\"lazy\"><br>What is the ratio of total import to total export of company X in all the three given years taken together?",
+    "q_hi": "निम्नलिखित रेखा आरेख तीन अलग-अलग वर्षों में एक कंपनी X के आयात और निर्यात (हजार इकाइयों में) को दर्शाता है।<br> <img name=\"32923_441009_0_27569919_51104072_img.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/b0921b2797bbbe33e8b75481f86eb93d1a0051cfc53412df728c7fdc379d9cbf.png\" style=\"max-width:100%;height:auto;\" loading=\"lazy\"><br>दिए गए सभी तीन वर्षों में मिलाकर कंपनी X के कुल आयात का कुल निर्यात से अनुपात क्या है?",
+    "op_en": [
+      "157 : 151",
+      "3 : 2",
+      "16 : 15",
+      "147 : 141"
+    ],
+    "op_hi": [
+      "157 : 151",
+      "3 : 2",
+      "16 : 15",
+      "147 : 141"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>From the line graph, imports (in thousand units) in 2001, 2005, and 2009 are !2.4!, !2.9!, and !2.7!.<br>Total import != 2.4 + 2.9 + 2.7 = 8.0! thousand units.<br>Exports (in thousand units) in 2001, 2005, and 2009 are !0.8!, !3.6!, and !3.1!.<br>Total export != 0.8 + 3.6 + 3.1 = 7.5! thousand units.<br>Required ratio != 8.0 : 7.5 \\\\Rightarrow 80 : 75 = 16 : 15!.<br><br><b>Solution (HI):</b><br>रेखा आरेख से, वर्ष 2001, 2005 और 2009 में आयात (हजार इकाइयों में) क्रमशः !2.4!, !2.9! और !2.7! हैं।<br>कुल आयात != 2.4 + 2.9 + 2.7 = 8.0! हजार इकाइयाँ।<br>वर्ष 2001, 2005 और 2009 में निर्यात (हजार इकाइयों में) क्रमशः !0.8!, !3.6! और !3.1! हैं।<br>कुल निर्यात != 0.8 + 3.6 + 3.1 = 7.5! हजार इकाइयाँ।<br>अभीष्ट अनुपात != 8.0 : 7.5 \\\\Rightarrow 80 : 75 = 16 : 15!।<br><br><b>Short Trick:</b><br>!\\\\dfrac{2.4 + 2.9 + 2.7}{0.8 + 3.6 + 3.1} = \\\\dfrac{8.0}{7.5} \\\\Rightarrow \\\\dfrac{16}{15} = 16 : 15!.<br><br><b>Final Answer:</b> !16 : 15!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Algebra and Exponents",
+    "difficulty": "Easy",
+    "q_en": "Simplify : <img name=\"32923_441009_0_28159491_gqa_m_8_oct_u_q58.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/43846c344cd51bd1b6d60c54b6ea4f59ccb731ee07cb3217613df603014756f2.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+    "q_hi": "सरल करें : <img name=\"32923_441009_0_28159491_gqa_m_8_oct_u_q58.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/43846c344cd51bd1b6d60c54b6ea4f59ccb731ee07cb3217613df603014756f2.png\" loading=\"lazy\" style=\"max-width:100%;height:auto;\">",
+    "op_en": [
+      "a<sup>9</sup> x b<sup>8</sup> x c<sup>-6</sup>",
+      "a<sup>9</sup> x b<sup>-9</sup> x c<sup>-2</sup>",
+      "a<sup>-5</sup> x b<sup>2</sup> x c<sup>6</sup>",
+      "a<sup>-10</sup> x b<sup>-8</sup> x c<sup>7</sup>"
+    ],
+    "op_hi": [
+      "a<sup>9</sup> x b<sup>8</sup> x c<sup>-6</sup>",
+      "a<sup>9</sup> x b<sup>-9</sup> x c<sup>-2</sup>",
+      "a<sup>-5</sup> x b<sup>2</sup> x c<sup>6</sup>",
+      "a<sup>-10</sup> x b<sup>-8</sup> x c<sup>7</sup>"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Given expression: !(a^0 \\\\times b^{-2} \\\\times c^4) \\\\times (a^{-5} \\\\times b^4 \\\\times c^2)!.<br>Using the law of exponents !x^m \\\\times x^n = x^{m+n}!, group like bases together:<br>Power of !a!: !a^{0 + (-5)} = a^{-5}!.<br>Power of !b!: !b^{-2 + 4} = b^2!.<br>Power of !c!: !c^{4 + 2} = c^6!.<br>Combining all terms gives !a^{-5} \\\\times b^2 \\\\times c^6!.<br><br><b>Solution (HI):</b><br>दिया गया व्यंजक: !(a^0 \\\\times b^{-2} \\\\times c^4) \\\\times (a^{-5} \\\\times b^4 \\\\times c^2)!।<br>घातांक के नियम !x^m \\\\times x^n = x^{m+n}! का उपयोग करते हुए समान आधार वाली घातों को जोड़ें:<br>!a! की घात: !a^{0 + (-5)} = a^{-5}!।<br>!b! की घात: !b^{-2 + 4} = b^2!।<br>!c! की घात: !c^{4 + 2} = c^6!।<br>सभी पदों को मिलाने पर !a^{-5} \\\\times b^2 \\\\times c^6! प्राप्त होता है।<br><br><b>Short Trick:</b><br>Add exponents directly: !a^{0-5} \\\\times b^{-2+4} \\\\times c^{4+2} \\\\Rightarrow a^{-5} \\\\times b^2 \\\\times c^6!.<br><br><b>Final Answer:</b> !a^{-5} \\\\times b^2 \\\\times c^6!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Data Interpretation",
+    "difficulty": "Easy",
+    "q_en": "The following table shows the total number of students enrolled in four different streams in a school during the years 2018 to 2020. <table class=\"Table\" style=\"border-collapse: collapse; width: 305px;\"> <tbody> <tr> <td nowrap=\"\" style=\"border-width: 1px; border-style: solid; border-color: black; height: 19px; width: 42px; text-align: center;\" valign=\"bottom\">Year</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: 1px solid black; border-right: 1px solid black; border-left: none; width: 83px; text-align: center;\" valign=\"bottom\">Mathematics</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: 1px solid black; border-right: 1px solid black; border-left: none; width: 56px; text-align: center;\" valign=\"bottom\">Biology</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: 1px solid black; border-right: 1px solid black; border-left: none; width: 71px; text-align: center;\" valign=\"bottom\">Commerce</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: 1px solid black; border-right: 1px solid black; border-left: none; width: 39px; text-align: center;\" valign=\"bottom\">Arts</td> </tr> <tr> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; width: 42px; text-align: center;\" valign=\"bottom\">2018</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 83px; text-align: center;\" valign=\"bottom\">285</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 56px; text-align: center;\" valign=\"bottom\">156</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 71px; text-align: center;\" valign=\"bottom\">80</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 39px; text-align: center;\" valign=\"bottom\">139</td> </tr> <tr> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; width: 42px; text-align: center;\" valign=\"bottom\">2019</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 83px; text-align: center;\" valign=\"bottom\">310</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 56px; text-align: center;\" valign=\"bottom\">198</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 71px; text-align: center;\" valign=\"bottom\">91</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 39px; text-align: center;\" valign=\"bottom\">156</td> </tr> <tr> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; width: 42px; text-align: center;\" valign=\"bottom\">2020</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 83px; text-align: center;\" valign=\"bottom\">290</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 56px; text-align: center;\" valign=\"bottom\">166</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 71px; text-align: center;\" valign=\"bottom\">101</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 39px; text-align: center;\" valign=\"bottom\">105</td> </tr> </tbody></table>By what percent is the total number of students enrolled in Biology over the three years taken together more than the total number of students enrolled in Arts over the same period?",
+    "q_hi": "निम्नलिखित तालिका वर्ष 2018 से 2020 के दौरान एक स्कूल में चार अलग-अलग संकायों में नामांकित छात्रों की कुल संख्या को दर्शाती है। <table class=\"Table\" style=\"border-collapse: collapse; width: 305px;\"> <tbody> <tr> <td nowrap=\"\" style=\"border-width: 1px; border-style: solid; border-color: black; height: 19px; width: 42px; text-align: center;\" valign=\"bottom\">वर्ष</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: 1px solid black; border-right: 1px solid black; border-left: none; width: 83px; text-align: center;\" valign=\"bottom\">गणित</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: 1px solid black; border-right: 1px solid black; border-left: none; width: 56px; text-align: center;\" valign=\"bottom\">जीव विज्ञान</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: 1px solid black; border-right: 1px solid black; border-left: none; width: 71px; text-align: center;\" valign=\"bottom\">वाणिज्य</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: 1px solid black; border-right: 1px solid black; border-left: none; width: 39px; text-align: center;\" valign=\"bottom\">कला</td> </tr> <tr> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; width: 42px; text-align: center;\" valign=\"bottom\">2018</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 83px; text-align: center;\" valign=\"bottom\">285</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 56px; text-align: center;\" valign=\"bottom\">156</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 71px; text-align: center;\" valign=\"bottom\">80</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 39px; text-align: center;\" valign=\"bottom\">139</td> </tr> <tr> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; width: 42px; text-align: center;\" valign=\"bottom\">2019</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 83px; text-align: center;\" valign=\"bottom\">310</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 56px; text-align: center;\" valign=\"bottom\">198</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 71px; text-align: center;\" valign=\"bottom\">91</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 39px; text-align: center;\" valign=\"bottom\">156</td> </tr> <tr> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: 1px solid black; width: 42px; text-align: center;\" valign=\"bottom\">2020</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 83px; text-align: center;\" valign=\"bottom\">290</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 56px; text-align: center;\" valign=\"bottom\">166</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 71px; text-align: center;\" valign=\"bottom\">101</td> <td nowrap=\"\" style=\"border-bottom: 1px solid black; height: 19px; border-top: none; border-right: 1px solid black; border-left: none; width: 39px; text-align: center;\" valign=\"bottom\">105</td> </tr> </tbody></table>तीनों वर्षों में मिलाकर जीव विज्ञान में नामांकित छात्रों की कुल संख्या, इसी अवधि में कला में नामांकित छात्रों की कुल संख्या से कितने प्रतिशत अधिक है?",
+    "op_en": [
+      "22.5%",
+      "27.5%",
+      "21%",
+      "30%"
+    ],
+    "op_hi": [
+      "22.5%",
+      "27.5%",
+      "21%",
+      "30%"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Total Biology students (2018 to 2020) != 156 + 198 + 166 = 520!.<br>Total Arts students (2018 to 2020) != 139 + 156 + 105 = 400!.<br>Difference != 520 - 400 = 120!.<br>Required percentage != \\\\dfrac{120}{400} \\\\times 100 = 30!%.<br><br><b>Solution (HI):</b><br>जीव विज्ञान के कुल छात्र (2018 से 2020) != 156 + 198 + 166 = 520!।<br>कला के कुल छात्र (2018 से 2020) != 139 + 156 + 105 = 400!।<br>अंतर != 520 - 400 = 120!।<br>अभीष्ट प्रतिशत != \\\\dfrac{120}{400} \\\\times 100 = 30!%।<br><br><b>Short Trick:</b><br>Ratio of Biology to Arts != 520 : 400 = 13 : 10!.<br>Increase != \\\\dfrac{3}{10} \\\\times 100 = 30!%.<br><br><b>Final Answer:</b> !30!%"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Compound Interest",
+    "difficulty": "Easy",
+    "q_en": "A sum of money invested at compound interest amounts to ₹1315 in 2 years and ₹1578 in 3 years. What is the rate of interest per annum, if interest is compounded annually?",
+    "q_hi": "चक्रवृद्धि ब्याज पर निवेश की गई कोई राशि 2 वर्षों में ₹1315 और 3 वर्षों में ₹1578 हो जाती है। यदि ब्याज वार्षिक रूप से संयोजित होता है, तो वार्षिक ब्याज दर क्या है?",
+    "op_en": [
+      "20%",
+      "24%",
+      "15%",
+      "18%"
+    ],
+    "op_hi": [
+      "20%",
+      "24%",
+      "15%",
+      "18%"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Interest earned in the 3rd year != 1,578 - 1,315 =! ₹!263!.<br>This interest is calculated on the 2nd-year amount of ₹!1,315!.<br>Rate of interest != \\\\dfrac{263}{1,315} \\\\times 100 \\\\Rightarrow \\\\dfrac{1}{5} \\\\times 100 = 20!%.<br><br><b>Solution (HI):</b><br>तीसरे वर्ष में प्राप्त ब्याज != 1,578 - 1,315 =! ₹!263!।<br>यह ब्याज दूसरे वर्ष के मिश्रधन ₹!1,315! पर मिला है।<br>ब्याज दर != \\\\dfrac{263}{1,315} \\\\times 100 \\\\Rightarrow \\\\dfrac{1}{5} \\\\times 100 = 20!%।<br><br><b>Short Trick:</b><br>Ratio of consecutive amounts != \\\\dfrac{1,578}{1,315} = \\\\dfrac{6}{5} \\\\Rightarrow 1 + \\\\dfrac{20}{100} \\\\Rightarrow 20!%.<br><br><b>Final Answer:</b> !20!%"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Simple and Compound Interest",
+    "difficulty": "Medium",
+    "q_en": "Govind invested a certain sum of money in a bank at a rate of 5% per annum. If, after 2 years, the compound interest (compounded annually) earned was ₹280.50, find the corresponding simple interest (in ₹) for the same period. [Give your answer to the nearest multiple of 5.]",
+    "q_hi": "गोविंद ने एक बैंक में 5% वार्षिक दर से एक निश्चित राशि निवेश की। यदि 2 वर्षों के बाद अर्जित चक्रवृद्धि ब्याज (वार्षिक संयोजित) ₹280.50 था, तो उसी अवधि के लिए संगत साधारण ब्याज (₹ में) ज्ञात करें। [अपना उत्तर 5 के निकटतम गुणज में दें।]",
+    "op_en": [
+      "270",
+      "275",
+      "290",
+      "285"
+    ],
+    "op_hi": [
+      "270",
+      "275",
+      "290",
+      "285"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Effective CI rate for !2! years at !5!% != 5 + 5 + \\\\dfrac{5 \\\\times 5}{100} = 10.25!%.<br>Given !10.25!% of Principal != 280.50!.<br>Principal != \\\\dfrac{280.50 \\\\times 100}{10.25} =! ₹!2,736.59!.<br>Simple Interest for !2! years at !5!% != 10!% of !2,736.59 =! ₹!273.66!.<br>Nearest multiple of !5! to !273.66! is ₹!275!.<br><br><b>Solution (HI):</b><br>!5!% की दर से !2! वर्षों की प्रभावी CI दर != 5 + 5 + \\\\dfrac{5 \\\\times 5}{100} = 10.25!%।<br>दिया है कि मूलधन का !10.25!% != 280.50! है।<br>मूलधन != \\\\dfrac{280.50 \\\\times 100}{10.25} =! ₹!2,736.59!।<br>!5!% दर से !2! वर्षों का साधारण ब्याज != 2,736.59! का !10!% !=! ₹!273.66!।<br>!273.66! के सबसे निकट !5! का गुणज ₹!275! है।<br><br><b>Short Trick:</b><br>SI != 280.50 \\\\times \\\\dfrac{10}{10.25} = 280.50 \\\\times \\\\dfrac{40}{41} \\\\approx 273.66 \\\\Rightarrow! ₹!275!.<br><br><b>Final Answer:</b> ₹!275!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Mixture and Alligation",
+    "difficulty": "Easy",
+    "q_en": "In what ratio should water be mixed with milk costing ₹62.50 per litre so that the price of the mixture becomes ₹42.50 per litre? (Assume that water is free of cost.)",
+    "q_hi": "₹62.50 प्रति litre वाले दूध में पानी किस अनुपात में मिलाया जाना चाहिए ताकि मिश्रण का मूल्य ₹42.50 प्रति litre हो जाए? (मान लें कि पानी निःशुल्क है।)",
+    "op_en": [
+      "17 : 8",
+      "8 : 15",
+      "8 : 17",
+      "15 : 8"
+    ],
+    "op_hi": [
+      "17 : 8",
+      "8 : 15",
+      "8 : 17",
+      "15 : 8"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Price of water != ! ₹!0! per litre.<br>Price of milk != ! ₹!62.50! per litre.<br>Price of mixture != ! ₹!42.50! per litre.<br>By alligation, ratio of water to milk is !(62.50 - 42.50) : (42.50 - 0)!.<br>!20 : 42.50 \\\\Rightarrow \\\\dfrac{200}{425} = \\\\dfrac{8}{17} \\\\Rightarrow 8 : 17!.<br><br><b>Solution (HI):</b><br>पानी का मूल्य != ! ₹!0! प्रति litre है।<br>दूध का मूल्य != ! ₹!62.50! प्रति litre है।<br>मिश्रण का मूल्य != ! ₹!42.50! प्रति litre है।<br>एलिगेशन नियम से पानी और दूध का अनुपात !(62.50 - 42.50) : (42.50 - 0)! होगा।<br>!20 : 42.50 \\\\Rightarrow \\\\dfrac{200}{425} = \\\\dfrac{8}{17} \\\\Rightarrow 8 : 17!।<br><br><b>Short Trick:</b><br>Difference for water != 62.5 - 42.5 = 20!.<br>Difference for milk != 42.5 - 0 = 42.5!.<br>Ratio != \\\\dfrac{20}{42.5} = \\\\dfrac{8}{17} \\\\Rightarrow 8 : 17!.<br><br><b>Final Answer:</b> !8 : 17!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "q_en": "The first pie chart given below shows the percentage distribution of five types of cars A, B, C, D, and E manufactured by Company X. The second pie chart shows the percentage distribution of five types of cars M, N, O, P, and Q manufactured by Company Y.<br><img height=\"283\" name=\"32923_441009_0_27566435_4410091571534.q.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/acaa1d3bb23cd5599c94f003748f41f311c91c4f39815a4350194d5eded9ffbb.png\" width=\"526\" loading=\"lazy\" style=\"max-width:100%;height:auto;\"><br>What is the total number of cars of types A and D produced by Company X and types O and P produced by Company Y, taken together?",
+    "q_hi": "नीचे दिया गया पहला पाई चार्ट कंपनी X द्वारा निर्मित पाँच प्रकार की कारों A, B, C, D और E के प्रतिशत वितरण को दर्शाता है। दूसरा पाई चार्ट कंपनी Y द्वारा निर्मित पाँच प्रकार की कारों M, N, O, P और Q के प्रतिशत वितरण को दर्शाता है।<br><img height=\"283\" name=\"32923_441009_0_27566435_4410091571534.q.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/acaa1d3bb23cd5599c94f003748f41f311c91c4f39815a4350194d5eded9ffbb.png\" width=\"526\" loading=\"lazy\" style=\"max-width:100%;height:auto;\"><br>कंपनी X द्वारा उत्पादित A और D प्रकार की कारों तथा कंपनी Y द्वारा उत्पादित O और P प्रकार की कारों की कुल संख्या एक साथ कितनी है?",
+    "op_en": [
+      "240",
+      "216",
+      "236",
+      "226"
+    ],
+    "op_hi": [
+      "240",
+      "216",
+      "236",
+      "226"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Total cars built by Company X != 300!.<br>Share of type A != 21!% and type D != 27!%.<br>Combined share of A and D != 21!% !+ 27!% != 48!%.<br>Cars of types A and D != 300 \\\\times \\\\dfrac{48}{100} = 144!.<br>Total cars built by Company Y != 200!.<br>Share of type O != 23!% and type P != 18!%.<br>Combined share of O and P != 23!% !+ 18!% != 41!%.<br>Cars of types O and P != 200 \\\\times \\\\dfrac{41}{100} = 82!.<br>Total required cars != 144 + 82 = 226!.<br><br><b>Solution (HI):</b><br>कंपनी X द्वारा निर्मित कुल कारें != 300!।<br>प्रकार A का हिस्सा != 21!% और प्रकार D का हिस्सा != 27!% है।<br>A और D का संयुक्त हिस्सा != 21!% !+ 27!% != 48!%।<br>A और D प्रकार की कारें != 300 \\\\times \\\\dfrac{48}{100} = 144!।<br>कंपनी Y द्वारा निर्मित कुल कारें != 200!।<br>प्रकार O का हिस्सा != 23!% और प्रकार P का हिस्सा != 18!% है।<br>O और P का संयुक्त हिस्सा != 23!% !+ 18!% != 41!%।<br>O और P प्रकार की कारें != 200 \\\\times \\\\dfrac{41}{100} = 82!।<br>कुल अभीष्ट कारें != 144 + 82 = 226!।<br><br><b>Short Trick:</b><br>!3 \\\\times (21 + 27) + 2 \\\\times (23 + 18) \\\\Rightarrow (3 \\\\times 48) + (2 \\\\times 41) = 144 + 82 = 226!.<br><br><b>Final Answer:</b> !226!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Compound Interest",
+    "difficulty": "Easy",
+    "q_en": "A sum of ₹10,000 is invested at 8% per annum. What will be the amount after 1 year if the interest is compounded half-yearly?",
+    "q_hi": "₹10,000 की राशि 8% वार्षिक दर पर निवेश की जाती है। यदि ब्याज अर्धवार्षिक रूप से संयोजित होता है, तो 1 वर्ष के बाद मिश्रधन क्या होगा?",
+    "op_en": [
+      "₹10,016",
+      "₹10,200",
+      "₹10,672",
+      "₹10,816"
+    ],
+    "op_hi": [
+      "₹10,016",
+      "₹10,200",
+      "₹10,672",
+      "₹10,816"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>For half-yearly compounding, rate per half-year != \\\\dfrac{8}{2} = 4!% and time != 2! half-years.<br>Amount != 10,000 \\\\times \\\\left(1 + \\\\dfrac{4}{100}\\\\right)^2!.<br>!10,000 \\\\times \\\\dfrac{676}{625} =! ₹!10,816!.<br><br><b>Solution (HI):</b><br>अर्धवार्षिक संयोजन के लिए प्रति छमाही दर != \\\\dfrac{8}{2} = 4!% और समय != 2! छमाही।<br>मिश्रधन != 10,000 \\\\times \\\\left(1 + \\\\dfrac{4}{100}\\\\right)^2!।<br>!10,000 \\\\times \\\\dfrac{676}{625} =! ₹!10,816!।<br><br><b>Short Trick:</b><br>Effective rate for !2! half-years at !4!% != 4 + 4 + \\\\dfrac{16}{100} = 8.16!%.<br>Amount != 10,000 + 816 =! ₹!10,816!.<br><br><b>Final Answer:</b> ₹!10,816!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Number System",
+    "difficulty": "Easy",
+    "q_en": "Find the sum of all natural numbers between 100 and 300 which are divisible by 7.",
+    "q_hi": "100 और 300 के बीच उन सभी प्राकृतिक संख्याओं का योग ज्ञात कीजिए जो 7 से विभाज्य हैं।",
+    "op_en": [
+      "5476",
+      "5424",
+      "5500",
+      "5586"
+    ],
+    "op_hi": [
+      "5476",
+      "5424",
+      "5500",
+      "5586"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>First multiple of !7! after !100! is !105! (!7 \\\\times 15!).<br>Last multiple of !7! before !300! is !294! (!7 \\\\times 42!).<br>Number of terms !n = 42 - 15 + 1 = 28!.<br>Sum != \\\\dfrac{28}{2} \\\\times (105 + 294) \\\\Rightarrow 14 \\\\times 399 = 5,586!.<br><br><b>Solution (HI):</b><br>100 के बाद !7! का पहला गुणज !105! (!7 \\\\times 15!) है।<br>300 से पहले !7! का अंतिम गुणज !294! (!7 \\\\times 42!) है।<br>पदों की संख्या !n = 42 - 15 + 1 = 28!।<br>योग != \\\\dfrac{28}{2} \\\\times (105 + 294) \\\\Rightarrow 14 \\\\times 399 = 5,586!।<br><br><b>Short Trick:</b><br>Average != \\\\dfrac{105 + 294}{2} = 199.5!, terms != 28!.<br>Sum != 28 \\\\times 199.5 = 5,586!.<br><br><b>Final Answer:</b> !5,586!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Number System",
+    "difficulty": "Easy",
+    "q_en": "The product of two numbers is 24336 and their H.C.F is 52. Find their L.C.M.",
+    "q_hi": "दो संख्याओं का गुणनफल 24,336 है और उनका H.C.F. 52 है। उनका L.C.M. ज्ञात कीजिए।",
+    "op_en": [
+      "462",
+      "468",
+      "460",
+      "473"
+    ],
+    "op_hi": [
+      "462",
+      "468",
+      "460",
+      "473"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Product of two numbers != \\\\text{H.C.F} \\\\times \\\\text{L.C.M}!.<br>!24,336 = 52 \\\\times \\\\text{L.C.M}!.<br>!\\\\text{L.C.M} = \\\\dfrac{24,336}{52} = 468!.<br><br><b>Solution (HI):</b><br>दो संख्याओं का गुणनफल != \\\\text{H.C.F} \\\\times \\\\text{L.C.M}! होता है।<br>!24,336 = 52 \\\\times \\\\text{L.C.M}!।<br>!\\\\text{L.C.M} = \\\\dfrac{24,336}{52} = 468!।<br><br><b>Short Trick:</b><br>Divide !24,336! by !52!: !52 \\\\times 400 = 20,800!, remainder !3,536!; !52 \\\\times 68 = 3,536 \\\\Rightarrow 468!.<br><br><b>Final Answer:</b> !468!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "q_en": "The average of 8 numbers is 59. If each number is decreased by 7, what will the new average be?",
+    "q_hi": "8 संख्याओं का औसत 59 है। यदि प्रत्येक संख्या में 7 की कमी कर दी जाए, तो नया औसत क्या होगा?",
+    "op_en": [
+      "45",
+      "59",
+      "52",
+      "8"
+    ],
+    "op_hi": [
+      "45",
+      "59",
+      "52",
+      "8"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>When every number in a dataset is decreased by a constant !k!, the average also decreases by !k!.<br>New average != 59 - 7 = 52!.<br><br><b>Solution (HI):</b><br>जब किसी समूह की प्रत्येक संख्या में एक समान मान !k! घटाया जाता है, तो औसत भी !k! से कम हो जाता है।<br>नया औसत != 59 - 7 = 52!।<br><br><b>Short Trick:</b><br>New Average != 59 - 7 = 52!.<br><br><b>Final Answer:</b> !52!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Simple Interest",
+    "difficulty": "Easy",
+    "q_en": "What sum (in ₹) will earn a simple interest of ₹2160 in 2 years at 16% per year rate of interest?",
+    "q_hi": "किस राशि (₹ में) पर 16% वार्षिक ब्याज दर से 2 वर्षों में ₹2,160 का साधारण ब्याज प्राप्त होगा?",
+    "op_en": [
+      "6750",
+      "3375",
+      "691.2",
+      "13500"
+    ],
+    "op_hi": [
+      "6750",
+      "3375",
+      "691.2",
+      "13500"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Total simple interest rate for !2! years at !16!% per annum != 16 \\\\times 2 = 32!%.<br>Principal != \\\\dfrac{\\\\text{SI} \\\\times 100}{R \\\\times T}!.<br>!\\\\dfrac{2,160 \\\\times 100}{32} = 6,750!.<br><br><b>Solution (HI):</b><br>!16!% वार्षिक दर से !2! वर्षों की कुल साधारण ब्याज दर != 16 \\\\times 2 = 32!%।<br>मूलधन != \\\\dfrac{\\\\text{SI} \\\\times 100}{R \\\\times T}!।<br>!\\\\dfrac{2,160 \\\\times 100}{32} = 6,750!।<br><br><b>Short Trick:</b><br>!32!% of Principal != 2,160 \\\\Rightarrow 1!% != \\\\dfrac{2,160}{32} = 67.5 \\\\Rightarrow 100!% != 6,750!.<br><br><b>Final Answer:</b> ₹!6,750!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Simple and Compound Interest",
+    "difficulty": "Medium",
+    "q_en": "Find the difference (in ₹) between the compound interest (compounded annually) and the simple interest on a sum of ₹31,600 invested at 6% per annum for a period of 2 years.",
+    "q_hi": "₹31,600 की राशि पर 6% वार्षिक दर से 2 वर्ष की अवधि के लिए चक्रवृद्धि ब्याज (वार्षिक संयोजित) और साधारण ब्याज के बीच का अंतर (₹ में) ज्ञात कीजिए।",
+    "op_en": [
+      "₹113.76",
+      "₹108.14",
+      "₹111.36",
+      "₹118.64"
+    ],
+    "op_hi": [
+      "₹113.76",
+      "₹108.14",
+      "₹111.36",
+      "₹118.64"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Difference between CI and SI for !2! years != P \\\\times \\\\left(\\\\dfrac{R}{100}\\\\right)^2!.<br>!31,600 \\\\times \\\\left(\\\\dfrac{6}{100}\\\\right)^2 = 31,600 \\\\times \\\\dfrac{36}{10,000}!.<br>!\\\\dfrac{11,37,600}{10,000} = 113.76!.<br><br><b>Solution (HI):</b><br>!2! वर्षों के CI और SI का अंतर != P \\\\times \\\\left(\\\\dfrac{R}{100}\\\\right)^2! होता है।<br>!31,600 \\\\times \\\\left(\\\\dfrac{6}{100}\\\\right)^2 = 31,600 \\\\times \\\\dfrac{36}{10,000}!।<br>!\\\\dfrac{11,37,600}{10,000} = 113.76!।<br><br><b>Short Trick:</b><br>Difference != 31,600 \\\\times 0.0036 = 113.76!.<br><br><b>Final Answer:</b> ₹!113.76!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Number System",
+    "difficulty": "Easy",
+    "q_en": "What is the maximum value that can be assigned to A so that the 8-digit number 178A7791 is divisible by 3?",
+    "q_hi": "A का अधिकतम मान क्या हो सकता है ताकि 8 अंकों की संख्या 178A7791, 3 से विभाज्य हो?",
+    "op_en": [
+      "8",
+      "4",
+      "7",
+      "3"
+    ],
+    "op_hi": [
+      "8",
+      "4",
+      "7",
+      "3"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>A number is divisible by !3! if the sum of its digits is divisible by !3!.<br>Sum of known digits != 1 + 7 + 8 + 7 + 7 + 9 + 1 = 40!.<br>For !40 + A! to be a multiple of !3! and !A \\\\le 9!, maximum value of !A! is !8! (!40 + 8 = 48!).<br><br><b>Solution (HI):</b><br>कोई संख्या !3! से विभाज्य होती है यदि उसके अंकों का योग !3! से विभाज्य हो।<br>ज्ञात अंकों का योग != 1 + 7 + 8 + 7 + 7 + 9 + 1 = 40!।<br>!40 + A! को !3! का गुणज बनाने के लिए (!A \\\\le 9!), A का अधिकतम मान !8! (!40 + 8 = 48!) होगा।<br><br><b>Short Trick:</b><br>Remainder of !40! divided by !3! is !1!; largest single digit giving remainder !2! is !8!.<br><br><b>Final Answer:</b> !8!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Number System",
+    "difficulty": "Easy",
+    "q_en": "Let a and b be the two co-prime numbers whose LCM is 77. If the difference between a and b is 4, then what is the sum of a and b?",
+    "q_hi": "मान लीजिए a और b दो सह-अभाज्य संख्याएँ हैं जिनका LCM 77 है। यदि a और b के बीच का अंतर 4 है, तो a और b का योग क्या है?",
+    "op_en": [
+      "15",
+      "26",
+      "21",
+      "18"
+    ],
+    "op_hi": [
+      "15",
+      "26",
+      "21",
+      "18"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>For co-prime numbers !a! and !b!, product !a \\\\times b = \\\\text{LCM}(a, b) = 77!.<br>Factor pairs of !77! are !(1, 77)! and !(7, 11)!.<br>Since !11 - 7 = 4!, the numbers are !11! and !7!.<br>Sum !a + b = 11 + 7 = 18!.<br><br><b>Solution (HI):</b><br>सह-अभाज्य संख्याओं !a! और !b! के लिए गुणनफल !a \\\\times b = \\\\text{LCM}(a, b) = 77! होता है।<br>!77! के गुणनखंड युग्म !(1, 77)! और !(7, 11)! हैं।<br>चूँकि !11 - 7 = 4!, संख्याएँ !11! और !7! हैं।<br>योग !a + b = 11 + 7 = 18!।<br><br><b>Short Trick:</b><br>!77 = 11 \\\\times 7! and !11 - 7 = 4 \\\\Rightarrow 11 + 7 = 18!.<br><br><b>Final Answer:</b> !18!"
+  },
+  {
+    "section": "Quantitative Ability",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "q_en": "The following two pie charts show the percentage distribution of various faculty positions and other staff in college APLHA and college BETA.<br><img height=\"345\" name=\"32923_441009_0_27566435_4410091571536.q.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/54aaa2726cbaec65e83537dd2e657592e03b6a70c208d21c56fa5e8cfda1d08f.png\" width=\"684\" loading=\"lazy\" style=\"max-width:100%;height:auto;\"><br>If the total number of \"Other staff\" in college APLHA is 110 and the total number of Assistant Professors in college BETA is 128, what is the ratio of the number of Professors in college APLHA to the number of Associate Professors in college BETA?",
+    "q_hi": "निम्नलिखित दो पाई चार्ट कॉलेज ALPHA और कॉलेज BETA में विभिन्न संकाय पदों और अन्य कर्मचारियों के प्रतिशत वितरण को दर्शाते हैं।<br><img height=\"345\" name=\"32923_441009_0_27566435_4410091571536.q.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/54aaa2726cbaec65e83537dd2e657592e03b6a70c208d21c56fa5e8cfda1d08f.png\" width=\"684\" loading=\"lazy\" style=\"max-width:100%;height:auto;\"><br>यदि कॉलेज ALPHA में \"अन्य कर्मचारियों\" की कुल संख्या 110 है और कॉलेज BETA में सहायक प्रोफेसरों की कुल संख्या 128 है, तो कॉलेज ALPHA में प्रोफेसरों की संख्या का कॉलेज BETA में सह-प्रोफेसरों की संख्या से अनुपात क्या है?",
+    "op_en": [
+      "5 : 6",
+      "3 : 4",
+      "2 : 3",
+      "4 : 5"
+    ],
+    "op_hi": [
+      "5 : 6",
+      "3 : 4",
+      "2 : 3",
+      "4 : 5"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>In College ALPHA, Other Staff != 22!%, which equals !110!.<br>!1!% of College ALPHA != \\\\dfrac{110}{22} = 5!.<br>Professors in College ALPHA != 18!% != 18 \\\\times 5 = 90!.<br>In College BETA, Assistant Professors != 32!%, which equals !128!.<br>!1!% of College BETA != \\\\dfrac{128}{32} = 4!.<br>Associate Professors in College BETA != 30!% != 30 \\\\times 4 = 120!.<br>Required ratio != 90 : 120 = 3 : 4!.<br><br><b>Solution (HI):</b><br>कॉलेज ALPHA में अन्य कर्मचारी != 22!%, जो !110! के बराबर है।<br>कॉलेज ALPHA का !1!% != \\\\dfrac{110}{22} = 5!।<br>कॉलेज ALPHA में प्रोफेसर != 18!% != 18 \\\\times 5 = 90!।<br>कॉलेज BETA में सहायक प्रोफेसर != 32!%, जो !128! के बराबर है।<br>कॉलेज BETA का !1!% != \\\\dfrac{128}{32} = 4!।<br>कॉलेज BETA में सह-प्रोफेसर != 30!% != 30 \\\\times 4 = 120!।<br>अभीष्ट अनुपात != 90 : 120 = 3 : 4!।<br><br><b>Short Trick:</b><br>!\\\\left(18 \\\\times \\\\dfrac{110}{22}\\\\right) : \\\\left(30 \\\\times \\\\dfrac{128}{32}\\\\right) \\\\Rightarrow (18 \\\\times 5) : (30 \\\\times 4) = 90 : 120 \\\\Rightarrow 3 : 4!.<br><br><b>Final Answer:</b> !3 : 4!"
+  }
+]
