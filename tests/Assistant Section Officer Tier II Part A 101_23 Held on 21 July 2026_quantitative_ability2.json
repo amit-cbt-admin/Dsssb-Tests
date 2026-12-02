@@ -1,0 +1,212 @@
+[
+  {
+    "section": "Quantitative Ability2",
+    "topic": "Mensuration",
+    "difficulty": "Medium",
+    "q_en": "The base radius of a cone is !7! cm. If the radius is increased by !10!% and the height of the cone is decreased by !9\\\\dfrac{1}{11}!%, the volume of the cone increases by !123.2! cm!^3!. What is the total surface area of the original cone? (Take !\\\\pi = \\\\dfrac{22}{7}!)",
+    "q_hi": "एक शंकु के आधार की त्रिज्या !7! cm है। यदि त्रिज्या में !10!% की वृद्धि की जाए और शंकु की ऊँचाई में !9\\\\dfrac{1}{11}!% की कमी की जाए, तो शंकु के आयतन में !123.2! cm!^3! की वृद्धि होती है। मूल शंकु का कुल पृष्ठीय क्षेत्रफल क्या है? (!\\\\pi = \\\\dfrac{22}{7}! लें)",
+    "op_en": [
+      "770 cm<sup>2</sup>",
+      "616 cm<sup>2</sup>",
+      "798 cm<sup>2</sup>",
+      "704 cm<sup>2</sup>"
+    ],
+    "op_hi": [
+      "770 cm<sup>2</sup>",
+      "616 cm<sup>2</sup>",
+      "798 cm<sup>2</sup>",
+      "704 cm<sup>2</sup>"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Original radius !r = 7! cm. New radius !r' = 1.1 r = \\\\dfrac{11}{10} r!.<br>Height decreases by !9\\\\dfrac{1}{11}!% != \\\\dfrac{1}{11}!, so !h' = \\\\dfrac{10}{11} h!.<br>Ratio of new volume !V'! to original volume !V!:<br>!\\\\dfrac{V'}{V} = \\\\left(\\\\dfrac{11}{10}\\\\right)^2 \\\\times \\\\dfrac{10}{11} = \\\\dfrac{11}{10}!.<br>Increase in volume != \\\\dfrac{11}{10}V - V = \\\\dfrac{1}{10}V = 123.2 \\\\Rightarrow V = 1,232! cm!^3!.<br>!\\\\dfrac{1}{3} \\\\times \\\\dfrac{22}{7} \\\\times 7^2 \\\\times h = 1,232 \\\\Rightarrow \\\\dfrac{154}{3} h = 1,232 \\\\Rightarrow h = 24! cm.<br>Slant height !l = \\\\sqrt{7^2 + 24^2} = \\\\sqrt{49 + 576} = 25! cm.<br>Total Surface Area != \\\\pi r (r + l) = \\\\dfrac{22}{7} \\\\times 7 \\\\times (7 + 25) = 22 \\\\times 32 = 704! cm!^2!.<br><br><b>Solution (HI):</b><br>मूल त्रिज्या !r = 7! cm। नई त्रिज्या !r' = \\\\dfrac{11}{10} r!।<br>ऊँचाई में !9\\\\dfrac{1}{11}!% != \\\\dfrac{1}{11}! की कमी होती है, अतः !h' = \\\\dfrac{10}{11} h!।<br>नए आयतन !V'! और मूल आयतन !V! का अनुपात:<br>!\\\\dfrac{V'}{V} = \\\\left(\\\\dfrac{11}{10}\\\\right)^2 \\\\times \\\\dfrac{10}{11} = \\\\dfrac{11}{10}!।<br>आयतन में वृद्धि != \\\\dfrac{1}{10}V = 123.2 \\\\Rightarrow V = 1,232! cm!^3!।<br>!\\\\dfrac{1}{3} \\\\times \\\\dfrac{22}{7} \\\\times 7^2 \\\\times h = 1,232 \\\\Rightarrow \\\\dfrac{154}{3} h = 1,232 \\\\Rightarrow h = 24! cm।<br>तिर्यक ऊँचाई !l = \\\\sqrt{7^2 + 24^2} = \\\\sqrt{49 + 576} = 25! cm।<br>कुल पृष्ठीय क्षेत्रफल != \\\\pi r (r + l) = \\\\dfrac{22}{7} \\\\times 7 \\\\times (7 + 25) = 22 \\\\times 32 = 704! cm!^2!।<br><br><b>Short Trick:</b><br>Net volume change != +10!% !\\\\Rightarrow 10!% of !V = 123.2 \\\\Rightarrow V = 1,232 \\\\Rightarrow h = 24! cm, !l = 25! cm.<br>TSA != 22 \\\\times (7 + 25) = 704! cm!^2!.<br><br><b>Final Answer:</b> !704! cm!^2!"
+  },
+  {
+    "section": "Quantitative Ability2",
+    "topic": "Mensuration",
+    "difficulty": "Easy",
+    "q_en": "A cuboidal water tank has dimensions of 15 m × 10 m × 4 m. What is its volume?",
+    "q_hi": "एक घनाभाकार पानी की टंकी की विमाएँ 15 m × 10 m × 4 m हैं। इसका आयतन क्या है?",
+    "op_en": [
+      "608 m<sup>3</sup>",
+      "580 m<sup>3</sup>",
+      "572 m<sup>3</sup>",
+      "600 m<sup>3</sup>"
+    ],
+    "op_hi": [
+      "608 m<sup>3</sup>",
+      "580 m<sup>3</sup>",
+      "572 m<sup>3</sup>",
+      "600 m<sup>3</sup>"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Volume of a cuboid != \\\\text{Length} \\\\times \\\\text{Breadth} \\\\times \\\\text{Height}!.<br>Given !l = 15! m, !b = 10! m, and !h = 4! m.<br>Volume != 15 \\\\times 10 \\\\times 4 = 600! m!^3!.<br><br><b>Solution (HI):</b><br>घनाभ का आयतन != \\\\text{लंबाई} \\\\times \\\\text{चौड़ाई} \\\\times \\\\text{ऊँचाई}! होता है।<br>दिया है !l = 15! m, !b = 10! m, और !h = 4! m।<br>आयतन != 15 \\\\times 10 \\\\times 4 = 600! m!^3!।<br><br><b>Short Trick:</b><br>!15 \\\\times 4 \\\\times 10 = 60 \\\\times 10 = 600! m!^3!.<br><br><b>Final Answer:</b> !600! m!^3!"
+  },
+  {
+    "section": "Quantitative Ability2",
+    "topic": "Mensuration",
+    "difficulty": "Medium",
+    "q_en": "A cylindrical can of diameter 1.92 dm and height 2.8 dm is completely filled with tomato soup. The soup is served by completely filling identical disposable inverted conical vessels, each such vessel having a top diameter of 0.32 dm and a depth of 1.4 dm. What is the maximum number of such vessels that can be filled in this manner?<br>",
+    "q_hi": "1.92 dm व्यास और 2.8 dm ऊँचाई वाला एक बेलनाकार डिब्बा टमाटर के सूप से पूरी तरह भरा हुआ है। सूप को एकसमान डिस्पोजेबल उल्टे शंक्वाकार बर्तनों को पूरी तरह भरकर परोसा जाता है, ऐसे प्रत्येक बर्तन का ऊपरी व्यास 0.32 dm और गहराई 1.4 dm है। इस प्रकार ऐसे अधिकतम कितने बर्तन भरे जा सकते हैं?",
+    "op_en": [
+      "72",
+      "288",
+      "144",
+      "216"
+    ],
+    "op_hi": [
+      "72",
+      "288",
+      "144",
+      "216"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Radius of cylinder !R = \\\\dfrac{1.92}{2} = 0.96! dm, height !H = 2.8! dm.<br>Radius of each conical vessel !r = \\\\dfrac{0.32}{2} = 0.16! dm, height !h = 1.4! dm.<br>Number of conical vessels != \\\\dfrac{\\\\text{Volume of cylinder}}{\\\\text{Volume of one cone}} = \\\\dfrac{\\\\pi R^2 H}{\\\\dfrac{1}{3} \\\\pi r^2 h} = 3 \\\\times \\\\left(\\\\dfrac{R}{r}\\\\right)^2 \\\\times \\\\left(\\\\dfrac{H}{h}\\\\right)!.<br>Here !\\\\dfrac{R}{r} = \\\\dfrac{0.96}{0.16} = 6! and !\\\\dfrac{H}{h} = \\\\dfrac{2.8}{1.4} = 2!.<br>Number of vessels != 3 \\\\times 6^2 \\\\times 2 = 3 \\\\times 36 \\\\times 2 = 216!.<br><br><b>Solution (HI):</b><br>बेलन की त्रिज्या !R = \\\\dfrac{1.92}{2} = 0.96! dm, ऊँचाई !H = 2.8! dm।<br>प्रत्येक शंक्वाकार बर्तन की त्रिज्या !r = \\\\dfrac{0.32}{2} = 0.16! dm, ऊँचाई !h = 1.4! dm।<br>शंक्वाकार बर्तनों की संख्या != \\\\dfrac{\\\\text{बेलन का आयतन}}{\\\\text{एक शंकु का आयतन}} = \\\\dfrac{\\\\pi R^2 H}{\\\\dfrac{1}{3} \\\\pi r^2 h} = 3 \\\\times \\\\left(\\\\dfrac{R}{r}\\\\right)^2 \\\\times \\\\left(\\\\dfrac{H}{h}\\\\right)!।<br>यहाँ !\\\\dfrac{R}{r} = \\\\dfrac{0.96}{0.16} = 6! और !\\\\dfrac{H}{h} = \\\\dfrac{2.8}{1.4} = 2!।<br>बर्तनों की संख्या != 3 \\\\times 6^2 \\\\times 2 = 3 \\\\times 36 \\\\times 2 = 216!।<br><br><b>Short Trick:</b><br>Diameter ratio != \\\\dfrac{1.92}{0.32} = 6!, height ratio != \\\\dfrac{2.8}{1.4} = 2!.<br>Count != 3 \\\\times 6^2 \\\\times 2 = 216!.<br><br><b>Final Answer:</b> !216!"
+  },
+  {
+    "section": "Quantitative Ability2",
+    "topic": "Mensuration",
+    "difficulty": "Easy",
+    "q_en": "If the areas of the three adjacent faces of a cuboidal box are 90 sq. cm, 80 sq. cm and 72 sq. cm, respectively, then find the volume of the box.",
+    "q_hi": "यदि एक घनाभाकार डिब्बे के तीन आसन्न फलकों के क्षेत्रफल क्रमशः 90 sq. cm, 80 sq. cm और 72 sq. cm हैं, तो डिब्बे का आयतन ज्ञात कीजिए।",
+    "op_en": [
+      "720 cm<sup>3</sup>",
+      "718 cm<sup>3</sup>",
+      "710 cm<sup>3</sup>",
+      "768 cm<sup>3</sup>"
+    ],
+    "op_hi": [
+      "720 cm<sup>3</sup>",
+      "718 cm<sup>3</sup>",
+      "710 cm<sup>3</sup>",
+      "768 cm<sup>3</sup>"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Let length, breadth, and height of the cuboid be !l!, !b!, and !h!.<br>Given: !lb = 90!, !bh = 80!, and !hl = 72!.<br>Multiplying all three equations: !(lb)(bh)(hl) = (lbh)^2 = V^2!.<br>!V^2 = 90 \\\\times 80 \\\\times 72 = 9^2 \\\\times 8^2 \\\\times 10^2!.<br>!V = 9 \\\\times 8 \\\\times 10 = 720! cm!^3!.<br><br><b>Solution (HI):</b><br>माना घनाभ की लंबाई, चौड़ाई और ऊँचाई क्रमशः !l!, !b! और !h! हैं।<br>दिया है: !lb = 90!, !bh = 80! और !hl = 72!।<br>तीनों समीकरणों का गुणा करने पर: !(lb)(bh)(hl) = (lbh)^2 = V^2!।<br>!V^2 = 90 \\\\times 80 \\\\times 72 = 9^2 \\\\times 8^2 \\\\times 10^2!।<br>!V = 9 \\\\times 8 \\\\times 10 = 720! cm!^3!।<br><br><b>Short Trick:</b><br>!V = \\\\sqrt{A_1 \\\\times A_2 \\\\times A_3} = \\\\sqrt{90 \\\\times 80 \\\\times 72} = 720! cm!^3!.<br><br><b>Final Answer:</b> !720! cm!^3!"
+  },
+  {
+    "section": "Quantitative Ability2",
+    "topic": "Mensuration",
+    "difficulty": "Medium",
+    "q_en": "If the length, the breadth and the height of a closed cuboidal box are in the ratio !\\\\dfrac{7}{8} : \\\\dfrac{5}{8} : \\\\dfrac{3}{5}! and the total surface area of the box is !4,630! sq. cm, then what is the length of its space diagonal?",
+    "q_hi": "यदि एक बंद घनाभाकार डिब्बे की लंबाई, चौड़ाई और ऊँचाई का अनुपात !\\\\dfrac{7}{8} : \\\\dfrac{5}{8} : \\\\dfrac{3}{5}! है और डिब्बे का कुल पृष्ठीय क्षेत्रफल !4,630! sq. cm है, तो इसके विकर्ण की लंबाई क्या है?",
+    "op_en": [
+      "√2424 cm",
+      "√2426 cm",
+      "2√832 cm",
+      "2√644 cm"
+    ],
+    "op_hi": [
+      "√2424 cm",
+      "√2426 cm",
+      "2√832 cm",
+      "2√644 cm"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Multiply the ratio !\\\\dfrac{7}{8} : \\\\dfrac{5}{8} : \\\\dfrac{3}{5}! by LCM !(8, 8, 5) = 40!:<br>!l : b : h = 35 : 25 : 24!.<br>Let !l = 35x!, !b = 25x!, and !h = 24x!.<br>Total Surface Area != 2(lb + bh + hl) = 4,630!.<br>!(35 \\\\times 25 + 25 \\\\times 24 + 24 \\\\times 35)x^2 = 2,315!.<br>!(875 + 600 + 840)x^2 = 2,315 \\\\Rightarrow 2,315x^2 = 2,315 \\\\Rightarrow x = 1!.<br>So !l = 35! cm, !b = 25! cm, !h = 24! cm.<br>Space diagonal != \\\\sqrt{35^2 + 25^2 + 24^2} = \\\\sqrt{1,225 + 625 + 576} = \\\\sqrt{2,426}! cm.<br><br><b>Solution (HI):</b><br>अनुपात !\\\\dfrac{7}{8} : \\\\dfrac{5}{8} : \\\\dfrac{3}{5}! को LCM !(8, 8, 5) = 40! से गुणा करने पर:<br>!l : b : h = 35 : 25 : 24!।<br>माना !l = 35x!, !b = 25x! और !h = 24x!।<br>कुल पृष्ठीय क्षेत्रफल != 2(lb + bh + hl) = 4,630!।<br>!(875 + 600 + 840)x^2 = 2,315 \\\\Rightarrow 2,315x^2 = 2,315 \\\\Rightarrow x = 1!।<br>अतः !l = 35! cm, !b = 25! cm, !h = 24! cm।<br>विकर्ण की लंबाई != \\\\sqrt{35^2 + 25^2 + 24^2} = \\\\sqrt{1,225 + 625 + 576} = \\\\sqrt{2,426}! cm।<br><br><b>Short Trick:</b><br>Clear fractions with !40 \\\\Rightarrow 35, 25, 24!; check !2(875 + 600 + 840) = 4,630! directly.<br>Diagonal != \\\\sqrt{35^2 + 25^2 + 24^2} = \\\\sqrt{2,426}! cm.<br><br><b>Final Answer:</b> !\\\\sqrt{2,426}! cm"
+  },
+  {
+    "section": "Quantitative Ability2",
+    "topic": "Mensuration",
+    "difficulty": "Easy",
+    "q_en": "The area of a rectangular field is !2,160! m!^2!. If its length is !72! metres, what is the perimeter of the field?",
+    "q_hi": "एक आयताकार मैदान का क्षेत्रफल !2,160! m!^2! है। यदि इसकी लंबाई !72! metres है, तो मैदान का परिमाप क्या है?",
+    "op_en": [
+      "190 m",
+      "184 m",
+      "202 m",
+      "204 m"
+    ],
+    "op_hi": [
+      "190 m",
+      "184 m",
+      "202 m",
+      "204 m"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Area of rectangle !=! Length !\\\\times! Breadth != 2,160! m!^2!.<br>Breadth != \\\\dfrac{2,160}{72} = 30! m.<br>Perimeter != 2 \\\\times (72 + 30) \\\\Rightarrow 2 \\\\times 102 = 204! m.<br><br><b>Solution (HI):</b><br>आयत का क्षेत्रफल !=! लंबाई !\\\\times! चौड़ाई != 2,160! m!^2!।<br>चौड़ाई != \\\\dfrac{2,160}{72} = 30! m।<br>परिमाप != 2 \\\\times (72 + 30) \\\\Rightarrow 2 \\\\times 102 = 204! m।<br><br><b>Short Trick:</b><br>!b = \\\\dfrac{2,160}{72} = 30! m !\\\\Rightarrow P = 2(72 + 30) = 204! m.<br><br><b>Final Answer:</b> !204! m"
+  },
+  {
+    "section": "Quantitative Ability2",
+    "topic": "Mensuration",
+    "difficulty": "Easy",
+    "q_en": "The capacities of two hemispherical vessels are 51.2 litres and 34.3 litres, respectively. What is the ratio of the areas of inner curved surfaces of the vessels?<br>",
+    "q_hi": "दो अर्धगोलाकार बर्तनों की धारिता क्रमशः 51.2 litres और 34.3 litres है। बर्तनों के आंतरिक वक्र पृष्ठों के क्षेत्रफलों का अनुपात क्या है?",
+    "op_en": [
+      "49 : 36",
+      "81 : 64",
+      "64 : 49",
+      "81 : 49"
+    ],
+    "op_hi": [
+      "49 : 36",
+      "81 : 64",
+      "64 : 49",
+      "81 : 49"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Ratio of capacities (volumes) of the two hemispheres != 51.2 : 34.3 = 512 : 343!.<br>Since volume !\\\\propto r^3!, ratio of radii !r_1 : r_2 = \\\\sqrt[3]{512} : \\\\sqrt[3]{343} = 8 : 7!.<br>Inner curved surface area of a hemisphere != 2\\\\pi r^2 \\\\propto r^2!.<br>Ratio of inner curved surface areas != 8^2 : 7^2 = 64 : 49!.<br><br><b>Solution (HI):</b><br>दोनों अर्धगोलों की धारिता (आयतन) का अनुपात != 51.2 : 34.3 = 512 : 343! है।<br>चूँकि आयतन !\\\\propto r^3!, त्रिज्याओं का अनुपात !r_1 : r_2 = \\\\sqrt[3]{512} : \\\\sqrt[3]{343} = 8 : 7! होगा।<br>अर्धगोले का आंतरिक वक्र पृष्ठीय क्षेत्रफल != 2\\\\pi r^2 \\\\propto r^2! होता है।<br>आंतरिक वक्र पृष्ठीय क्षेत्रफलों का अनुपात != 8^2 : 7^2 = 64 : 49!।<br><br><b>Short Trick:</b><br>!V_1 : V_2 = 512 : 343 \\\\Rightarrow r_1 : r_2 = 8 : 7 \\\\Rightarrow \\\\text{CSA}_1 : \\\\text{CSA}_2 = 64 : 49!.<br><br><b>Final Answer:</b> !64 : 49!"
+  },
+  {
+    "section": "Quantitative Ability2",
+    "topic": "Mensuration",
+    "difficulty": "Medium",
+    "q_en": "If the volume of a cylinder is equal to the volume of a cube and both their heights are !3! feet, then the radius (in ft) of the cylinder is: (Use !\\\\pi = 3.14!) (round off to two decimal places)",
+    "q_hi": "यदि एक बेलन का आयतन एक घन के आयतन के बराबर है और दोनों की ऊँचाई !3! feet है, तो बेलन की त्रिज्या (ft में) है: (!\\\\pi = 3.14! का उपयोग करें) (दो दशमलव स्थानों तक पूर्णांकित करें)",
+    "op_en": [
+      "23",
+      "45",
+      "1.69",
+      "82"
+    ],
+    "op_hi": [
+      "23",
+      "45",
+      "1.69",
+      "82"
+    ],
+    "ans": 3,
+    "solution": "<b>Note:</b> Raw data ke options mein decimal miss ho gaya tha (option 3 mein sahi uttar !1.69! ki jagah galat !69! likha tha), isliye option 3 ko !1.69! se correct kiya gaya hai aur `ans` !3! rakha gaya hai।<br><br><b>Solution (EN):</b><br>Height of the cube !=! side !a = 3! ft.<br>Volume of cube != a^3 = 3^3 = 27! ft!^3!.<br>Height of cylinder !h = 3! ft.<br>Volume of cylinder != \\\\pi r^2 h = 3.14 \\\\times r^2 \\\\times 3!.<br>Equating both volumes: !3.14 \\\\times r^2 \\\\times 3 = 27 \\\\Rightarrow r^2 = \\\\dfrac{9}{3.14} \\\\approx 2.8662!.<br>!r = \\\\sqrt{2.8662} \\\\approx 1.69! ft.<br><br><b>Solution (HI):</b><br>घन की ऊँचाई !=! भुजा !a = 3! ft।<br>घन का आयतन != a^3 = 3^3 = 27! ft!^3!।<br>बेलन की ऊँचाई !h = 3! ft।<br>बेलन का आयतन != \\\\pi r^2 h = 3.14 \\\\times r^2 \\\\times 3!।<br>दोनों आयतनों को बराबर रखने पर: !3.14 \\\\times r^2 \\\\times 3 = 27 \\\\Rightarrow r^2 = \\\\dfrac{9}{3.14} \\\\approx 2.8662!।<br>!r = \\\\sqrt{2.8662} \\\\approx 1.69! ft।<br><br><b>Short Trick:</b><br>!\\\\pi r^2 (3) = 3^3 \\\\Rightarrow r = \\\\dfrac{3}{\\\\sqrt{3.14}} \\\\approx \\\\dfrac{3}{1.772} \\\\approx 1.69! ft.<br><br><b>Final Answer:</b> !1.69! ft"
+  },
+  {
+    "section": "Quantitative Ability2",
+    "topic": "Geometry",
+    "difficulty": "Medium",
+    "q_en": "In a right-angled triangle XYZ, the altitude XY is 7 cm, and the base YZ is 24 cm. M and N are two points on YZ such that the areas of triangle XYM, triangle XYN and triangle XYZ are in arithmetic progression. If the area of triangle XYZ is three times the area of triangle XYM, what is the area of the triangle XYN?",
+    "q_hi": "एक समकोण त्रिभुज XYZ में, ऊँचाई XY = 7 cm है, और आधार YZ = 24 cm है। M और N, YZ पर दो ऐसे बिंदु हैं कि त्रिभुज XYM, त्रिभुज XYN और त्रिभुज XYZ के क्षेत्रफल समांतर श्रेढ़ी (AP) में हैं। यदि त्रिभुज XYZ का क्षेत्रफल त्रिभुज XYM के क्षेत्रफल का तीन गुना है, तो त्रिभुज XYN का क्षेत्रफल क्या है?",
+    "op_en": [
+      "42 cm<sup>2</sup>",
+      "56 cm<sup>2</sup>",
+      "54 cm<sup>2</sup>",
+      "48 cm<sup>2</sup>"
+    ],
+    "op_hi": [
+      "42 cm<sup>2</sup>",
+      "56 cm<sup>2</sup>",
+      "54 cm<sup>2</sup>",
+      "48 cm<sup>2</sup>"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Area of right-angled triangle XYZ != \\\\dfrac{1}{2} \\\\times \\\\text{YZ} \\\\times \\\\text{XY} = \\\\dfrac{1}{2} \\\\times 24 \\\\times 7 = 84! cm!^2!.<br>Given !\\\\text{Area}(\\\\triangle XYZ) = 3 \\\\times \\\\text{Area}(\\\\triangle XYM)!:<br>!\\\\text{Area}(\\\\triangle XYM) = \\\\dfrac{84}{3} = 28! cm!^2!.<br>Since the areas of !\\\\triangle XYM!, !\\\\triangle XYN!, and !\\\\triangle XYZ! are in Arithmetic Progression (AP), the middle term is the average of the first and third terms:<br>!\\\\text{Area}(\\\\triangle XYN) = \\\\dfrac{28 + 84}{2} = \\\\dfrac{112}{2} = 56! cm!^2!.<br><br><b>Solution (HI):</b><br>समकोण त्रिभुज XYZ का क्षेत्रफल != \\\\dfrac{1}{2} \\\\times \\\\text{YZ} \\\\times \\\\text{XY} = \\\\dfrac{1}{2} \\\\times 24 \\\\times 7 = 84! cm!^2!।<br>दिया है !\\\\text{क्षेत्रफल}(\\\\triangle XYZ) = 3 \\\\times \\\\text{क्षेत्रफल}(\\\\triangle XYM)!:<br>!\\\\text{क्षेत्रफल}(\\\\triangle XYM) = \\\\dfrac{84}{3} = 28! cm!^2!।<br>चूँकि !\\\\triangle XYM!, !\\\\triangle XYN! और !\\\\triangle XYZ! के क्षेत्रफल समांतर श्रेढ़ी (AP) में हैं, इसलिए मध्य पद पहले और तीसरे पद का औसत होगा:<br>!\\\\text{क्षेत्रफल}(\\\\triangle XYN) = \\\\dfrac{28 + 84}{2} = \\\\dfrac{112}{2} = 56! cm!^2!।<br><br><b>Short Trick:</b><br>!\\\\text{Area}(\\\\triangle XYZ) = \\\\dfrac{1}{2} \\\\times 24 \\\\times 7 = 84! cm!^2!.<br>Areas in AP: !28, 56, 84 \\\\Rightarrow 56! cm!^2!.<br><br><b>Final Answer:</b> !56! cm!^2!"
+  },
+  {
+    "section": "Quantitative Ability2",
+    "topic": "Mensuration",
+    "difficulty": "Easy",
+    "q_en": "The capacity of a cylindrical tank is 36.4 litres. If the height of the cylinder is 50 centimetres, what is the area of its base?<br>",
+    "q_hi": "एक बेलनाकार टंकी की धारिता 36.4 litres है। यदि बेलन की ऊँचाई 50 centimetres है, तो इसके आधार का क्षेत्रफल क्या है?",
+    "op_en": [
+      "728 cm<sup>2</sup>",
+      "718 cm<sup>2</sup>",
+      "748 cm<sup>2</sup>",
+      "708 cm<sup>2</sup>"
+    ],
+    "op_hi": [
+      "728 cm<sup>2</sup>",
+      "718 cm<sup>2</sup>",
+      "748 cm<sup>2</sup>",
+      "708 cm<sup>2</sup>"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Since !1! litre != 1,000! cm!^3!, volume of the tank != 36.4 \\\\times 1,000 = 36,400! cm!^3!.<br>Volume of a cylinder != \\\\text{Base Area} \\\\times \\\\text{Height}!.<br>Given height != 50! cm.<br>Base Area != \\\\dfrac{36,400}{50} = 728! cm!^2!.<br><br><b>Solution (HI):</b><br>चूँकि !1! litre != 1,000! cm!^3!, टंकी का आयतन != 36.4 \\\\times 1,000 = 36,400! cm!^3! है।<br>बेलन का आयतन != \\\\text{आधार का क्षेत्रफल} \\\\times \\\\text{ऊँचाई}! होता है।<br>दिया है ऊँचाई != 50! cm।<br>आधार का क्षेत्रफल != \\\\dfrac{36,400}{50} = 728! cm!^2!।<br><br><b>Short Trick:</b><br>!\\\\text{Base Area} = \\\\dfrac{36,400}{50} = 364 \\\\times 2 = 728! cm!^2!.<br><br><b>Final Answer:</b> !728! cm!^2!"
+  }
+]
