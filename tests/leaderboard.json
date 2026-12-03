@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796188917234,
+  "updatedAt": 1796278148445,
   "totalStudents": 750,
   "totalSubmissions": 5000,
   "global": [
@@ -355,137 +355,6 @@
     }
   ],
   "tests": {
-    "Warder_arithmetical_and_numerical_ability": {
-      "total": 18,
-      "top": [
-        {
-          "h": "u_jxlgdm",
-          "n": "Mahesh",
-          "s": 19,
-          "t": 1099,
-          "a": 0
-        },
-        {
-          "h": "u_fyug84",
-          "n": "Sagar Chaudhary",
-          "s": 18.75,
-          "t": 1066,
-          "a": 0
-        },
-        {
-          "h": "u_1t1xyq9",
-          "n": "siya",
-          "s": 18.75,
-          "t": 1105,
-          "a": 95
-        },
-        {
-          "h": "u_g4kqc",
-          "n": "Vishal",
-          "s": 17.5,
-          "t": 1112,
-          "a": 0
-        },
-        {
-          "h": "u_1pabh1t",
-          "n": "Lakshay",
-          "s": 17,
-          "t": 988,
-          "a": 100
-        },
-        {
-          "h": "u_e8wj6e",
-          "n": "Anju",
-          "s": 16.5,
-          "t": 1200,
-          "a": 0
-        },
-        {
-          "h": "u_1s7bsot",
-          "n": "Kapil",
-          "s": 16.5,
-          "t": 1200,
-          "a": 0
-        },
-        {
-          "h": "u_kp3d58",
-          "n": "Neeraj Kumar Jain",
-          "s": 15.75,
-          "t": 1200,
-          "a": 94
-        },
-        {
-          "h": "u_1yjtv38",
-          "n": "Sajid",
-          "s": 15.5,
-          "t": 1200,
-          "a": 0
-        },
-        {
-          "h": "u_10kknj9",
-          "n": "Krishna",
-          "s": 14.5,
-          "t": 1200,
-          "a": 0
-        },
-        {
-          "h": "u_ncf254",
-          "n": "Kirti singh",
-          "s": 13.75,
-          "t": 1200,
-          "a": 0
-        },
-        {
-          "h": "u_9q7lp8",
-          "n": "Mohammad Arsalan",
-          "s": 13.25,
-          "t": 1200,
-          "a": 0
-        },
-        {
-          "h": "u_uuzx8p",
-          "n": "Vishal",
-          "s": 12.5,
-          "t": 1192,
-          "a": 87
-        },
-        {
-          "h": "u_1nj51o1",
-          "n": "vishal",
-          "s": 10,
-          "t": 1118,
-          "a": 0
-        },
-        {
-          "h": "u_y452xf",
-          "n": "Rekha Singh",
-          "s": 9,
-          "t": 1200,
-          "a": 0
-        },
-        {
-          "h": "u_1jt7r4w",
-          "n": "pratibha",
-          "s": 5,
-          "t": 1200,
-          "a": 60
-        },
-        {
-          "h": "u_vw74r5",
-          "n": "Amit Kumar",
-          "s": 1.25,
-          "t": 74,
-          "a": 0
-        },
-        {
-          "h": "u_cu2xwg",
-          "n": "cartik tiger",
-          "s": 0,
-          "t": 13,
-          "a": 0
-        }
-      ]
-    },
     "Court Attendant Memory Based Full Mock 01 Held on 01 June 2026": {
       "total": 3,
       "top": [
@@ -7582,6 +7451,130 @@
           "n": "Vivek",
           "s": 13.5,
           "t": 917,
+          "a": 0
+        }
+      ]
+    },
+    "Warder_arithmetical_and_numerical_ability": {
+      "total": 17,
+      "top": [
+        {
+          "h": "u_jxlgdm",
+          "n": "Mahesh",
+          "s": 19,
+          "t": 1099,
+          "a": 0
+        },
+        {
+          "h": "u_fyug84",
+          "n": "Sagar Chaudhary",
+          "s": 18.75,
+          "t": 1066,
+          "a": 0
+        },
+        {
+          "h": "u_1t1xyq9",
+          "n": "siya",
+          "s": 18.75,
+          "t": 1105,
+          "a": 95
+        },
+        {
+          "h": "u_1pabh1t",
+          "n": "Lakshay",
+          "s": 17,
+          "t": 988,
+          "a": 100
+        },
+        {
+          "h": "u_e8wj6e",
+          "n": "Anju",
+          "s": 16.5,
+          "t": 1200,
+          "a": 0
+        },
+        {
+          "h": "u_1s7bsot",
+          "n": "Kapil",
+          "s": 16.5,
+          "t": 1200,
+          "a": 0
+        },
+        {
+          "h": "u_kp3d58",
+          "n": "Neeraj Kumar Jain",
+          "s": 15.75,
+          "t": 1200,
+          "a": 94
+        },
+        {
+          "h": "u_1yjtv38",
+          "n": "Sajid",
+          "s": 15.5,
+          "t": 1200,
+          "a": 0
+        },
+        {
+          "h": "u_10kknj9",
+          "n": "Krishna",
+          "s": 14.5,
+          "t": 1200,
+          "a": 0
+        },
+        {
+          "h": "u_ncf254",
+          "n": "Kirti singh",
+          "s": 13.75,
+          "t": 1200,
+          "a": 0
+        },
+        {
+          "h": "u_9q7lp8",
+          "n": "Mohammad Arsalan",
+          "s": 13.25,
+          "t": 1200,
+          "a": 0
+        },
+        {
+          "h": "u_uuzx8p",
+          "n": "Vishal",
+          "s": 12.5,
+          "t": 1192,
+          "a": 87
+        },
+        {
+          "h": "u_1nj51o1",
+          "n": "vishal",
+          "s": 10,
+          "t": 1118,
+          "a": 0
+        },
+        {
+          "h": "u_y452xf",
+          "n": "Rekha Singh",
+          "s": 9,
+          "t": 1200,
+          "a": 0
+        },
+        {
+          "h": "u_1jt7r4w",
+          "n": "pratibha",
+          "s": 5,
+          "t": 1200,
+          "a": 60
+        },
+        {
+          "h": "u_vw74r5",
+          "n": "Amit Kumar",
+          "s": 1.25,
+          "t": 74,
+          "a": 0
+        },
+        {
+          "h": "u_cu2xwg",
+          "n": "cartik tiger",
+          "s": 0,
+          "t": 13,
           "a": 0
         }
       ]
@@ -18712,6 +18705,30 @@
           "s": 3,
           "t": 300,
           "a": 50
+        }
+      ]
+    },
+    "IT ASSISTANT GRADE-A 18 NOV 2026 1ST SHIFT_arithmetical_and_numerical_ability": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_vivy2m",
+          "n": "Amit yadav",
+          "s": 12,
+          "t": 1200,
+          "a": 77
+        }
+      ]
+    },
+    "quick_drill_1796208063390": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_fm0akq",
+          "n": "AMIT KUMAR",
+          "s": 2.75,
+          "t": 194,
+          "a": 44
         }
       ]
     }
