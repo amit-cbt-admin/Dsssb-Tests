@@ -30,23 +30,32 @@
     ]
   },
   "folder_2": {
+    "board": "DSSSB",
     "colorClass": "f-purple",
-    "examKey": "dass",
+    "examKey": "Assistant Section Officer Tier II",
     "icon": "🎓",
-    "name": "DASS Grade II",
+    "name": "Assistant Section Officer Tier II",
     "order": 2,
     "subCategories": [
       {
-        "filterKey": "full",
+        "filterKey": "full_mock",
         "name": "Full Mock"
       },
       {
-        "filterKey": "sectional",
-        "name": "Sectional"
+        "filterKey": "english",
+        "name": "English"
       },
       {
-        "filterKey": "gk",
-        "name": "GK"
+        "filterKey": "general_awareness",
+        "name": "General Awareness"
+      },
+      {
+        "filterKey": "arithmetic",
+        "name": "Arithmetic"
+      },
+      {
+        "filterKey": "reasoning",
+        "name": "Reasoning"
       }
     ]
   },
