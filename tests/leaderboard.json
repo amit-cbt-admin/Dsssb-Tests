@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796279944322,
+  "updatedAt": 1796366920761,
   "totalStudents": 750,
   "totalSubmissions": 5000,
   "global": [
@@ -312,13 +312,6 @@
       "ts": 16.3
     },
     {
-      "h": "u_vld85t",
-      "n": "रवीन सहवाग",
-      "p": 81,
-      "c": 35,
-      "ts": 1004
-    },
-    {
       "h": "u_a0d6h1",
       "n": "Amit Yadav",
       "p": 80.9,
@@ -331,6 +324,13 @@
       "p": 80.8,
       "c": 2,
       "ts": 24.3
+    },
+    {
+      "h": "u_vld85t",
+      "n": "रवीन सहवाग",
+      "p": 80.7,
+      "c": 34,
+      "ts": 985
     },
     {
       "h": "u_l71kex",
@@ -355,51 +355,6 @@
     }
   ],
   "tests": {
-    "Court Attendant Memory Based Full Mock 01 Held on 01 June 2026": {
-      "total": 3,
-      "top": [
-        {
-          "h": "u_16b9nps",
-          "n": "Abhishek",
-          "s": 80.5,
-          "t": 5489,
-          "a": 0
-        },
-        {
-          "h": "u_f9awdv",
-          "n": "Moni",
-          "s": 67.25,
-          "t": 5857,
-          "a": 0
-        },
-        {
-          "h": "u_mr6ptb",
-          "n": "Lakshay",
-          "s": 61,
-          "t": 1928,
-          "a": 0
-        }
-      ]
-    },
-    "Assistant Superintendent Full Mock 03_english_language_and_comprehension1": {
-      "total": 2,
-      "top": [
-        {
-          "h": "u_vld85t",
-          "n": "रवीन सहवाग",
-          "s": 19,
-          "t": 720,
-          "a": 0
-        },
-        {
-          "h": "u_e8wj6e",
-          "n": "Anju",
-          "s": 16.5,
-          "t": 720,
-          "a": 90
-        }
-      ]
-    },
     "Court Attendant Full Mock 01_english": {
       "total": 13,
       "top": [
@@ -3003,6 +2958,32 @@
           "n": "Deepa Pillai",
           "s": 1.25,
           "t": 511,
+          "a": 0
+        }
+      ]
+    },
+    "Court Attendant Memory Based Full Mock 01 Held on 01 June 2026": {
+      "total": 3,
+      "top": [
+        {
+          "h": "u_16b9nps",
+          "n": "Abhishek",
+          "s": 80.5,
+          "t": 5489,
+          "a": 0
+        },
+        {
+          "h": "u_f9awdv",
+          "n": "Moni",
+          "s": 67.25,
+          "t": 5857,
+          "a": 0
+        },
+        {
+          "h": "u_mr6ptb",
+          "n": "Lakshay",
+          "s": 61,
+          "t": 1928,
           "a": 0
         }
       ]
@@ -16267,6 +16248,18 @@
         }
       ]
     },
+    "Assistant Superintendent Full Mock 03_english_language_and_comprehension1": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_e8wj6e",
+          "n": "Anju",
+          "s": 16.5,
+          "t": 720,
+          "a": 90
+        }
+      ]
+    },
     "ATP ANS KEY 11_general_intelligence_and_reasoning_ability": {
       "total": 1,
       "top": [
@@ -18630,8 +18623,15 @@
       ]
     },
     "IT ASSISTANT GRADE-A 18 NOV 2026 1ST SHIFT": {
-      "total": 2,
+      "total": 3,
       "top": [
+        {
+          "h": "u_jhfpcn",
+          "n": "Aman",
+          "s": 132.5,
+          "t": 7200,
+          "a": 81
+        },
         {
           "h": "u_fm0akq",
           "n": "AMIT KUMAR",
@@ -18649,7 +18649,7 @@
       ]
     },
     "IT ASSISTANT GRADE-A 18 NOV 2026 1ST SHIFT_arithmetical_and_numerical_ability1": {
-      "total": 1,
+      "total": 2,
       "top": [
         {
           "h": "u_vivy2m",
@@ -18657,6 +18657,13 @@
           "s": 8.25,
           "t": 665,
           "a": 75
+        },
+        {
+          "h": "u_fm0akq",
+          "n": "AMIT KUMAR",
+          "s": 1.25,
+          "t": 51,
+          "a": 25
         }
       ]
     },
