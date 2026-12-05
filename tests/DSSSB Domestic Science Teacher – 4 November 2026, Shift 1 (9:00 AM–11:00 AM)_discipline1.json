@@ -1,0 +1,422 @@
+[
+  {
+    "section": "Discipline1",
+    "topic": "Home Science",
+    "difficulty": "Medium",
+    "q_en": "Iron deficiency leads to anemia; similarly, vitamin A deficiency in children leads to ___.",
+    "q_hi": "लौह (आयरन) की कमी से एनीमिया होता है; इसी प्रकार, बच्चों में विटामिन A की कमी से ___ होता है।",
+    "op_en": [
+      "Low immunity",
+      "Goiter",
+      "Scurvy",
+      "Rickets"
+    ],
+    "op_hi": [
+      "कम प्रतिरक्षा",
+      "घेंघा (गॉइटर)",
+      "स्कर्वी",
+      "रिकेट्स"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Vitamin A keeps the epithelial linings of the eye, respiratory tract and gut healthy and supports immune cells. Its deficiency causes night blindness and xerophthalmia, and it lowers immunity, so children get more frequent and more severe infections such as measles and diarrhoea.<br>The other options are wrong: goiter is caused by iodine deficiency, scurvy by vitamin C deficiency, and rickets by vitamin D deficiency.<br><br><b>Solution (HI):</b><br>विटामिन A आँख, श्वसन मार्ग और आँत की उपकला (epithelium) को स्वस्थ रखता है और प्रतिरक्षा कोशिकाओं को सहायता देता है। इसकी कमी से रतौंधी और ज़ीरोफ्थैल्मिया होते हैं तथा प्रतिरक्षा घट जाती है। इसलिए बच्चों में खसरा, दस्त जैसे संक्रमण अधिक बार और अधिक गंभीर रूप में होते हैं।<br>अन्य विकल्प गलत हैं: घेंघा आयोडीन की कमी से, स्कर्वी विटामिन C की कमी से और रिकेट्स विटामिन D की कमी से होता है।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Psychology",
+    "difficulty": "Medium",
+    "q_en": "According to positive psychology, what is the main function of self-development resources?",
+    "q_hi": "सकारात्मक मनोविज्ञान के अनुसार, आत्म-विकास के संसाधनों का मुख्य कार्य क्या है?",
+    "op_en": [
+      "Encouraging competition rather than cooperation",
+      "Reducing personal responsibility towards emotions",
+      "Developing competencies that promote flexibility and meaningfulness in life",
+      "Limiting the expression of emotional experiences"
+    ],
+    "op_hi": [
+      "सहयोग के बजाए प्रतिस्पर्धा को प्रोत्साहित करना",
+      "संवेगों के प्रति व्यक्तिगत उत्तरदायित्व कम करना",
+      "ऐसी दक्षताएं विकसित करना जो जीवन में नम्यता और सार्थकता को बढ़ावा दें",
+      "संवेगात्मक अनुभवों के उद्भाषन को सीमित करना"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Positive psychology focuses on strengths and well-being. In this view, self-development resources such as resilience, optimism, emotional intelligence and self-efficacy build competencies. These competencies help a person adapt flexibly to challenges and lead a meaningful, fulfilling life.<br>The other options describe the opposite of these aims: encouraging competition over cooperation, reducing responsibility for emotions, and suppressing emotional expression.<br><br><b>Solution (HI):</b><br>सकारात्मक मनोविज्ञान व्यक्ति की शक्तियों और कल्याण (well-being) पर केंद्रित है। इसके अनुसार लचीलापन (resilience), आशावाद, संवेगात्मक बुद्धि और आत्म-प्रभावकारिता जैसे आत्म-विकास संसाधन दक्षताएं विकसित करते हैं। ये दक्षताएं व्यक्ति को चुनौतियों के अनुसार लचीले ढंग से ढलने और सार्थक जीवन जीने में मदद करती हैं।<br>अन्य विकल्प इन उद्देश्यों के विपरीत हैं: सहयोग के बजाए प्रतिस्पर्धा, संवेगों के प्रति उत्तरदायित्व घटाना और संवेगों की अभिव्यक्ति को दबाना।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Home Science",
+    "difficulty": "Medium",
+    "q_en": "Which of the following best explains how modern nutrition and supplements enhance patient health?",
+    "q_hi": "निम्नलिखित में से कौन-सा सबसे अच्छी तरह स्पष्ट करता है कि आधुनिक पोषण और पूरक (सप्लीमेंट्स) रोगी के स्वास्थ्य को कैसे बेहतर बनाते हैं?",
+    "op_en": [
+      "Reducing vitamin, mineral intake",
+      "Use of natural antioxidants",
+      "Using artificial flavouring agents",
+      "Eating more processed foods"
+    ],
+    "op_hi": [
+      "विटामिन, खनिज का सेवन कम करना",
+      "प्राकृतिक एंटीऑक्सीडेंट का उपयोग",
+      "कृत्रिम स्वाद देने वाले पदार्थों का उपयोग",
+      "अधिक प्रसंस्कृत खाद्य पदार्थ खाना"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Modern nutrition and supplements use natural antioxidants such as vitamins C and E, carotenoids and polyphenols. These neutralise free radicals, reduce oxidative stress and strengthen immunity, which improves patient recovery and health.<br>The other options are not beneficial: cutting vitamins and minerals, adding artificial flavours, or eating more processed foods do not enhance health.<br><br><b>Solution (HI):</b><br>आधुनिक पोषण और पूरकों में प्राकृतिक एंटीऑक्सीडेंट (जैसे विटामिन C, E, कैरोटिनॉयड, पॉलीफेनॉल) का उपयोग किया जाता है। ये मुक्त मूलकों (free radicals) को निष्क्रिय करते हैं, ऑक्सीडेटिव तनाव घटाते हैं और प्रतिरक्षा बढ़ाते हैं, जिससे रोगी का स्वास्थ्य सुधरता है।<br>अन्य विकल्प लाभकारी नहीं हैं: विटामिन-खनिज घटाना, कृत्रिम स्वाद मिलाना या अधिक प्रसंस्कृत भोजन खाना स्वास्थ्य नहीं बढ़ाते।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Home Science",
+    "difficulty": "Medium",
+    "q_en": "__________ is the most common nutritional disorder in school-age and adolescent girls, reducing the blood count and ability to carry oxygen.",
+    "q_hi": "__________ विद्यालय जाने वाली आयु की और किशोरी लड़कियों में सबसे सामान्य पोषण संबंधी विकार है, जो रक्त गणना (ब्लड काउंट) और ऑक्सीजन ले जाने की क्षमता को कम करता है।",
+    "op_en": [
+      "Iron-deficiency",
+      "Vitamin A deficiency",
+      "Protein-energy malnutrition",
+      "Iodine deficiency"
+    ],
+    "op_hi": [
+      "लौह (आयरन) की कमी",
+      "विटामिन A की कमी",
+      "प्रोटीन-ऊर्जा कुपोषण",
+      "आयोडीन की कमी"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Iron is needed to make haemoglobin, which carries oxygen in the blood. Iron deficiency anaemia is the most common nutritional disorder in adolescent girls. Rapid growth, menstrual blood loss and low dietary iron make them especially vulnerable.<br>It lowers haemoglobin and red blood cell levels, which reduces the oxygen-carrying capacity of the blood. This is why programmes such as WIFS (Weekly Iron and Folic Acid Supplementation) and Anaemia Mukt Bharat target this group.<br><br><b>Solution (HI):</b><br>लौह (आयरन) हीमोग्लोबिन बनाने के लिए आवश्यक है, और हीमोग्लोबिन रक्त में ऑक्सीजन ले जाता है। आयरन की कमी से होने वाला एनीमिया किशोरी लड़कियों में सबसे सामान्य पोषण विकार है। तेज़ वृद्धि, मासिक धर्म में रक्त-हानि और भोजन में कम आयरन इसके प्रमुख कारण हैं।<br>इससे हीमोग्लोबिन और लाल रक्त कोशिकाएं घटती हैं, जिससे रक्त की ऑक्सीजन ले जाने की क्षमता कम हो जाती है। इसी कारण WIFS (साप्ताहिक आयरन-फोलिक एसिड अनुपूरण) और एनीमिया मुक्त भारत कार्यक्रम इस वर्ग पर केंद्रित हैं।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Home Science",
+    "difficulty": "Medium",
+    "q_en": "Which key focus of modern clinical nutrition helps enhance patient health?",
+    "q_hi": "आधुनिक नैदानिक (क्लिनिकल) पोषण का कौन-सा प्रमुख केंद्र-बिंदु रोगी के स्वास्थ्य को बेहतर बनाने में सहायक है?",
+    "op_en": [
+      "High-calorie processed diets",
+      "Bioactive compounds and functional foods",
+      "Nutrient restriction therapies",
+      "Exclusive use of pharmaceuticals"
+    ],
+    "op_hi": [
+      "उच्च-कैलोरी प्रसंस्कृत आहार",
+      "जैव-सक्रिय यौगिक और कार्यात्मक खाद्य पदार्थ",
+      "पोषक तत्व प्रतिबंध चिकित्सा",
+      "केवल औषधियों का उपयोग"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Modern clinical nutrition emphasises bioactive compounds and functional foods. Examples are probiotics, omega-3 fatty acids, dietary fibre and phytochemicals. They give health benefits beyond basic nutrition, help prevent and manage diseases, and support recovery.<br>The other options do not reflect this focus: high-calorie processed diets, blanket nutrient restriction, and relying only on medicines.<br><br><b>Solution (HI):</b><br>आधुनिक नैदानिक पोषण जैव-सक्रिय यौगिकों और कार्यात्मक खाद्य पदार्थों (functional foods) पर ज़ोर देता है। इनके उदाहरण हैं प्रोबायोटिक्स, ओमेगा-3 वसीय अम्ल, आहारीय रेशा और फाइटोकेमिकल्स। ये सामान्य पोषण से आगे स्वास्थ्य लाभ देते हैं, रोगों की रोकथाम व प्रबंधन में मदद करते हैं और स्वस्थ होने में सहायक हैं।<br>अन्य विकल्प इस केंद्र-बिंदु को नहीं दर्शाते: उच्च-कैलोरी प्रसंस्कृत आहार, पोषक तत्वों पर सामान्य प्रतिबंध और केवल दवाओं पर निर्भरता।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Psychology",
+    "difficulty": "Easy",
+    "q_en": "Which of the following is considered a key self-development resource for personal growth?",
+    "q_hi": "निम्नलिखित में से किसे व्यक्तिगत विकास के लिए एक प्रमुख आत्म-विकास संसाधन माना जाता है?",
+    "op_en": [
+      "Negative self-talk",
+      "Ignoring feedback",
+      "Excessive multitasking",
+      "Time management skills"
+    ],
+    "op_hi": [
+      "नकारात्मक आत्म-संवाद",
+      "प्रतिपुष्टि (फीडबैक) की उपेक्षा करना",
+      "अत्यधिक बहु-कार्य (मल्टीटास्किंग)",
+      "समय प्रबंधन कौशल"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Time management skills help a person set priorities, plan goals, reduce stress and use time productively. This makes them a key resource for self-development and personal growth.<br>The other options hinder growth: negative self-talk, ignoring feedback and excessive multitasking.<br><br><b>Solution (HI):</b><br>समय प्रबंधन कौशल से व्यक्ति प्राथमिकताएं तय करता है, लक्ष्यों की योजना बनाता है, तनाव घटाता है और समय का उत्पादक उपयोग करता है। इसलिए यह आत्म-विकास और व्यक्तिगत उन्नति का प्रमुख संसाधन है।<br>अन्य विकल्प विकास में बाधक हैं: नकारात्मक आत्म-संवाद, फीडबैक की उपेक्षा और अत्यधिक मल्टीटास्किंग।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Biology",
+    "difficulty": "Easy",
+    "q_en": "Which genera of red algae are primarily used to produce agar for microbial culture media and food products like ice cream?",
+    "q_hi": "सूक्ष्मजीव संवर्धन माध्यम (कल्चर मीडिया) तथा आइसक्रीम जैसे खाद्य उत्पादों के लिए अगर (agar) बनाने में मुख्य रूप से लाल शैवाल के किन वंशों (genera) का उपयोग किया जाता है?",
+    "op_en": [
+      "Gracilaria and Chlorella",
+      "Chlorella and Gelidium",
+      "Gelidium and Gracilaria",
+      "Ulva and Chlorella"
+    ],
+    "op_hi": [
+      "ग्रेसिलेरिया और क्लोरेला",
+      "क्लोरेला और जेलिडियम",
+      "जेलिडियम और ग्रेसिलेरिया",
+      "अल्वा और क्लोरेला"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Agar is a commercial product of red algae (Rhodophyceae), obtained mainly from Gelidium and Gracilaria. It is used to solidify microbial culture media and in foods such as ice creams and jellies.<br>The other genera named are green algae, not red algae. Chlorella is used as a protein-rich food supplement, and Ulva is the sea lettuce.<br><br><b>Solution (HI):</b><br>अगर लाल शैवाल (रोडोफाइसी) का व्यावसायिक उत्पाद है, जो मुख्यतः जेलिडियम और ग्रेसिलेरिया से प्राप्त होता है। इसका उपयोग सूक्ष्मजीव संवर्धन माध्यम को ठोस बनाने तथा आइसक्रीम और जेली जैसे खाद्य पदार्थों में होता है।<br>विकल्पों में दिए अन्य वंश लाल नहीं, हरे शैवाल हैं। क्लोरेला प्रोटीन-समृद्ध खाद्य पूरक के रूप में उपयोग होता है और अल्वा समुद्री लेट्यूस है।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Home Science",
+    "difficulty": "Medium",
+    "q_en": "What is the main function of the ICDS (Integrated Child Development Services) program for children under six?",
+    "q_hi": "छह वर्ष से कम आयु के बच्चों के लिए ICDS (समेकित बाल विकास सेवाएं) कार्यक्रम का मुख्य कार्य क्या है?",
+    "op_en": [
+      "Provide long term health insurance",
+      "Provide nutrition, health checkups and immunization",
+      "Only provide health checkups regularly up to age of 50",
+      "Organize employment drives for nursing mothers"
+    ],
+    "op_hi": [
+      "दीर्घकालिक स्वास्थ्य बीमा प्रदान करना",
+      "पोषण, स्वास्थ्य जाँच और टीकाकरण प्रदान करना",
+      "केवल 50 वर्ष की आयु तक नियमित स्वास्थ्य जाँच प्रदान करना",
+      "धात्री माताओं के लिए रोज़गार अभियान आयोजित करना"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>ICDS was launched on 2 October 1975 and works through Anganwadi centres. It provides six services: supplementary nutrition, immunization, health check-ups, referral services, pre-school non-formal education, and nutrition and health education.<br>Its beneficiaries are children aged 0–6 years and pregnant and lactating mothers. It does not provide insurance, check-ups up to age 50, or employment drives.<br><br><b>Solution (HI):</b><br>ICDS 2 अक्टूबर 1975 को शुरू हुआ और यह आंगनवाड़ी केंद्रों के माध्यम से चलता है। यह छह सेवाएं देता है: पूरक पोषण, टीकाकरण, स्वास्थ्य जाँच, रेफरल सेवाएं, स्कूल-पूर्व अनौपचारिक शिक्षा, तथा पोषण और स्वास्थ्य शिक्षा।<br>इसके लाभार्थी 0–6 वर्ष के बच्चे और गर्भवती व धात्री माताएं हैं। यह बीमा, 50 वर्ष तक जाँच या रोज़गार अभियान नहीं चलाता।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "General Awareness",
+    "difficulty": "Medium",
+    "q_en": "Which agency is collaborating with nations to advance global well-being as a component of health and the SDGs?",
+    "q_hi": "स्वास्थ्य और सतत विकास लक्ष्यों (SDGs) के एक घटक के रूप में वैश्विक कल्याण (well-being) को आगे बढ़ाने के लिए कौन-सी एजेंसी राष्ट्रों के साथ सहयोग कर रही है?",
+    "op_en": [
+      "WHO",
+      "UNESCO",
+      "UNICEF",
+      "Red Cross"
+    ],
+    "op_hi": [
+      "WHO",
+      "UNESCO",
+      "UNICEF",
+      "रेड क्रॉस"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>The World Health Organization (WHO) works with member nations to promote well-being as part of health and the Sustainable Development Goals. This is especially linked to SDG 3, 'Good Health and Well-being'.<br>WHO's Global Framework on Well-being (Geneva Charter, 2021) guides countries on building well-being societies.<br>WHO was founded in 1948 and has its headquarters in Geneva.<br><br><b>Solution (HI):</b><br>विश्व स्वास्थ्य संगठन (WHO) स्वास्थ्य और सतत विकास लक्ष्यों के एक भाग के रूप में कल्याण (well-being) को बढ़ावा देने के लिए सदस्य देशों के साथ काम करता है। यह विशेष रूप से SDG-3 'उत्तम स्वास्थ्य और खुशहाली' से जुड़ा है।<br>WHO का 'Well-being' संबंधी वैश्विक ढाँचा (जिनेवा चार्टर, 2021) देशों को कल्याणकारी समाज बनाने में मार्गदर्शन देता है।<br>WHO की स्थापना 1948 में हुई थी और इसका मुख्यालय जिनेवा में है।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Sociology",
+    "difficulty": "Medium",
+    "q_en": "Which institutional policy most consistently operationalizes Judith Butler’s theory of gender performativity, rather than a structural-functionalist or essentialist model of sex and gender?",
+    "q_hi": "कौन-सी संस्थागत नीति लिंग और जेंडर के संरचनात्मक-प्रकार्यवादी (structural-functionalist) या सारवादी (essentialist) मॉडल के बजाय जूडिथ बटलर के जेंडर निष्पादकता (gender performativity) सिद्धांत को सबसे सुसंगत रूप से लागू करती है?",
+    "op_en": [
+      "Granting one-time permanent reassignment upon receipt of a doctor's formal transition certificate",
+      "Mandating annual re-registrations based on chromosomal tests to ensure housing category integrity",
+      "Requiring a faculty committee to adjudicate every request using standardized behavioral standards",
+      "Permitting self-directed changes each semester without requiring external certification or review"
+    ],
+    "op_hi": [
+      "डॉक्टर का औपचारिक संक्रमण (transition) प्रमाणपत्र प्राप्त होने पर एक बार का स्थायी पुनर्निर्धारण प्रदान करना",
+      "आवास श्रेणी की अखंडता सुनिश्चित करने के लिए गुणसूत्र (chromosomal) परीक्षणों के आधार पर वार्षिक पुनः-पंजीकरण अनिवार्य करना",
+      "मानकीकृत व्यवहार मानकों का उपयोग करके प्रत्येक अनुरोध पर निर्णय के लिए एक संकाय समिति की आवश्यकता रखना",
+      "बाहरी प्रमाणन या समीक्षा की आवश्यकता के बिना प्रत्येक सेमेस्टर में स्व-निर्देशित परिवर्तनों की अनुमति देना"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Judith Butler (Gender Trouble, 1990) argues that gender is not a fixed inner essence. It is constituted through repeated acts and performances, so it is fluid and self-enacted.<br>Option 4 allows self-directed changes every semester without outside certification. This treats gender as ongoing and changeable, which fits performativity.<br>The other options tie gender to fixed or externally judged criteria: a medical certificate, chromosomes, or committee norms. These reflect essentialist or structural models.<br><br><b>Solution (HI):</b><br>जूडिथ बटलर (Gender Trouble, 1990) के अनुसार जेंडर कोई स्थिर आंतरिक सार नहीं है। यह बार-बार किए गए कार्यों और प्रदर्शनों (performances) से बनता है, इसलिए परिवर्तनशील और स्व-निर्मित होता है।<br>विकल्प 4 बिना बाहरी प्रमाणन के हर सेमेस्टर में स्व-निर्देशित परिवर्तन की अनुमति देता है। यह जेंडर को निरंतर और बदलने योग्य मानता है, जो निष्पादकता सिद्धांत के अनुरूप है।<br>अन्य विकल्प जेंडर को स्थिर या बाहरी मानदंडों से जोड़ते हैं, जैसे डॉक्टर का प्रमाणपत्र, गुणसूत्र या समिति के मानक। ये सारवादी/संरचनात्मक मॉडल को दर्शाते हैं।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Chemistry",
+    "difficulty": "Easy",
+    "q_en": "Which of the following characteristics of palmitic acid contributes to its higher melting point compared to oils?",
+    "q_hi": "पामिटिक अम्ल की निम्नलिखित में से कौन-सी विशेषता तेलों की तुलना में उसके उच्च गलनांक का कारण है?",
+    "op_en": [
+      "It is rich in double bonds causing kinks.",
+      "It has a straight, saturated structure allowing tight packing.",
+      "It has weaker intermolecular forces.",
+      "It contains fewer carbon atoms (6C)."
+    ],
+    "op_hi": [
+      "इसमें द्विबंध प्रचुर मात्रा में होते हैं जो मोड़ (kinks) उत्पन्न करते हैं।",
+      "इसकी सीधी, संतृप्त संरचना सघन पैकिंग की अनुमति देती है।",
+      "इसमें अंतराआण्विक बल दुर्बल होते हैं।",
+      "इसमें कम कार्बन परमाणु (6C) होते हैं।"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Palmitic acid (C16, CH<sub>3</sub>(CH<sub>2</sub>)<sub>14</sub>COOH) is a saturated fatty acid with a straight chain.<br>Straight chains pack tightly together, which gives strong van der Waals forces and a high melting point (about 63 °C).<br>Oils are rich in unsaturated fatty acids. Their cis double bonds create kinks that prevent close packing, so oils stay liquid at room temperature.<br><br><b>Solution (HI):</b><br>पामिटिक अम्ल (C16, CH<sub>3</sub>(CH<sub>2</sub>)<sub>14</sub>COOH) एक संतृप्त वसा अम्ल है जिसकी शृंखला सीधी होती है।<br>सीधी शृंखलाएँ आपस में सघन रूप से पैक होती हैं। इससे वान्डर वाल्स बल प्रबल होते हैं और गलनांक उच्च (लगभग 63 °C) होता है।<br>तेलों में असंतृप्त वसा अम्ल अधिक होते हैं। उनके cis द्विबंध मोड़ बनाते हैं जिससे सघन पैकिंग नहीं हो पाती, इसलिए तेल कमरे के ताप पर द्रव रहते हैं।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Chemistry",
+    "difficulty": "Easy",
+    "q_en": "Which of the following are the products formed when sulphuric acid reacts with potassium hydroxide?",
+    "q_hi": "जब सल्फ्यूरिक अम्ल पोटैशियम हाइड्रॉक्साइड के साथ अभिक्रिया करता है, तो निम्नलिखित में से कौन-से उत्पाद बनते हैं?",
+    "op_en": [
+      "Potassium nitrate and hydrogen",
+      "Potassium chloride and water",
+      "Sulphur dioxide and water",
+      "Potassium sulphate and water"
+    ],
+    "op_hi": [
+      "पोटैशियम नाइट्रेट और हाइड्रोजन",
+      "पोटैशियम क्लोराइड और जल",
+      "सल्फर डाइऑक्साइड और जल",
+      "पोटैशियम सल्फेट और जल"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>This is a neutralisation reaction: acid + base → salt + water.<br>H<sub>2</sub>SO<sub>4</sub> + 2KOH → K<sub>2</sub>SO<sub>4</sub> + 2H<sub>2</sub>O<br>The products are potassium sulphate and water.<br><br><b>Solution (HI):</b><br>यह उदासीनीकरण अभिक्रिया है: अम्ल + क्षारक → लवण + जल।<br>H<sub>2</sub>SO<sub>4</sub> + 2KOH → K<sub>2</sub>SO<sub>4</sub> + 2H<sub>2</sub>O<br>अतः उत्पाद पोटैशियम सल्फेट और जल हैं।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Biology",
+    "difficulty": "Easy",
+    "q_en": "Which of the following secretions facilitates the activation of enzymes in the stomach for digestion?",
+    "q_hi": "निम्नलिखित में से कौन-सा स्राव पाचन के लिए आमाशय में एंजाइमों के सक्रियण में सहायता करता है?",
+    "op_en": [
+      "Secretion of NaOH",
+      "Secretion of HCl",
+      "Secretion of Trypsin",
+      "Secretion of Bile"
+    ],
+    "op_hi": [
+      "NaOH का स्राव",
+      "HCl का स्राव",
+      "ट्रिप्सिन का स्राव",
+      "पित्त (Bile) का स्राव"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>The oxyntic (parietal) cells of the gastric glands secrete HCl.<br>HCl creates an acidic medium (pH about 1.5–2) and converts inactive pepsinogen into active pepsin, which digests proteins.<br>HCl also kills microbes in food.<br>Trypsin and bile act in the small intestine, not the stomach.<br><br><b>Solution (HI):</b><br>आमाशय की जठर ग्रंथियों की ऑक्सिन्टिक (पैराइटल) कोशिकाएँ HCl स्रावित करती हैं।<br>HCl अम्लीय माध्यम (pH लगभग 1.5–2) बनाता है और निष्क्रिय पेप्सिनोजन को सक्रिय पेप्सिन में बदलता है, जो प्रोटीन का पाचन करता है।<br>HCl भोजन के सूक्ष्मजीवों को भी नष्ट करता है।<br>ट्रिप्सिन और पित्त छोटी आँत में कार्य करते हैं, आमाशय में नहीं।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Biology",
+    "difficulty": "Medium",
+    "q_en": "In recombinant DNA technology, DNA fragments produced by the cutting action of _________ are separated using a technique called _________.",
+    "q_hi": "पुनर्योगज DNA प्रौद्योगिकी में, _________ की काटने की क्रिया से उत्पन्न DNA खंडों को _________ नामक तकनीक द्वारा पृथक किया जाता है।",
+    "op_en": [
+      "Restriction endonucleases; Microscopy",
+      "Restriction endonucleases; gel electrophoresis",
+      "Polymerase; gel electrophoresis",
+      "DNA ligase; gel electrophoresis"
+    ],
+    "op_hi": [
+      "प्रतिबंधन एंडोन्यूक्लिएज; सूक्ष्मदर्शिकी (Microscopy)",
+      "प्रतिबंधन एंडोन्यूक्लिएज; जेल वैद्युतकण संचलन (gel electrophoresis)",
+      "पॉलिमरेज; जेल वैद्युतकण संचलन",
+      "DNA लाइगेज; जेल वैद्युतकण संचलन"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Restriction endonucleases (molecular scissors) cut DNA at specific recognition sequences.<br>The fragments are separated by agarose gel electrophoresis. DNA is negatively charged, so it moves towards the anode, and smaller fragments travel farther.<br>The bands are seen after staining with ethidium bromide under UV light.<br>Polymerase copies DNA and ligase joins DNA; neither cuts it.<br><br><b>Solution (HI):</b><br>प्रतिबंधन एंडोन्यूक्लिएज (आणविक कैंची) DNA को विशिष्ट पहचान अनुक्रमों पर काटते हैं।<br>इन खंडों को एगारोज़ जेल वैद्युतकण संचलन द्वारा पृथक किया जाता है। DNA ऋणावेशित होता है, इसलिए यह एनोड की ओर जाता है और छोटे खंड अधिक दूर तक जाते हैं।<br>एथिडियम ब्रोमाइड से अभिरंजन के बाद UV प्रकाश में बैंड दिखाई देते हैं।<br>पॉलिमरेज DNA की प्रतिकृति बनाता है और लाइगेज DNA को जोड़ता है; इनमें से कोई DNA को काटता नहीं है।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Chemistry",
+    "difficulty": "Medium",
+    "q_en": "Select the INCORRECT statement about litmus as a natural indicator.",
+    "q_hi": "प्राकृतिक सूचक के रूप में लिटमस के संबंध में गलत कथन का चयन कीजिए।",
+    "op_en": [
+      "Litmus is purple in neutral solutions.",
+      "Litmus turns blue in basic solutions.",
+      "Litmus turns red in acidic solutions.",
+      "Litmus turns yellow in acids."
+    ],
+    "op_hi": [
+      "उदासीन विलयनों में लिटमस बैंगनी रंग का होता है।",
+      "क्षारीय विलयनों में लिटमस नीला हो जाता है।",
+      "अम्लीय विलयनों में लिटमस लाल हो जाता है।",
+      "अम्लों में लिटमस पीला हो जाता है।"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Litmus is a natural indicator extracted from lichens.<br>It is purple in neutral solution, red in acids and blue in bases.<br>It never turns yellow in acids, so statement 4 is incorrect.<br>A yellow colour in acid is shown by methyl orange, not litmus.<br><br><b>Solution (HI):</b><br>लिटमस लाइकेन से प्राप्त एक प्राकृतिक सूचक है।<br>यह उदासीन विलयन में बैंगनी, अम्ल में लाल और क्षारक में नीला होता है।<br>अम्ल में यह कभी पीला नहीं होता, इसलिए कथन 4 गलत है।<br>अम्ल में पीला रंग मेथिल ऑरेंज देता है, लिटमस नहीं।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Biology",
+    "difficulty": "Easy",
+    "q_en": "In a conjoint vascular bundle, xylem and phloem are ___.",
+    "q_hi": "संयुक्त (conjoint) संवहन बंडल में, जाइलम और फ्लोएम ___ होते हैं।",
+    "op_en": [
+      "Surrounded by ground tissue",
+      "Separated by cambium",
+      "Present on the same radius",
+      "Arranged alternately"
+    ],
+    "op_hi": [
+      "भरण ऊतक (ground tissue) से घिरे हुए",
+      "कैम्बियम द्वारा पृथक",
+      "एक ही त्रिज्या पर स्थित",
+      "एकांतर रूप से व्यवस्थित"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>In a conjoint vascular bundle, xylem and phloem occur together on the same radius. This is typical of stems and leaves.<br>In a radial bundle, as in roots, xylem and phloem lie on different radii and alternate with each other.<br>Cambium is present only in open conjoint bundles (dicot stems), so it is not a defining feature of all conjoint bundles.<br><br><b>Solution (HI):</b><br>संयुक्त संवहन बंडल में जाइलम और फ्लोएम एक साथ एक ही त्रिज्या पर स्थित होते हैं। यह तनों और पत्तियों में पाया जाता है।<br>अरीय (radial) बंडल, जैसे जड़ों में, जाइलम और फ्लोएम अलग-अलग त्रिज्याओं पर एकांतर क्रम में होते हैं।<br>कैम्बियम केवल खुले संयुक्त बंडलों (द्विबीजपत्री तने) में होता है, इसलिए यह सभी संयुक्त बंडलों की परिभाषित विशेषता नहीं है।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Human Development",
+    "difficulty": "Easy",
+    "q_en": "What plays the most significant role in shaping children’s values and attitudes toward sex?",
+    "q_hi": "बच्चों में यौन (सेक्स) के प्रति मूल्यों और दृष्टिकोणों को आकार देने में सबसे महत्वपूर्ण भूमिका किसकी होती है?",
+    "op_en": [
+      "The hormonal changes that automatically influence self-image and interaction",
+      "The genetic inheritance that permanently fixes sexual identity and conduct",
+      "The biological instincts that naturally determine sexual behaviour in children",
+      "The parental attitudes and values transmitted through family upbringing"
+    ],
+    "op_hi": [
+      "हार्मोनल परिवर्तन जो स्वतः आत्म-छवि और अंतःक्रिया को प्रभावित करते हैं",
+      "आनुवंशिक वंशानुक्रम जो यौन पहचान और आचरण को स्थायी रूप से निर्धारित कर देता है",
+      "जैविक मूल प्रवृत्तियाँ जो बच्चों में यौन व्यवहार को स्वाभाविक रूप से निर्धारित करती हैं",
+      "पारिवारिक पालन-पोषण के माध्यम से संचारित माता-पिता के दृष्टिकोण और मूल्य"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Values and attitudes are learned, not inherited. The family is the primary agent of socialisation, so parents’ own attitudes, openness, reactions and values about sex, passed on through upbringing, shape how children view sexuality.<br>Hormones, genes and instincts affect biological development, not values and attitudes. Hence option 4.<br><br><b>Solution (HI):</b><br>मूल्य और दृष्टिकोण सीखे जाते हैं, वंशानुगत नहीं होते। परिवार समाजीकरण का प्राथमिक माध्यम है, इसलिए माता-पिता के यौन संबंधी दृष्टिकोण, खुलापन, प्रतिक्रियाएँ और मूल्य पालन-पोषण के माध्यम से बच्चों तक पहुँचते हैं और उनकी सोच को आकार देते हैं।<br>हार्मोन, जीन और मूल प्रवृत्तियाँ जैविक विकास को प्रभावित करती हैं, मूल्यों को नहीं। अतः विकल्प 4 सही है।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Extension & Communication",
+    "difficulty": "Easy",
+    "q_en": "What does the term 'folk' primarily refer to?",
+    "q_hi": "'लोक' (folk) शब्द मुख्य रूप से किसे संदर्भित करता है?",
+    "op_en": [
+      "Groups of people living in urban areas who are influenced by modern technology and societal trends",
+      "Advances in technology that shape the way people live and interact with one another",
+      "Systems of production, distribution and consumption that govern economic activity",
+      "Communities that preserve cultural heritage and traditional ways of life, often in rural areas"
+    ],
+    "op_hi": [
+      "शहरी क्षेत्रों में रहने वाले लोगों के समूह जो आधुनिक प्रौद्योगिकी और सामाजिक प्रवृत्तियों से प्रभावित हैं",
+      "प्रौद्योगिकी में प्रगति जो लोगों के जीने और एक-दूसरे से संवाद करने के तरीके को आकार देती है",
+      "उत्पादन, वितरण और उपभोग की प्रणालियाँ जो आर्थिक गतिविधि को नियंत्रित करती हैं",
+      "ऐसे समुदाय जो सांस्कृतिक विरासत और पारंपरिक जीवन-शैली को संरक्षित रखते हैं, प्रायः ग्रामीण क्षेत्रों में"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>‘Folk’ refers to the common people/communities who preserve traditional culture – their songs, dances, tales, beliefs and customs – passed orally from generation to generation, mostly in rural areas.<br>This is why folk media (puppetry, folk songs, nukkad natak) are effective in rural extension work. Hence option 4.<br><br><b>Solution (HI):</b><br>‘लोक’ से तात्पर्य उन सामान्य जन/समुदायों से है जो पारंपरिक संस्कृति – गीत, नृत्य, कथाएँ, मान्यताएँ और रीति-रिवाज – को पीढ़ी-दर-पीढ़ी मौखिक रूप से संरक्षित रखते हैं, प्रायः ग्रामीण क्षेत्रों में।<br>इसी कारण लोक माध्यम (कठपुतली, लोकगीत, नुक्कड़ नाटक) ग्रामीण प्रसार कार्य में प्रभावी होते हैं। अतः विकल्प 4 सही है।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Food & Nutrition",
+    "difficulty": "Medium",
+    "q_en": "Radha has high blood pressure. The dietitian lowers the salt in her meals. Which of the following is/are TRUE?<br>I. It modifies the existing diet.<br>II. It helps keep the disease under control.",
+    "q_hi": "राधा को उच्च रक्तचाप है। आहार विशेषज्ञ उसके भोजन में नमक की मात्रा कम कर देता है। निम्नलिखित में से कौन-सा/से कथन सत्य है/हैं?<br>I. यह मौजूदा आहार में संशोधन करता है।<br>II. यह रोग को नियंत्रण में रखने में सहायता करता है।",
+    "op_en": [
+      "Neither I nor II",
+      "Only I",
+      "Both I and II",
+      "Only II"
+    ],
+    "op_hi": [
+      "न तो I और न ही II",
+      "केवल I",
+      "I और II दोनों",
+      "केवल II"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>A therapeutic diet is a modification of the normal diet to suit a disease condition.<br>Lowering salt (sodium) changes her existing diet – statement I is true.<br>Reduced sodium lowers fluid retention and blood pressure, helping control hypertension – statement II is true.<br>Hence both I and II (option 3).<br><br><b>Solution (HI):</b><br>चिकित्सीय आहार (therapeutic diet) सामान्य आहार में रोग की स्थिति के अनुसार किया गया संशोधन है।<br>नमक (सोडियम) कम करना मौजूदा आहार में परिवर्तन है – कथन I सत्य।<br>कम सोडियम से शरीर में जल-संचय और रक्तचाप घटता है, जिससे उच्च रक्तचाप नियंत्रित रहता है – कथन II सत्य।<br>अतः I और II दोनों (विकल्प 3)।"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Biology",
+    "difficulty": "Easy",
+    "q_en": "Herbivores have a long small intestine, whereas carnivores have a __________.",
+    "q_hi": "शाकाहारी जीवों में लंबी छोटी आंत होती है, जबकि मांसाहारी जीवों में __________ होती है।",
+    "op_en": [
+      "Short small intestine",
+      "No small intestine",
+      "No large intestine",
+      "Long large intestine"
+    ],
+    "op_hi": [
+      "छोटी (कम लंबाई की) छोटी आंत",
+      "कोई छोटी आंत नहीं",
+      "कोई बड़ी आंत नहीं",
+      "लंबी बड़ी आंत"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Herbivores eat grass/plant matter rich in cellulose, which is hard to digest, so they need a long small intestine for longer digestion time.<br>Carnivores eat meat, which is easier to digest, so their small intestine is short. Hence option 1.<br><br><b>Solution (HI):</b><br>शाकाहारी जीव घास/पौधे खाते हैं जिनमें सेल्यूलोज़ होता है, जिसका पाचन कठिन है, इसलिए उन्हें अधिक समय तक पाचन के लिए लंबी छोटी आंत चाहिए।<br>मांसाहारी जीवों का भोजन (मांस) आसानी से पचता है, इसलिए उनकी छोटी आंत कम लंबी होती है। अतः विकल्प 1 सही है।"
+  }
+]
