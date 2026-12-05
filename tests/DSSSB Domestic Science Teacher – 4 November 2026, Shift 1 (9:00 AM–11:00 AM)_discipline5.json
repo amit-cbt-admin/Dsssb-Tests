@@ -1,0 +1,212 @@
+[
+  {
+    "section": "Discipline5",
+    "topic": "Marketing",
+    "difficulty": "Medium",
+    "q_en": "A consumer remembers favourable information about his/her favourite brand but forgets the claims of several competing brands. Which perceptual process is illustrated?",
+    "q_hi": "एक उपभोक्ता अपने पसंदीदा ब्रांड के अनुकूल जानकारी याद रखता है लेकिन कई प्रतिस्पर्धी ब्रांडों के दावों को भूल जाता है। कौन सी बोधगम्य प्रक्रिया (perceptual process) को दर्शाया गया है?",
+    "op_en": [
+      "Selective retention",
+      "Sensory adaptation",
+      "Perceptual organization",
+      "Selective exposure"
+    ],
+    "op_hi": [
+      "चयनात्मक धारण (Selective retention)",
+      "संवेदी अनुकूलन (Sensory adaptation)",
+      "बोधगम्य संगठन (Perceptual organization)",
+      "चयनात्मक प्रभावन (Selective exposure)"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Selective retention means people remember information that supports their existing attitudes and beliefs, and forget information that goes against them.<br>Here the consumer remembers good points about the favourite brand and forgets competitors' claims, so this is selective retention.<br>Selective exposure is about what information we notice or seek out in the first place, not what we remember. Hence option 1.<br><br><b>Solution (HI):</b><br>चयनात्मक धारण (Selective retention) में व्यक्ति वही जानकारी याद रखता है जो उसकी पहले से बनी धारणाओं और दृष्टिकोण का समर्थन करती है। विरोधी जानकारी वह भूल जाता है।<br>यहाँ उपभोक्ता पसंदीदा ब्रांड की अच्छी बातें याद रखता है और प्रतिस्पर्धियों के दावे भूल जाता है। अतः यह चयनात्मक धारण है।<br>चयनात्मक प्रभावन का संबंध इस बात से है कि हम कौन-सी जानकारी देखते या खोजते हैं, न कि याद रखते हैं। अतः विकल्प 1 सही है।"
+  },
+  {
+    "section": "Discipline5",
+    "topic": "Marketing",
+    "difficulty": "Medium",
+    "q_en": "A software provider reduces the time customers take to complete daily tasks without changing its subscription price. Which component of customer value improves?",
+    "q_hi": "कोई सॉफ्टवेयर प्रदाता अपने ग्राहकी मूल्य (subscription price) में परिवर्तन किए बिना ग्राहकों द्वारा दैनिक कार्यों को पूरा करने में लगने वाले समय को कम करता है। ग्राहक मूल्य के किस घटक में सुधार होता है?",
+    "op_en": [
+      "Monetary benefit through lower purchase price",
+      "Distribution benefit through additional retail outlets",
+      "Social benefit through increased public recognition",
+      "Functional benefit through greater efficiency"
+    ],
+    "op_hi": [
+      "निम्नतर खरीद मूल्य के माध्यम से मौद्रिक लाभ",
+      "अतिरिक्त रिटेल आउटलेट्स के माध्यम से वितरण लाभ",
+      "सार्वजनिक पहचान में वृद्धि के माध्यम से सामाजिक लाभ",
+      "अधिक कार्यकुशलता के माध्यम से कार्यात्मक लाभ"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Customer value is the total benefits a customer receives minus the total costs. Benefits can be functional, emotional or social.<br>The price has not changed, so there is no monetary gain. What has improved is the product's performance: tasks now take less time.<br>Better performance and efficiency is a functional benefit. Hence option 4.<br><br><b>Solution (HI):</b><br>ग्राहक मूल्य (customer value) = कुल लाभ − कुल लागत। लाभ कार्यात्मक, भावनात्मक या सामाजिक हो सकते हैं।<br>यहाँ कीमत नहीं बदली, इसलिए कोई मौद्रिक लाभ नहीं हुआ। सुधार उत्पाद के प्रदर्शन में हुआ है, क्योंकि काम अब कम समय में पूरे होते हैं।<br>बेहतर कार्यकुशलता कार्यात्मक लाभ (functional benefit) है। अतः विकल्प 4 सही है।"
+  },
+  {
+    "section": "Discipline5",
+    "topic": "Marketing Research",
+    "difficulty": "Medium",
+    "q_en": "A researcher studying the students of a university, after choosing a random starting point, selects every tenth name from the student register. Which sampling technique is being used?",
+    "q_hi": "किसी विश्वविद्यालय के विद्यार्थियों का अध्ययन करने वाला शोधकर्ता, यादृच्छिक आरंभिक बिंदु चुनने के बाद विद्यार्थी रजिस्टर से प्रत्येक दसवें नाम का चयन करता है। किस प्रतिचयन तकनीक का उपयोग किया जा रहा है?",
+    "op_en": [
+      "Convenience sampling",
+      "Systematic sampling",
+      "Cluster sampling",
+      "Stratified sampling"
+    ],
+    "op_hi": [
+      "सुविधा प्रतिचयन (Convenience sampling)",
+      "क्रमबद्ध प्रतिचयन (Systematic sampling)",
+      "गुच्छ प्रतिचयन (Cluster sampling)",
+      "स्तरित प्रतिचयन (Stratified sampling)"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>In systematic sampling, the researcher picks a random starting point and then selects every k-th unit from an ordered list.<br>The interval k is found as population size ÷ sample size. Here k = 10.<br>Selecting every 10th name from the register is therefore systematic sampling. Hence option 2.<br><br><b>Solution (HI):</b><br>क्रमबद्ध प्रतिचयन (Systematic sampling) में पहले एक यादृच्छिक आरंभिक बिंदु चुना जाता है। फिर क्रमबद्ध सूची से हर k-वीं इकाई का चयन किया जाता है।<br>अंतराल k = जनसंख्या आकार ÷ प्रतिदर्श आकार। यहाँ k = 10 है।<br>रजिस्टर से हर दसवाँ नाम चुनना क्रमबद्ध प्रतिचयन है। अतः विकल्प 2 सही है।"
+  },
+  {
+    "section": "Discipline5",
+    "topic": "Marketing",
+    "difficulty": "Medium",
+    "q_en": "A young professional adopts the clothing style of senior executives whom they admire but with whom they have no direct personal relationship. Which reference group is illustrated?",
+    "q_hi": "एक युवा पेशेवर उन वरिष्ठ अधिकारियों की वेशभूषा शैली को अपनाता है जिनकी वह प्रशंसा करता है, परंतु जिनसे उसका कोई प्रत्यक्ष व्यक्तिगत संबंध नहीं है। कौन-सा संदर्भ समूह दर्शाया गया है?",
+    "op_en": [
+      "Aspirational reference group",
+      "Primary membership group",
+      "Formal membership group",
+      "Dissociative reference group"
+    ],
+    "op_hi": [
+      "आकांक्षी संदर्भ समूह (Aspirational reference group)",
+      "प्राथमिक सदस्यता समूह (Primary membership group)",
+      "औपचारिक सदस्यता समूह (Formal membership group)",
+      "वियोजक संदर्भ समूह (Dissociative reference group)"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>An aspirational group is one a person is not a member of but wishes to belong to, so he or she copies its behaviour.<br>The young professional admires senior executives without having any direct relationship with them, and imitates their clothing style.<br>A dissociative group is the opposite: a group whose values the person rejects. Hence option 1.<br><br><b>Solution (HI):</b><br>आकांक्षी समूह (Aspirational group) वह समूह है जिसका व्यक्ति सदस्य नहीं है, पर जिससे जुड़ने की इच्छा रखता है। इसलिए वह उसके व्यवहार की नकल करता है।<br>यहाँ युवा पेशेवर वरिष्ठ अधिकारियों से कोई सीधा संबंध न होने पर भी उनकी प्रशंसा करता है और उनकी वेशभूषा अपनाता है।<br>वियोजक (dissociative) समूह इसका उल्टा है, यानी ऐसा समूह जिसके मूल्यों को व्यक्ति अस्वीकार करता है। अतः विकल्प 1 सही है।"
+  },
+  {
+    "section": "Discipline5",
+    "topic": "Physics",
+    "difficulty": "Medium",
+    "q_en": "If a pencil is placed at an angle in front of a plane mirror, why does its image appear at the same distance behind the mirror as the pencil is in front of it?",
+    "q_hi": "यदि किसी पेंसिल को एक समतल दर्पण के सामने किसी कोण पर रखा जाता है, तो उसका प्रतिबिंब दर्पण के पीछे उतनी ही दूरी पर क्यों दिखाई देता है जितनी दूरी पर पेंसिल उसके सामने होती है?",
+    "op_en": [
+      "Light passes through the mirror and forms a real image",
+      "The reflected rays appear to originate from an equidistant point behind the mirror",
+      "The mirror bends light around the object to form the image",
+      "The image is formed by scattering of light from the mirror surface"
+    ],
+    "op_hi": [
+      "प्रकाश दर्पण से होकर गुजरता है और एक वास्तविक प्रतिबिंब बनाता है",
+      "परावर्तित किरणें दर्पण के पीछे समदूरस्थ बिंदु से उत्पन्न होती हुई प्रतीत होती हैं",
+      "दर्पण वस्तु के चारों ओर प्रकाश को मोड़ कर प्रतिबिंब बनाता है",
+      "प्रतिबिंब का निर्माण दर्पण की सतह से प्रकाश के प्रकीर्णन द्वारा होता है"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Light reflects from a plane mirror following the law of reflection: angle of incidence = angle of reflection.<br>When the reflected rays are extended backwards, they meet at a point behind the mirror. This point is at the same perpendicular distance as the object is in front of the mirror.<br>So the image is virtual, erect and equidistant from the mirror. Light does not pass through the mirror, bend around the object, or scatter to form the image. Hence option 2.<br><br><b>Solution (HI):</b><br>समतल दर्पण से प्रकाश परावर्तन के नियम (आपतन कोण = परावर्तन कोण) के अनुसार परावर्तित होता है।<br>परावर्तित किरणों को पीछे बढ़ाने पर वे दर्पण के पीछे एक बिंदु पर मिलती हैं। यह बिंदु दर्पण से उतनी ही लंबवत दूरी पर होता है जितनी वस्तु सामने होती है।<br>इसलिए प्रतिबिंब आभासी, सीधा और समदूरस्थ होता है। प्रकाश न दर्पण से गुजरता है, न वस्तु के चारों ओर मुड़ता है, न प्रकीर्णित होता है। अतः विकल्प 2 सही है।"
+  },
+  {
+    "section": "Discipline5",
+    "topic": "Marketing",
+    "difficulty": "Medium",
+    "q_en": "When a company introduces a new product in a different product category under an established brand name, which branding strategy does this represent?",
+    "q_hi": "जब कोई कंपनी किसी स्थापित ब्रांड नाम के अंतर्गत एक अलग उत्पाद श्रेणी में नया उत्पाद पेश करती है, तो यह कौन-सी ब्रांडिंग रणनीति को दर्शाता है?",
+    "op_en": [
+      "Private-label branding",
+      "Cooperative branding",
+      "Line extension",
+      "Brand extension"
+    ],
+    "op_hi": [
+      "प्राइवेट-लेबल ब्रांडिंग (Private-label branding)",
+      "सहकारी ब्रांडिंग (Cooperative branding)",
+      "लाइन विस्तार (Line extension)",
+      "ब्रांड विस्तार (Brand extension)"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Brand extension means using an existing successful brand name to launch a product in a new category. Example: Honda moving from cars to lawn mowers.<br>Line extension means adding new variants within the same category, such as new flavours or sizes.<br>Here the new product is in a different category, so it is brand extension. Hence option 4.<br><br><b>Solution (HI):</b><br>ब्रांड विस्तार (Brand extension) में किसी स्थापित ब्रांड नाम से नई उत्पाद श्रेणी में उत्पाद उतारा जाता है। उदाहरण: Honda का कारों से लॉन-मोवर में जाना।<br>लाइन विस्तार (Line extension) में उसी श्रेणी में नए स्वाद, आकार आदि जोड़े जाते हैं।<br>यहाँ उत्पाद अलग श्रेणी में है, इसलिए यह ब्रांड विस्तार है। अतः विकल्प 4 सही है।"
+  },
+  {
+    "section": "Discipline5",
+    "topic": "Physics",
+    "difficulty": "Easy",
+    "q_en": "Keeping the current constant, what is the effect of increasing the number of turns in the coil of an electric bell?",
+    "q_hi": "धारा को नियत रखते हुए, विद्युत घंटी की कुंडली में फेरों की संख्या बढ़ाने पर क्या प्रभाव पड़ता है?",
+    "op_en": [
+      "It increases the strength of the electromagnet",
+      "It slows down the motion of the hammer",
+      "It reduces the power supplied to the coil",
+      "It makes the circuit unable to carry current"
+    ],
+    "op_hi": [
+      "यह विद्युत चुंबक के सामर्थ्य को बढ़ाता है",
+      "यह हथौड़े की गति को धीमा कर देता है",
+      "यह कुंडली को प्रदाय की जाने वाली शक्ति को कम करता है",
+      "यह परिपथ को धारा वहन करने में असमर्थ बनाता है"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>The magnetic field of a solenoid is B = μ₀nI, where n is the number of turns per unit length and I is the current.<br>If the current stays constant and the number of turns increases, the magnetic field increases.<br>So the electromagnet becomes stronger and attracts the armature more firmly. Hence option 1.<br><br><b>Solution (HI):</b><br>परिनालिका (solenoid) का चुंबकीय क्षेत्र B = μ₀nI होता है, जहाँ n प्रति इकाई लंबाई फेरों की संख्या और I धारा है।<br>धारा नियत रहे और फेरों की संख्या बढ़े, तो चुंबकीय क्षेत्र बढ़ता है।<br>इससे विद्युत चुंबक अधिक शक्तिशाली होता है और आर्मेचर को अधिक मजबूती से आकर्षित करता है। अतः विकल्प 1 सही है।"
+  },
+  {
+    "section": "Discipline5",
+    "topic": "Food & Nutrition",
+    "difficulty": "Easy",
+    "q_en": "Which of the following is a characteristic of a food-insecure household?",
+    "q_hi": "निम्नलिखित में से कौन-सा, खाद्य असुरक्षित परिवार की विशेषता है?",
+    "op_en": [
+      "Frequent consumption of fast food",
+      "Limited or uncertain access to nutritious food",
+      "High consumption of fruits and vegetables",
+      "Reliable access to nutritious food"
+    ],
+    "op_hi": [
+      "फास्ट फूड का बार-बार सेवन",
+      "पौष्टिक खाद्य तक सीमित या अनिश्चित पहुंच",
+      "फलों और सब्जियों का अधिक सेवन",
+      "पौष्टिक खाद्य तक विश्वसनीय पहुंच"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Food security means all people at all times have physical and economic access to sufficient, safe and nutritious food (FAO definition).<br>A food-insecure household is one with limited or uncertain access to adequate nutritious food.<br>Reliable access (option 4) describes a food-secure household instead. Hence option 2.<br><br><b>Solution (HI):</b><br>खाद्य सुरक्षा का अर्थ है कि सभी लोगों को हर समय पर्याप्त, सुरक्षित और पौष्टिक भोजन तक भौतिक और आर्थिक पहुँच हो (FAO परिभाषा)।<br>खाद्य असुरक्षित परिवार वह है जिसकी पौष्टिक भोजन तक पहुँच सीमित या अनिश्चित हो।<br>विश्वसनीय पहुँच (विकल्प 4) खाद्य सुरक्षित परिवार की विशेषता है। अतः विकल्प 2 सही है।"
+  },
+  {
+    "section": "Discipline5",
+    "topic": "Marketing",
+    "difficulty": "Medium",
+    "q_en": "A coffee brand claims to offer a premium taste experience at a substantially lower price than established international brands. Which positioning approach is illustrated?",
+    "q_hi": "एक कॉफी ब्रांड दावा करता है कि वह स्थापित अंतरराष्ट्रीय ब्रांडों की तुलना में काफी कम कीमत पर प्रीमियम स्वाद का अनुभव प्रदान करता है। यह किस पोजिशनिंग (स्थितिकरण) दृष्टिकोण को दर्शाता है?",
+    "op_en": [
+      "Positioning based on product usage frequency",
+      "Positioning based on exclusive distribution",
+      "Positioning based on corporate ownership",
+      "Positioning based on value for money"
+    ],
+    "op_hi": [
+      "उत्पाद उपयोग की आवृत्ति पर आधारित पोजिशनिंग",
+      "अनन्य वितरण पर आधारित पोजिशनिंग",
+      "कॉर्पोरेट स्वामित्व पर आधारित पोजिशनिंग",
+      "मूल्य के अनुरूप लाभ (वैल्यू फॉर मनी) पर आधारित पोजिशनिंग"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>The brand promises the same premium quality as costly international brands, but at a much lower price.<br>This is value-for-money positioning, also called price–quality or 'more for less' positioning.<br>The brand is not stressing how often the product is used, exclusive distribution, or who owns the company.<br>Hence option 4 is correct.<br><br><b>Solution (HI):</b><br>ब्रांड महँगे अंतरराष्ट्रीय ब्रांडों जैसी प्रीमियम गुणवत्ता का वादा बहुत कम कीमत पर कर रहा है।<br>यह 'वैल्यू फॉर मनी' (मूल्य-गुणवत्ता / 'कम में अधिक') पोजिशनिंग है।<br>यहाँ उपयोग की आवृत्ति, अनन्य वितरण या कंपनी के स्वामित्व पर ज़ोर नहीं दिया गया है।<br>अतः विकल्प 4 सही है।"
+  },
+  {
+    "section": "Discipline5",
+    "topic": "Health Education",
+    "difficulty": "Medium",
+    "q_en": "What is the main objective of NMHP in India?",
+    "q_hi": "भारत में NMHP का मुख्य उद्देश्य क्या है?",
+    "op_en": [
+      "To treat chronic diseases",
+      "To promote physical health",
+      "To provide emergency care",
+      "To prevent mental illnesses"
+    ],
+    "op_hi": [
+      "चिरकारी रोगों का उपचार करना",
+      "शारीरिक स्वास्थ्य को बढ़ावा देना",
+      "आपातकालीन देखभाल प्रदान करना",
+      "मानसिक रोगों को रोकना"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>NMHP stands for the National Mental Health Programme, launched in India in 1982.<br>Its main aim is to prevent and treat mental illnesses and to ensure minimum mental health care for all, especially the vulnerable.<br>It does this by integrating mental health into general health care.<br>The District Mental Health Programme (DMHP) is its key component.<br>Hence option 4 is correct.<br><br><b>Solution (HI):</b><br>NMHP का अर्थ है राष्ट्रीय मानसिक स्वास्थ्य कार्यक्रम (National Mental Health Programme), जो भारत में 1982 में शुरू हुआ।<br>इसका मुख्य उद्देश्य मानसिक रोगों की रोकथाम और उपचार करना है।<br>साथ ही, सभी को (विशेषकर कमज़ोर वर्गों को) न्यूनतम मानसिक स्वास्थ्य सेवा उपलब्ध कराना भी इसका लक्ष्य है।<br>इसके लिए मानसिक स्वास्थ्य को सामान्य स्वास्थ्य सेवा से जोड़ा जाता है; ज़िला मानसिक स्वास्थ्य कार्यक्रम (DMHP) इसका प्रमुख घटक है।<br>अतः विकल्प 4 सही है।"
+  }
+]
