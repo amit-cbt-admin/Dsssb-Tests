@@ -1,0 +1,422 @@
+[
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Arithmetic",
+    "difficulty": "Easy",
+    "q_en": "A property worth ₹80,000 depreciates at the rate of 10% per annum. What will be its value after 2 years?",
+    "q_hi": "₹80,000 की एक संपत्ति का मूल्य प्रति वर्ष 10% की दर से घटता है। 2 वर्षों के पश्चात, इसका मूल्य क्या होगा?",
+    "op_en": [
+      "₹70,600",
+      "₹72,000",
+      "₹68,300",
+      "₹64,800"
+    ],
+    "op_hi": [
+      "₹70,600",
+      "₹72,000",
+      "₹68,300",
+      "₹64,800"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Value after n years = P(1 − r/100)<sup>n</sup><br>= 80000 × (0.9)<sup>2</sup><br>= 80000 × 0.81 = ₹64,800<br>Answer: ₹64,800<br><br><b>Solution (HI):</b><br>n वर्ष बाद मूल्य = P(1 − r/100)<sup>n</sup><br>= 80000 × (0.9)<sup>2</sup><br>= 80000 × 0.81 = ₹64,800<br>उत्तर: ₹64,800"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Mensuration",
+    "difficulty": "Hard",
+    "q_en": "There were 3 cakes at Natasha's birthday party: one spherical, one conical and one cylindrical. Not only were the volumes of all three cakes equal, but the radii of the sphere and of the bases of the cylinder and the cone were also the same. If the relation between the heights of the cone and the cylinder is \"a × height of cylinder = b × height of cone\", then find the value of (a + b)<sup>1/3</sup> / b, where GCD (a, b) = 2.",
+    "q_hi": "नताशा की बर्थडे पार्टी में 3 केक थे, जिसमें एक गोलाकार, एक शंक्वाकार और एक बेलनाकार था। न केवल तीनों केकों का आयतन बराबर था, बल्कि गोले, बेलन और शंकु के आधार की त्रिज्याएं भी एक समान थीं। यदि शंकु और बेलन की ऊंचाइयों के बीच संबंध \"a × बेलन की ऊंचाई = b × शंकु की ऊंचाई\" है, तो (a + b)<sup>1/3</sup> / b का मान ज्ञात कीजिए, जहां GCD (a, b) = 2 है।",
+    "op_en": [
+      "4",
+      "2",
+      "1",
+      "1/3"
+    ],
+    "op_hi": [
+      "4",
+      "2",
+      "1",
+      "1/3"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Let the common radius be r.<br>(4/3)πr³ = (1/3)πr²h<sub>cone</sub> = πr²h<sub>cyl</sub><br>So h<sub>cone</sub> = 4r and h<sub>cyl</sub> = 4r/3.<br>a × (4r/3) = b × 4r, so a = 3b.<br>GCD(a, b) = 2 gives b = 2 and a = 6.<br>(a + b)<sup>1/3</sup> / b = 8<sup>1/3</sup>/2 = 2/2 = 1<br>Answer: 1<br><br><b>Solution (HI):</b><br>माना उभयनिष्ठ त्रिज्या r है।<br>(4/3)πr³ = (1/3)πr²h<sub>शंकु</sub> = πr²h<sub>बेलन</sub><br>अतः h<sub>शंकु</sub> = 4r तथा h<sub>बेलन</sub> = 4r/3।<br>a × (4r/3) = b × 4r, अतः a = 3b।<br>GCD(a, b) = 2 से b = 2 तथा a = 6।<br>(a + b)<sup>1/3</sup> / b = 8<sup>1/3</sup>/2 = 2/2 = 1<br>उत्तर: 1"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Data Interpretation",
+    "difficulty": "Hard",
+    "q_en": "Study the graph and answer the given question:<br><img src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/b64_1t7luaq_1mwjrba_93044.png\" style=\"max-width:100%;width:460px;height:auto;vertical-align:middle;background:#fff\" alt=\"\"><br>In the following bar graph, 100 students of a school choose their mode of transport to go to school. If the number of students going by bicycle increases by 20% and the number of students going by car decreases by 40%, find the difference between the new number of students going to school by bicycle and the new number of students going to school by car.",
+    "q_hi": "ग्राफ का अध्ययन कीजिए तथा दिए गए प्रश्न का उत्तर दीजिए:<br><img src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/b64_1t7luaq_1mwjrba_93044.png\" style=\"max-width:100%;width:460px;height:auto;vertical-align:middle;background:#fff\" alt=\"\"><br>निम्नांकित बार ग्राफ में, एक विद्यालय के 100 विद्यार्थी विद्यालय जाने के लिए अपने परिवहन के साधन का चयन करते हैं। यदि साइकिल से जाने वाले विद्यार्थियों की संख्या में 20% की वृद्धि होती है, और कार से जाने वाले विद्यार्थियों की संख्या में 40% की कमी आती है, तो साइकिल से विद्यालय जाने वाले विद्यार्थियों की नई संख्या और कार से विद्यालय जाने वाले विद्यार्थियों की नई संख्या के बीच का अंतर ज्ञात कीजिए।",
+    "op_en": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "op_hi": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>From the graph: Bicycle = 15, Car = 35.<br>New bicycle count = 15 × 1.2 = 18<br>New car count = 35 × 0.6 = 21<br>Difference = 21 − 18 = 3<br>Answer: 3<br><br><b>Solution (HI):</b><br>ग्राफ से: साइकिल = 15, कार = 35।<br>साइकिल की नई संख्या = 15 × 1.2 = 18<br>कार की नई संख्या = 35 × 0.6 = 21<br>अंतर = 21 − 18 = 3<br>उत्तर: 3"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Easy",
+    "q_en": "Find the fourth proportional to 84, 126 and 196.",
+    "q_hi": "84, 126, और 196 का चतुर्थानुपाती ज्ञात कीजिए।",
+    "op_en": [
+      "294",
+      "324",
+      "226",
+      "276"
+    ],
+    "op_hi": [
+      "294",
+      "324",
+      "226",
+      "276"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>If x is the fourth proportional, then 84 : 126 = 196 : x.<br>x = (126 × 196)/84 = 1.5 × 196 = 294<br>Answer: 294<br><br><b>Solution (HI):</b><br>माना चतुर्थानुपाती x है, तो 84 : 126 = 196 : x।<br>x = (126 × 196)/84 = 1.5 × 196 = 294<br>उत्तर: 294"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Number System",
+    "difficulty": "Easy",
+    "q_en": "The H.C.F. and L.C.M. of two numbers are 17 and 357 respectively. If one number is 51, find the other number.",
+    "q_hi": "दो संख्याओं का H.C.F. तथा L.C.M. क्रमशः 17 और 357 है। यदि एक संख्या 51 है, तो दूसरी संख्या ज्ञात कीजिए।",
+    "op_en": [
+      "210",
+      "125",
+      "200",
+      "119"
+    ],
+    "op_hi": [
+      "210",
+      "125",
+      "200",
+      "119"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Product of two numbers = HCF × LCM<br>Other number = (17 × 357)/51 = 6069/51 = 119<br>Answer: 119<br><br><b>Solution (HI):</b><br>दो संख्याओं का गुणनफल = HCF × LCM<br>दूसरी संख्या = (17 × 357)/51 = 6069/51 = 119<br>उत्तर: 119"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "q_en": "In a class, the average weight of 14 boys is 40.5 kg and the average weight of the remaining 8 boys is 35 kg. Find the average weight (in kg) of all the boys in the class.",
+    "q_hi": "किसी कक्षा में 14 लड़कों का औसत वजन 40.5 kg है और शेष 8 लड़कों का औसत वजन 35 kg है। कक्षा के सभी लड़कों का औसत वजन (kg में) ज्ञात कीजिए।",
+    "op_en": [
+      "37.5",
+      "39.5",
+      "40.5",
+      "38.5"
+    ],
+    "op_hi": [
+      "37.5",
+      "39.5",
+      "40.5",
+      "38.5"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Total weight = 14 × 40.5 + 8 × 35 = 567 + 280 = 847 kg<br>Average = 847/22 = 38.5 kg<br>Answer: 38.5<br><br><b>Solution (HI):</b><br>कुल वजन = 14 × 40.5 + 8 × 35 = 567 + 280 = 847 kg<br>औसत = 847/22 = 38.5 kg<br>उत्तर: 38.5"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Data Interpretation",
+    "difficulty": "Hard",
+    "q_en": "The following bar graph shows the number of students enrolled in five courses (A, B, C, D, E) of a college in 2022.<br><img src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/b64_1o1unjf_1rjq3ef_224044.png\" style=\"max-width:100%;width:427px;height:auto;vertical-align:middle;background:#fff\" alt=\"\"><br>What is the total number of students enrolled in courses B, C and D combined?",
+    "q_hi": "निम्नांकित बार ग्राफ, 2022 में एक कॉलेज के पाँच पाठ्यक्रमों (A, B, C, D, E) में नामांकित विद्यार्थियों की संख्या को दर्शाता है।<br><img src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/b64_1o1unjf_1rjq3ef_224044.png\" style=\"max-width:100%;width:427px;height:auto;vertical-align:middle;background:#fff\" alt=\"\"><br>पाठ्यक्रम B, C और D में संयुक्त रूप से नामांकित विद्यार्थियों की कुल संख्या कितनी है?",
+    "op_en": [
+      "180",
+      "280",
+      "260",
+      "120"
+    ],
+    "op_hi": [
+      "180",
+      "280",
+      "260",
+      "120"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>From the graph: B = 120, C = 60, D = 100.<br>Total = 120 + 60 + 100 = 280<br>Answer: 280<br><br><b>Solution (HI):</b><br>ग्राफ से: B = 120, C = 60, D = 100।<br>कुल = 120 + 60 + 100 = 280<br>उत्तर: 280"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Profit and Loss",
+    "difficulty": "Medium",
+    "q_en": "A shopkeeper offers a scheme discount of 20% on the purchase of 2 items and a scheme discount of 30% on the purchase of 3 items. The marked price of a television is ₹25,000. If a customer pays in cash, they get an additional cash discount of 10% on the reduced price. Find the final amount payable by a customer who buys 2 televisions in cash.",
+    "q_hi": "एक दुकानदार 2 वस्तुओं की खरीद पर 20% की योजना छूट प्रदान करता है और 3 वस्तुओं की खरीद पर 30% की योजना छूट प्रदान करता है। एक टेलीविजन का अंकित मूल्य ₹25,000 है। यदि कोई ग्राहक नकद भुगतान करता है, तो उन्हें घटी हुई कीमत पर 10% की अतिरिक्त नकद छूट प्राप्त होती है। 2 टेलीविजन नकद में खरीदने वाले ग्राहक द्वारा देय अंतिम धनराशि ज्ञात कीजिए।",
+    "op_en": [
+      "₹47,500",
+      "₹36,000",
+      "₹38,000",
+      "₹40,000"
+    ],
+    "op_hi": [
+      "₹47,500",
+      "₹36,000",
+      "₹38,000",
+      "₹40,000"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Marked price of 2 TVs = 2 × 25000 = ₹50,000<br>After the 20% scheme discount = 50000 × 0.8 = ₹40,000<br>After the 10% cash discount = 40000 × 0.9 = ₹36,000<br>Answer: ₹36,000<br><br><b>Solution (HI):</b><br>2 टेलीविजन का अंकित मूल्य = 2 × 25000 = ₹50,000<br>20% योजना छूट के बाद = 50000 × 0.8 = ₹40,000<br>10% नकद छूट के बाद = 40000 × 0.9 = ₹36,000<br>उत्तर: ₹36,000"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Simplification",
+    "difficulty": "Easy",
+    "q_en": "Find the value.<br>1850 - [450 - {220 - (90 - 60 - 11)}]",
+    "q_hi": "मान ज्ञात कीजिए।<br>1850 - [450 - {220 - (90 - 60 - 11)}]",
+    "op_en": [
+      "1531",
+      "1601",
+      "1461",
+      "1676"
+    ],
+    "op_hi": [
+      "1531",
+      "1601",
+      "1461",
+      "1676"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Solve the innermost bracket first.<br>(90 - 60 - 11) = 19<br>{220 - 19} = 201<br>[450 - 201] = 249<br>1850 - 249 = 1601<br>Answer: 1601 (option 2).<br><br><b>Solution (HI):</b><br>सबसे भीतरी कोष्ठक को पहले हल करें।<br>(90 - 60 - 11) = 19<br>{220 - 19} = 201<br>[450 - 201] = 249<br>1850 - 249 = 1601<br>उत्तर: 1601 (विकल्प 2)।"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Simple Interest",
+    "difficulty": "Easy",
+    "q_en": "A certain sum of money amounts to ₹1,700 in 2 years and to ₹2,450 in 3 years at simple interest. Find the annual rate of interest.",
+    "q_hi": "एक निश्चित धनराशि, साधारण ब्याज पर 2 वर्ष में ₹1,700 हो जाती है और 3 वर्ष में ₹2,450 हो जाती है। वार्षिक ब्याज दर ज्ञात कीजिए।",
+    "op_en": [
+      "370%",
+      "385%",
+      "380%",
+      "375%"
+    ],
+    "op_hi": [
+      "370%",
+      "385%",
+      "380%",
+      "375%"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>SI for 1 year = 2450 - 1700 = ₹750.<br>SI for 2 years = ₹1500.<br>Principal = 1700 - 1500 = ₹200.<br>Rate = (750/200) × 100 = 375%.<br>Answer: 375% (option 4).<br><br><b>Solution (HI):</b><br>1 वर्ष का साधारण ब्याज = 2450 - 1700 = ₹750<br>2 वर्ष का ब्याज = ₹1500<br>मूलधन = 1700 - 1500 = ₹200<br>दर = (750/200) × 100 = 375%<br>उत्तर: 375% (विकल्प 4)।"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Number System",
+    "difficulty": "Easy",
+    "q_en": "Find the greatest four-digit number which, when divided by 11, 6 and 13, leaves a remainder of 5 in each case.",
+    "q_hi": "चार अंकों की वह बड़ी से बड़ी संख्या ज्ञात कीजिए, जिसे 11, 6 और 13 से विभाजित करने पर प्रत्येक स्थिति में शेषफल 5 प्राप्त हो।",
+    "op_en": [
+      "9335",
+      "9864",
+      "9443",
+      "9342"
+    ],
+    "op_hi": [
+      "9335",
+      "9864",
+      "9443",
+      "9342"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>LCM(11, 6, 13) = 858.<br>Greatest 4-digit number = 9999. 9999 ÷ 858 gives quotient 11, since 858 × 11 = 9438.<br>9438 is the greatest 4-digit multiple of 858.<br>Required number = 9438 + 5 = 9443.<br>Answer: 9443 (option 3).<br><br><b>Solution (HI):</b><br>LCM(11, 6, 13) = 858<br>चार अंकों की सबसे बड़ी संख्या 9999 है। 9999 ÷ 858 का भागफल 11 है, क्योंकि 858 × 11 = 9438।<br>अतः 858 का सबसे बड़ा चार अंकीय गुणज 9438 है।<br>अभीष्ट संख्या = 9438 + 5 = 9443<br>उत्तर: 9443 (विकल्प 3)।"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Ratio & Proportion",
+    "difficulty": "Easy",
+    "q_en": "If two quantities are ₹1 2/5 and ₹35, find their mean proportional.",
+    "q_hi": "यदि दो राशियाँ ₹1 2/5 और ₹35 हैं, तो उनका माध्यानुपाती ज्ञात कीजिए।",
+    "op_en": [
+      "₹7",
+      "₹12",
+      "₹14",
+      "₹5"
+    ],
+    "op_hi": [
+      "₹7",
+      "₹12",
+      "₹14",
+      "₹5"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>1 2/5 = 7/5.<br>Mean proportional = √(a × b) = √(7/5 × 35) = √49 = 7.<br>Answer: ₹7 (option 1).<br><br><b>Solution (HI):</b><br>1 2/5 = 7/5<br>माध्यानुपाती = √(a × b) = √(7/5 × 35) = √49 = 7<br>उत्तर: ₹7 (विकल्प 1)।"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Percentage",
+    "difficulty": "Easy",
+    "q_en": "In an election with 12000 valid votes, candidate A got 60% of the valid votes and the remaining votes went to candidate B. What is the winning margin in terms of number of votes?",
+    "q_hi": "12000 वैध मतों वाले एक चुनाव में, उम्मीदवार A को 60% वैध मत प्राप्त हुए और शेष मत उम्मीदवार B को प्राप्त हुए। मतों की संख्या में जीत का अंतर कितना है?",
+    "op_en": [
+      "6000",
+      "2400",
+      "4800",
+      "3600"
+    ],
+    "op_hi": [
+      "6000",
+      "2400",
+      "4800",
+      "3600"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>A gets 60% and B gets 40% of the valid votes.<br>Margin = (60 - 40)% of 12000 = 20% of 12000 = 2400.<br>Answer: 2400 (option 2).<br><br><b>Solution (HI):</b><br>A को 60% और B को 40% वैध मत मिले।<br>अंतर = (60 - 40)% × 12000 = 12000 का 20% = 2400<br>उत्तर: 2400 (विकल्प 2)।"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Profit & Loss",
+    "difficulty": "Easy",
+    "q_en": "A person sold an article for ₹477 and earned a profit of 12.5%. What was the cost price (in ₹) of the article?",
+    "q_hi": "एक व्यक्ति ने एक वस्तु ₹477 में बेची और 12.5% का लाभ अर्जित किया। वस्तु का क्रय मूल्य (₹ में) कितना था?",
+    "op_en": [
+      "424",
+      "425",
+      "426",
+      "427"
+    ],
+    "op_hi": [
+      "424",
+      "425",
+      "426",
+      "427"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>CP = SP × 100/(100 + profit%).<br>CP = 477 × 100/112.5 = 477 × 8/9 = 53 × 8 = 424.<br>Answer: ₹424 (option 1).<br><br><b>Solution (HI):</b><br>क्रय मूल्य = विक्रय मूल्य × 100/(100 + लाभ%)<br>क्रय मूल्य = 477 × 100/112.5 = 477 × 8/9 = 53 × 8 = 424<br>उत्तर: ₹424 (विकल्प 1)।"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Simple Interest",
+    "difficulty": "Medium",
+    "q_en": "A sum of money is invested at simple interest. If the sum amounts to ₹35,200 in 4 years and to ₹38,400 in 6 years, what is the annual rate of interest? (rounded off to two decimal places)",
+    "q_hi": "एक धनराशि को साधारण ब्याज पर निवेश किया जाता है। यदि यह धनराशि 4 वर्षों में ₹35,200 हो जाती है और 6 वर्षों में ₹38,400 हो जाती है, तो वार्षिक ब्याज दर क्या है? (दशमलव के दो स्थानों तक पूर्णांकित)",
+    "op_en": [
+      "6.56%",
+      "7.56%",
+      "4.56%",
+      "5.56%"
+    ],
+    "op_hi": [
+      "6.56%",
+      "7.56%",
+      "4.56%",
+      "5.56%"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>SI for 2 years = 38400 - 35200 = ₹3200, so SI per year = ₹1600.<br>SI for 4 years = ₹6400.<br>Principal = 35200 - 6400 = ₹28800.<br>Rate = (1600/28800) × 100 = 5.555…% ≈ 5.56%.<br>Answer: 5.56% (option 4).<br><br><b>Solution (HI):</b><br>2 वर्षों का ब्याज = 38400 - 35200 = ₹3200, अतः प्रति वर्ष ब्याज = ₹1600<br>4 वर्षों का ब्याज = ₹6400<br>मूलधन = 35200 - 6400 = ₹28800<br>दर = (1600/28800) × 100 = 5.555…% ≈ 5.56%<br>उत्तर: 5.56% (विकल्प 4)।"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "q_en": "A student's marks were wrongly entered as 74 instead of 32. Due to this, the average marks of the class increased by 7/2. What is the number of students in the class?",
+    "q_hi": "किसी विद्यार्थी के अंक 32 के बजाय गलती से 74 दर्ज किए गए। इसके कारण कक्षा के औसत अंक में 7/2 की वृद्धि हुई। कक्षा में विद्यार्थियों की संख्या कितनी है?",
+    "op_en": [
+      "9",
+      "16",
+      "12",
+      "5"
+    ],
+    "op_hi": [
+      "9",
+      "16",
+      "12",
+      "5"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Increase in total = 74 - 32 = 42.<br>Increase in average = 42/n = 7/2.<br>n = 42 × 2/7 = 12.<br>Answer: 12 (option 3).<br><br><b>Solution (HI):</b><br>कुल अंकों में वृद्धि = 74 - 32 = 42<br>औसत में वृद्धि = 42/n = 7/2<br>n = 42 × 2/7 = 12<br>उत्तर: 12 (विकल्प 3)।"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Arithmetic",
+    "difficulty": "Medium",
+    "q_en": "The average weight of 50 persons in a group is 70 kg. If the weight of each person decreases by 2 kg and 10 new members with an average weight of 80 kg join the group, find the average weight of all the persons in the group.",
+    "q_hi": "एक समूह में 50 व्यक्तियों का औसत वज़न 70 kg है। यदि प्रत्येक व्यक्ति का वज़न 2 kg कम हो जाता है और 80 kg औसत वज़न वाले 10 नए सदस्य समूह में शामिल हो जाते हैं, तो समूह के सभी व्यक्तियों का औसत वज़न ज्ञात कीजिए।",
+    "op_en": [
+      "68 kg",
+      "70 kg",
+      "75 kg",
+      "72 kg"
+    ],
+    "op_hi": [
+      "68 kg",
+      "70 kg",
+      "75 kg",
+      "72 kg"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Original total = 50 × 70 = 3500 kg<br>After each loses 2 kg: 3500 − 100 = 3400 kg<br>New members add 10 × 80 = 800 kg, so the total is 4200 kg<br>Average = 4200 ÷ 60 = 70 kg<br><br><b>Solution (HI):</b><br>प्रारंभिक कुल वज़न = 50 × 70 = 3500 kg<br>प्रत्येक का 2 kg कम होने पर: 3500 − 100 = 3400 kg<br>नए सदस्य जुड़ने पर: 10 × 80 = 800 kg, अतः कुल = 4200 kg<br>औसत = 4200 ÷ 60 = 70 kg"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Arithmetic",
+    "difficulty": "Medium",
+    "q_en": "The population of a district is 3,50,000, out of which 2,10,000 are males. If 58% of the total population is literate and 36% of the males are literate, find the literacy percentage of females.",
+    "q_hi": "किसी जिले की जनसंख्या 3,50,000 है, जिसमें से 2,10,000 पुरुष हैं। यदि कुल जनसंख्या का 58% साक्षर हैं और 36% पुरुष साक्षर हैं, तो महिलाओं का साक्षरता प्रतिशत ज्ञात कीजिए।",
+    "op_en": [
+      "91%",
+      "88%",
+      "94%",
+      "92%"
+    ],
+    "op_hi": [
+      "91%",
+      "88%",
+      "94%",
+      "92%"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Total literates = 58% of 3,50,000 = 2,03,000<br>Literate males = 36% of 2,10,000 = 75,600<br>Literate females = 2,03,000 − 75,600 = 1,27,400<br>Females = 3,50,000 − 2,10,000 = 1,40,000<br>Female literacy = 1,27,400 ÷ 1,40,000 × 100 = 91%<br><br><b>Solution (HI):</b><br>कुल साक्षर = 3,50,000 का 58% = 2,03,000<br>साक्षर पुरुष = 2,10,000 का 36% = 75,600<br>साक्षर महिलाएँ = 2,03,000 − 75,600 = 1,27,400<br>कुल महिलाएँ = 3,50,000 − 2,10,000 = 1,40,000<br>महिला साक्षरता = 1,27,400 ÷ 1,40,000 × 100 = 91%"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Arithmetic",
+    "difficulty": "Easy",
+    "q_en": "If interest is compounded annually, what will be the total amount payable on a sum of ₹1900 after two years at the rate of 10% per annum?",
+    "q_hi": "यदि ब्याज वार्षिक रूप से संयोजित होता है, तो 10% वार्षिक दर से दो वर्षों के बाद ₹1900 की राशि पर कुल देय राशि कितनी होगी?",
+    "op_en": [
+      "₹2752",
+      "₹2299",
+      "₹3246",
+      "₹3296"
+    ],
+    "op_hi": [
+      "₹2752",
+      "₹2299",
+      "₹3246",
+      "₹3296"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>A = P(1 + r/100)<sup>n</sup><br>A = 1900 × (1.1)<sup>2</sup><br>A = 1900 × 1.21 = ₹2299<br><br><b>Solution (HI):</b><br>मिश्रधन A = P(1 + r/100)<sup>n</sup><br>A = 1900 × (1.1)<sup>2</sup><br>A = 1900 × 1.21 = ₹2299"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Arithmetic",
+    "difficulty": "Easy",
+    "q_en": "A seller offers a single discount of 10% on the marked price of a sofa. If the customer pays ₹18,000 after this discount, find the marked price of the sofa.",
+    "q_hi": "एक विक्रेता किसी सोफे के अंकित मूल्य पर 10% की एकल छूट प्रदान करता है। यदि ग्राहक इस छूट के बाद ₹18,000 का भुगतान करता है, तो सोफे का अंकित मूल्य ज्ञात कीजिए।",
+    "op_en": [
+      "₹20,000",
+      "₹19,800",
+      "₹16,200",
+      "₹18,000"
+    ],
+    "op_hi": [
+      "₹20,000",
+      "₹19,800",
+      "₹16,200",
+      "₹18,000"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Selling price = 90% of the marked price (MP)<br>0.9 × MP = 18,000<br>MP = 18,000 ÷ 0.9 = ₹20,000<br><br><b>Solution (HI):</b><br>विक्रय मूल्य = अंकित मूल्य (MP) का 90%<br>0.9 × MP = 18,000<br>MP = 18,000 ÷ 0.9 = ₹20,000"
+  }
+]
