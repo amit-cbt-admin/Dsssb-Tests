@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796466335076,
+  "updatedAt": 1796500207037,
   "totalStudents": 750,
   "totalSubmissions": 5000,
   "global": [
@@ -319,18 +319,18 @@
       "ts": 161.8
     },
     {
+      "h": "u_vld85t",
+      "n": "रवीन सहवाग",
+      "p": 80.8,
+      "c": 31,
+      "ts": 937.5
+    },
+    {
       "h": "u_1atxky8",
       "n": "Nitin",
       "p": 80.8,
       "c": 2,
       "ts": 24.3
-    },
-    {
-      "h": "u_vld85t",
-      "n": "रवीन सहवाग",
-      "p": 80.7,
-      "c": 34,
-      "ts": 985
     },
     {
       "h": "u_l71kex",
@@ -355,220 +355,6 @@
     }
   ],
   "tests": {
-    "Court Attendant Full Mock 01_english": {
-      "total": 13,
-      "top": [
-        {
-          "h": "u_f9awdv",
-          "n": "Moni Singh",
-          "s": 12.75,
-          "t": 122,
-          "a": 0
-        },
-        {
-          "h": "u_g4kqc",
-          "n": "Vishal",
-          "s": 12.75,
-          "t": 705,
-          "a": 0
-        },
-        {
-          "h": "u_13oziju",
-          "n": "Anjalu",
-          "s": 10.5,
-          "t": 720,
-          "a": 0
-        },
-        {
-          "h": "u_1hb63g3",
-          "n": "Sakshi kaushik",
-          "s": 9.25,
-          "t": 272,
-          "a": 77
-        },
-        {
-          "h": "u_1ld2dz9",
-          "n": "DEEPAK",
-          "s": 9.25,
-          "t": 720,
-          "a": 0
-        },
-        {
-          "h": "u_1ijtxb8",
-          "n": "Manish Mishra",
-          "s": 8.75,
-          "t": 555,
-          "a": 67
-        },
-        {
-          "h": "u_e8wj6e",
-          "n": "Anju",
-          "s": 7.75,
-          "t": 720,
-          "a": 0
-        },
-        {
-          "h": "u_bvboih",
-          "n": "Ritesh Malik",
-          "s": 7.5,
-          "t": 182,
-          "a": 0
-        },
-        {
-          "h": "u_1y00jip",
-          "n": "Dev kumar",
-          "s": 7.25,
-          "t": 305,
-          "a": 73
-        },
-        {
-          "h": "u_1e4dhfh",
-          "n": "Amrish Kabira",
-          "s": 7,
-          "t": 687,
-          "a": 0
-        },
-        {
-          "h": "u_1mn5pjl",
-          "n": "Muskan",
-          "s": 3.75,
-          "t": 637,
-          "a": 40
-        },
-        {
-          "h": "u_1bkpiu1",
-          "n": "Nishu",
-          "s": 2.5,
-          "t": 25,
-          "a": 33
-        },
-        {
-          "h": "u_1nx1tsw",
-          "n": "Ami",
-          "s": 1.25,
-          "t": 53,
-          "a": 0
-        }
-      ]
-    },
-    "Court Attendant Full Mock 01": {
-      "total": 5,
-      "top": [
-        {
-          "h": "u_f9awdv",
-          "n": "Moni",
-          "s": 89.75,
-          "t": 2081,
-          "a": 0
-        },
-        {
-          "h": "u_13oziju",
-          "n": "Anjalu",
-          "s": 87.5,
-          "t": 3701,
-          "a": 0
-        },
-        {
-          "h": "u_1i82xq5",
-          "n": "Chetan",
-          "s": 52.5,
-          "t": 4753,
-          "a": 0
-        },
-        {
-          "h": "u_1wdh071",
-          "n": "dxd evil",
-          "s": 0,
-          "t": 15,
-          "a": 0
-        },
-        {
-          "h": "u_1ld2dz9",
-          "n": "DEEPAK",
-          "s": 0,
-          "t": 19,
-          "a": 0
-        }
-      ]
-    },
-    "Assistant Superintendent Full Mock 03_english_language_and_comprehension": {
-      "total": 2,
-      "top": [
-        {
-          "h": "u_vld85t",
-          "n": "रवीन सहवाग",
-          "s": 18.75,
-          "t": 521,
-          "a": 0
-        },
-        {
-          "h": "u_6j9l4o",
-          "n": "Sahil",
-          "s": 11.5,
-          "t": 541,
-          "a": 68
-        }
-      ]
-    },
-    "Assistant Superintendent Full Mock 05_hindi_language_and_comprehension1": {
-      "total": 4,
-      "top": [
-        {
-          "h": "u_vld85t",
-          "n": "रवीन सहवाग",
-          "s": 12.5,
-          "t": 503,
-          "a": 0
-        },
-        {
-          "h": "u_18q55um",
-          "n": "Shiv",
-          "s": 10,
-          "t": 287,
-          "a": 60
-        },
-        {
-          "h": "u_9a86i",
-          "n": "Aishwarya Deswal",
-          "s": 10,
-          "t": 455,
-          "a": 60
-        },
-        {
-          "h": "u_9q7lp8",
-          "n": "Mohammad Arsalan",
-          "s": 8.75,
-          "t": 398,
-          "a": 0
-        }
-      ]
-    },
-    "Assistant Superintendent Full Mock 05_hindi_language_and_comprehension": {
-      "total": 3,
-      "top": [
-        {
-          "h": "u_vld85t",
-          "n": "रवीन सहवाग",
-          "s": 16.25,
-          "t": 575,
-          "a": 0
-        },
-        {
-          "h": "u_18q55um",
-          "n": "Shiv",
-          "s": 15,
-          "t": 418,
-          "a": 80
-        },
-        {
-          "h": "u_9q7lp8",
-          "n": "Mohammad Arsalan",
-          "s": 12.75,
-          "t": 541,
-          "a": 0
-        }
-      ]
-    },
     "Assistant Superintendent Reasoning": {
       "total": 50,
       "top": [
@@ -853,7 +639,7 @@
       ]
     },
     "Warder_general_intelligence_and_reasoning_ability1": {
-      "total": 44,
+      "total": 45,
       "top": [
         {
           "h": "u_ncf254",
@@ -867,6 +653,13 @@
           "n": "Deepak gupta",
           "s": 20,
           "t": 589,
+          "a": 100
+        },
+        {
+          "h": "u_jhfpcn",
+          "n": "Aman",
+          "s": 20,
+          "t": 619,
           "a": 100
         },
         {
@@ -1022,13 +815,6 @@
           "s": 18,
           "t": 1048,
           "a": 100
-        },
-        {
-          "h": "u_1yjtv38",
-          "n": "Sajid",
-          "s": 17.75,
-          "t": 431,
-          "a": 0
         }
       ]
     },
@@ -1980,6 +1766,46 @@
         }
       ]
     },
+    "Court Attendant Full Mock 01": {
+      "total": 5,
+      "top": [
+        {
+          "h": "u_f9awdv",
+          "n": "Moni",
+          "s": 89.75,
+          "t": 2081,
+          "a": 0
+        },
+        {
+          "h": "u_13oziju",
+          "n": "Anjalu",
+          "s": 87.5,
+          "t": 3701,
+          "a": 0
+        },
+        {
+          "h": "u_1i82xq5",
+          "n": "Chetan",
+          "s": 52.5,
+          "t": 4753,
+          "a": 0
+        },
+        {
+          "h": "u_1wdh071",
+          "n": "dxd evil",
+          "s": 0,
+          "t": 15,
+          "a": 0
+        },
+        {
+          "h": "u_1ld2dz9",
+          "n": "DEEPAK",
+          "s": 0,
+          "t": 19,
+          "a": 0
+        }
+      ]
+    },
     "Court Attendant Full Mock 04_hindi1": {
       "total": 3,
       "top": [
@@ -2565,7 +2391,7 @@
       ]
     },
     "Warder_english_language_and_comprehension1": {
-      "total": 42,
+      "total": 43,
       "top": [
         {
           "h": "u_1digdl6",
@@ -2673,6 +2499,13 @@
           "a": 72
         },
         {
+          "h": "u_14kh03j",
+          "n": "Guru",
+          "s": 11.5,
+          "t": 642,
+          "a": 68
+        },
+        {
           "h": "u_1qmb0x5",
           "n": "shyo",
           "s": 11.25,
@@ -2734,13 +2567,6 @@
           "s": 9.75,
           "t": 367,
           "a": 0
-        },
-        {
-          "h": "u_a2sokk",
-          "n": "Sumit Gaur",
-          "s": 9.5,
-          "t": 527,
-          "a": 65
         }
       ]
     },
@@ -4035,6 +3861,95 @@
         }
       ]
     },
+    "Court Attendant Full Mock 01_english": {
+      "total": 12,
+      "top": [
+        {
+          "h": "u_f9awdv",
+          "n": "Moni Singh",
+          "s": 12.75,
+          "t": 122,
+          "a": 0
+        },
+        {
+          "h": "u_g4kqc",
+          "n": "Vishal",
+          "s": 12.75,
+          "t": 705,
+          "a": 0
+        },
+        {
+          "h": "u_13oziju",
+          "n": "Anjalu",
+          "s": 10.5,
+          "t": 720,
+          "a": 0
+        },
+        {
+          "h": "u_1hb63g3",
+          "n": "Sakshi kaushik",
+          "s": 9.25,
+          "t": 272,
+          "a": 77
+        },
+        {
+          "h": "u_1ijtxb8",
+          "n": "Manish Mishra",
+          "s": 8.75,
+          "t": 555,
+          "a": 67
+        },
+        {
+          "h": "u_e8wj6e",
+          "n": "Anju",
+          "s": 7.75,
+          "t": 720,
+          "a": 0
+        },
+        {
+          "h": "u_bvboih",
+          "n": "Ritesh Malik",
+          "s": 7.5,
+          "t": 182,
+          "a": 0
+        },
+        {
+          "h": "u_1y00jip",
+          "n": "Dev kumar",
+          "s": 7.25,
+          "t": 305,
+          "a": 73
+        },
+        {
+          "h": "u_1e4dhfh",
+          "n": "Amrish Kabira",
+          "s": 7,
+          "t": 687,
+          "a": 0
+        },
+        {
+          "h": "u_1mn5pjl",
+          "n": "Muskan",
+          "s": 3.75,
+          "t": 637,
+          "a": 40
+        },
+        {
+          "h": "u_1bkpiu1",
+          "n": "Nishu",
+          "s": 2.5,
+          "t": 25,
+          "a": 33
+        },
+        {
+          "h": "u_1nx1tsw",
+          "n": "Ami",
+          "s": 1.25,
+          "t": 53,
+          "a": 0
+        }
+      ]
+    },
     "Court Attendant Full Mock 05_general_awareness1": {
       "total": 7,
       "top": [
@@ -4376,7 +4291,7 @@
       ]
     },
     "Peon_hindi1": {
-      "total": 32,
+      "total": 33,
       "top": [
         {
           "h": "u_16lh5br",
@@ -4426,6 +4341,13 @@
           "s": 7.5,
           "t": 108,
           "a": 0
+        },
+        {
+          "h": "u_jhfpcn",
+          "n": "Aman",
+          "s": 7.5,
+          "t": 111,
+          "a": 80
         },
         {
           "h": "u_vivy2m",
@@ -4545,24 +4467,24 @@
           "s": 3.75,
           "t": 126,
           "a": 50
-        },
-        {
-          "h": "u_rw8zf5",
-          "n": "Deepak",
-          "s": 3.75,
-          "t": 139,
-          "a": 50
         }
       ]
     },
     "Peon_hindi": {
-      "total": 17,
+      "total": 18,
       "top": [
         {
           "h": "u_vivy2m",
           "n": "Amit yadav",
           "s": 15,
           "t": 173,
+          "a": 100
+        },
+        {
+          "h": "u_jhfpcn",
+          "n": "Aman",
+          "s": 15,
+          "t": 216,
           "a": 100
         },
         {
@@ -13195,6 +13117,32 @@
         }
       ]
     },
+    "Assistant Superintendent Full Mock 05_hindi_language_and_comprehension1": {
+      "total": 3,
+      "top": [
+        {
+          "h": "u_18q55um",
+          "n": "Shiv",
+          "s": 10,
+          "t": 287,
+          "a": 60
+        },
+        {
+          "h": "u_9a86i",
+          "n": "Aishwarya Deswal",
+          "s": 10,
+          "t": 455,
+          "a": 60
+        },
+        {
+          "h": "u_9q7lp8",
+          "n": "Mohammad Arsalan",
+          "s": 8.75,
+          "t": 398,
+          "a": 0
+        }
+      ]
+    },
     "Assistant Superintendent Full Mock 06": {
       "total": 4,
       "top": [
@@ -13586,6 +13534,25 @@
           "n": "Sagar Chaudhary",
           "s": 124,
           "t": 6037,
+          "a": 0
+        }
+      ]
+    },
+    "Assistant Superintendent Full Mock 05_hindi_language_and_comprehension": {
+      "total": 2,
+      "top": [
+        {
+          "h": "u_18q55um",
+          "n": "Shiv",
+          "s": 15,
+          "t": 418,
+          "a": 80
+        },
+        {
+          "h": "u_9q7lp8",
+          "n": "Mohammad Arsalan",
+          "s": 12.75,
+          "t": 541,
           "a": 0
         }
       ]
@@ -18310,6 +18277,18 @@
         }
       ]
     },
+    "Assistant Superintendent Full Mock 03_english_language_and_comprehension": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_6j9l4o",
+          "n": "Sahil",
+          "s": 11.5,
+          "t": 541,
+          "a": 68
+        }
+      ]
+    },
     "ASO PYQ FULL MOCK 03(ENG MED)": {
       "total": 1,
       "top": [
@@ -18736,6 +18715,49 @@
           "s": 2.75,
           "t": 194,
           "a": 44
+        }
+      ]
+    },
+    "DSSSB Domestic Science Teacher – 4 November 2026, Shift 1 (9:00 AM–11:00 AM)_english_language_and_comprehension": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_fm0akq",
+          "n": "AMIT KUMAR",
+          "s": 10,
+          "t": 302,
+          "a": 60
+        }
+      ]
+    },
+    "DSSSB Domestic Science Teacher – 4 November 2026, Shift 1 (9:00 AM–11:00 AM)_general_awareness": {
+      "total": 2,
+      "top": [
+        {
+          "h": "u_fm0akq",
+          "n": "AMIT KUMAR",
+          "s": 6.5,
+          "t": 128,
+          "a": 47
+        },
+        {
+          "h": "u_1vvs0ca",
+          "n": "krishna",
+          "s": 0,
+          "t": 18,
+          "a": 0
+        }
+      ]
+    },
+    "SMART_MOCK_1796491531976": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_fm0akq",
+          "n": "AMIT KUMAR",
+          "s": 1.25,
+          "t": 483,
+          "a": 30
         }
       ]
     }
