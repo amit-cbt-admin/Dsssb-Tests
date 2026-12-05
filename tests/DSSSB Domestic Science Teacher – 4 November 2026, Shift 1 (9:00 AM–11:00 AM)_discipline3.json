@@ -1,0 +1,422 @@
+[
+  {
+    "section": "Discipline3",
+    "topic": "Business Studies",
+    "difficulty": "Medium",
+    "q_en": "A plant manager diverts water beyond her department’s approved allocation to increase its short-term output, leaving other departments with less than their allocated share. Which principle of business ethics is primarily violated?",
+    "q_hi": "एक संयंत्र प्रबंधक अपने विभाग के अल्पकालिक उत्पादन को बढ़ाने के लिए स्वीकृत आवंटन से अधिक जल अपने विभाग की ओर मोड़ देती है, जिससे अन्य विभागों को उनके आवंटित हिस्से से कम जल मिलता है। व्यावसायिक नैतिकता के किस सिद्धांत का मुख्य रूप से उल्लंघन होता है?",
+    "op_en": [
+      "Transparency, which requires open and honest disclosure of business information",
+      "Confidentiality, which requires protecting sensitive organisational information from disclosure",
+      "Due diligence, which requires reasonable care before making a business decision",
+      "Distributive justice, which requires resources to be shared fairly among stakeholders"
+    ],
+    "op_hi": [
+      "पारदर्शिता, जिसमें व्यावसायिक जानकारी का खुला और ईमानदार प्रकटीकरण आवश्यक है",
+      "गोपनीयता, जिसमें संवेदनशील संगठनात्मक जानकारी को प्रकटीकरण से सुरक्षित रखना आवश्यक है",
+      "सम्यक तत्परता (ड्यू डिलिजेंस), जिसमें व्यावसायिक निर्णय लेने से पहले उचित सावधानी आवश्यक है",
+      "वितरणात्मक न्याय, जिसमें संसाधनों का हितधारकों के बीच न्यायसंगत बँटवारा आवश्यक है"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>The manager took more than her approved share of a common resource (water), so other departments got less than their fair allocation.<br>This is unfair allocation of shared resources, which violates distributive justice: benefits and burdens/resources must be divided fairly among stakeholders.<br>Transparency, confidentiality and due diligence deal with disclosure, information protection and care in decision-making, not with fair sharing of resources.<br><br><b>Solution (HI):</b><br>प्रबंधक ने साझा संसाधन (जल) में से अपने स्वीकृत हिस्से से अधिक ले लिया, जिससे अन्य विभागों को उनका उचित हिस्सा नहीं मिला।<br>यह संसाधनों के अनुचित बँटवारे का मामला है, अतः वितरणात्मक न्याय (Distributive justice) का उल्लंघन है, जिसके अनुसार संसाधनों का हितधारकों में न्यायसंगत वितरण होना चाहिए।<br>पारदर्शिता, गोपनीयता और ड्यू डिलिजेंस का संबंध सूचना प्रकटीकरण, सूचना-सुरक्षा और निर्णय में सावधानी से है।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Financial Literacy",
+    "difficulty": "Medium",
+    "q_en": "Which type of mutual fund should an investor consider who seeks a combination of regular income and potential capital appreciation?",
+    "q_hi": "नियमित आय और संभावित पूंजी वृद्धि का संयोजन चाहने वाले निवेशक को किस प्रकार के म्यूचुअल फंड (mutual fund) पर विचार करना चाहिए?",
+    "op_en": [
+      "Income Fund",
+      "Balanced/Hybrid Fund",
+      "Growth Fund",
+      "Aggressive Equity Fund"
+    ],
+    "op_hi": [
+      "इनकम फंड (Income Fund)",
+      "बैलेंस्ड/हाइब्रिड फंड (Balanced/Hybrid Fund)",
+      "ग्रोथ फंड (Growth Fund)",
+      "एग्रेसिव इक्विटी फंड (Aggressive Equity Fund)"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>A Balanced/Hybrid fund invests in both debt and equity.<br>The debt portion provides regular income, while the equity portion offers capital appreciation, giving a mix of both objectives.<br>Income funds focus mainly on regular income; growth and aggressive equity funds focus mainly on capital growth with higher risk.<br><br><b>Solution (HI):</b><br>बैलेंस्ड/हाइब्रिड फंड ऋण (debt) और इक्विटी दोनों में निवेश करता है।<br>ऋण भाग से नियमित आय और इक्विटी भाग से पूंजी वृद्धि मिलती है, इसलिए दोनों उद्देश्यों का संयोजन प्राप्त होता है।<br>इनकम फंड मुख्यतः नियमित आय पर तथा ग्रोथ/एग्रेसिव इक्विटी फंड मुख्यतः पूंजी वृद्धि पर केंद्रित होते हैं।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Environment",
+    "difficulty": "Easy",
+    "q_en": "In urban construction projects, how do green building guidelines generally address rainwater harvesting?",
+    "q_hi": "शहरी निर्माण परियोजनाओं में, ग्रीन बिल्डिंग दिशानिर्देश सामान्यतः वर्षा जल संचयन को कैसे संबोधित करते हैं?",
+    "op_en": [
+      "They suggest using rainwater only for landscaping.",
+      "They recommend collecting and storing rainwater on site.",
+      "They require rainwater to be discharged into the sewer.",
+      "They propose using rainwater only for cooling towers."
+    ],
+    "op_hi": [
+      "वे केवल भूदृश्य निर्माण के लिए वर्षा जल का उपयोग करने का सुझाव देते हैं।",
+      "वे वर्षा जल को साइट पर संग्रहीत और संचित करने की अनुशंसा करते हैं।",
+      "वे वर्षा जल को सीवर में निस्सरित करने की आवश्यकता बताते हैं।",
+      "वे केवल शीतलन टावरों के लिए वर्षा जल का उपयोग करने का प्रस्ताव रखते हैं।"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Green building rating systems (e.g., GRIHA, IGBC, LEED) recommend capturing and storing rainwater on site, for reuse or groundwater recharge.<br>This reduces dependence on municipal supply and storm-water runoff. Use is not limited to only landscaping or cooling towers, and discharging it into sewers defeats the purpose.<br><br><b>Solution (HI):</b><br>ग्रीन बिल्डिंग रेटिंग प्रणालियाँ (जैसे GRIHA, IGBC, LEED) वर्षा जल को साइट पर ही एकत्र और संचित करने की अनुशंसा करती हैं, ताकि उसका पुनः उपयोग या भूजल पुनर्भरण हो सके।<br>इससे नगरपालिका जल पर निर्भरता और जल-बहाव घटता है। उपयोग केवल भूदृश्य या शीतलन टावरों तक सीमित नहीं है, और सीवर में बहाना इसके उद्देश्य के विपरीत है।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Banking",
+    "difficulty": "Easy",
+    "q_en": "What is the main feature of IMPS that distinguishes it from other payment systems?",
+    "q_hi": "IMPS की मुख्य विशेषता क्या है, जो इसे अन्य भुगतान प्रणालियों से पृथक करती है?",
+    "op_en": [
+      "Batch processing",
+      "24x7 instant fund transfer",
+      "Scheduled payment",
+      "Cheque clearing"
+    ],
+    "op_hi": [
+      "बैच प्रोसेसिंग (Batch processing)",
+      "24x7 इंस्टेंट फंड ट्रांसफर (instant fund transfer)",
+      "शेड्यूल पेमेंट (Scheduled payment)",
+      "चेक क्लियरिंग (Cheque clearing)"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>IMPS (Immediate Payment Service), run by NPCI since 2010, allows real-time interbank fund transfer 24x7, including holidays.<br>Batch processing is a feature of NEFT, and cheque clearing is done through CTS, so instant round-the-clock transfer is IMPS's distinguishing feature.<br><br><b>Solution (HI):</b><br>IMPS (तत्काल भुगतान सेवा), जिसे NPCI वर्ष 2010 से संचालित करता है, अवकाश सहित 24x7 तत्काल अंतर-बैंक फंड ट्रांसफर की सुविधा देती है।<br>बैच प्रोसेसिंग NEFT की विशेषता है और चेक क्लियरिंग CTS द्वारा होती है, अतः चौबीसों घंटे तत्काल ट्रांसफर ही IMPS की विशिष्ट पहचान है।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Textiles",
+    "difficulty": "Easy",
+    "q_en": "The purpose of colour fastness testing in textiles is to determine what?",
+    "q_hi": "वस्त्रों में रंग स्थायित्व परीक्षण (colour fastness testing) का प्रयोजन क्या निर्धारित करना है?",
+    "op_en": [
+      "The ability of a dyed fabric to resist fading or colour bleeding during use",
+      "The yarn count and fabric weight",
+      "The moisture absorption rate of the material",
+      "The elasticity and strength of the fibres"
+    ],
+    "op_hi": [
+      "उपयोग के दौरान रंजित कपड़े की विवर्णता या वर्णोत्सर्जन का प्रतिरोध करने की क्षमता",
+      "सूत की संख्या और कपड़े का वजन",
+      "सामग्री की आर्द्रता अवशोषण दर",
+      "रेशों की प्रत्यास्थता और सामर्थ्य"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Colour fastness is the resistance of a dyed/printed fabric's colour to fading or bleeding when exposed to washing, light, rubbing (crocking), perspiration, etc.<br>Yarn count, moisture absorption and fibre strength are measured by other tests.<br><br><b>Solution (HI):</b><br>रंग स्थायित्व (colour fastness) रंगे/छपे कपड़े के रंग का धुलाई, प्रकाश, रगड़, पसीने आदि के प्रभाव में फीका पड़ने या रंग छोड़ने (bleeding) के प्रति प्रतिरोध है।<br>सूत संख्या, आर्द्रता अवशोषण तथा रेशों की सामर्थ्य अन्य परीक्षणों से मापी जाती है।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Quality Control",
+    "difficulty": "Medium",
+    "q_en": "A factory measures the diameters of 500 manufactured components and groups these measurements into continuous intervals. Which quality control tool displays the frequency distribution of these measurements?",
+    "q_hi": "एक कारखाना 500 निर्मित घटकों के व्यास को मापता है और इन मापों को संतत अंतरालों में वर्गीकृत करता है। कौन-सा गुणवत्ता नियंत्रण टूल इन मापों के बारंबारता बंटन को प्रदर्शित करता है?",
+    "op_en": [
+      "Cause-and-effect diagram",
+      "Pareto chart",
+      "Histogram",
+      "Process flowchart"
+    ],
+    "op_hi": [
+      "कारण-और-प्रभाव आरेख (Cause-and-effect diagram)",
+      "पैरेटो चार्ट (Pareto chart)",
+      "आयतचित्र (Histogram)",
+      "प्रक्रिया प्रवाह-संचित्र (Process flowchart)"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>A histogram shows the frequency distribution of continuous data grouped into class intervals, with adjacent bars and no gaps.<br>A Pareto chart ranks categories (defect types) by frequency; a cause-and-effect diagram lists possible causes; a flowchart shows process steps.<br><br><b>Solution (HI):</b><br>आयतचित्र (Histogram) संतत आँकड़ों को वर्ग-अंतरालों में समूहित कर उनका बारंबारता बंटन सटे हुए आयतों द्वारा दर्शाता है।<br>पैरेटो चार्ट श्रेणियों (दोष प्रकारों) को बारंबारता के क्रम में दिखाता है, कारण-प्रभाव आरेख संभावित कारण दर्शाता है और फ्लोचार्ट प्रक्रिया के चरण दिखाता है।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Quality Control",
+    "difficulty": "Medium",
+    "q_en": "A supervisor plots the weights of 500 packed bags and obtains a chart that shows two separate peaks instead of one central peak. What does this shape indicate about the packing operation?",
+    "q_hi": "एक पर्यवेक्षक 500 पैक किए गए थैलों के भार का आलेख बनाता है और एक ऐसा चार्ट प्राप्त करता है जिसमें एक केंद्रीय शिखर (central peak) के स्थान पर दो पृथक शिखर प्राप्त होते हैं। यह आकृति पैकिंग कार्य के संबंध में क्या संकेत देती है?",
+    "op_en": [
+      "The process is stable and correctly centred on the specified target weight",
+      "Two different machines or settings are feeding a combined output stream",
+      "The weighing instrument was incorrectly calibrated throughout the process",
+      "The sample taken was too small for any meaningful pattern to appear"
+    ],
+    "op_hi": [
+      "प्रक्रिया स्थायी है और निर्दिष्ट लक्ष्य भार पर सही ढंग से केंद्रित है",
+      "दो भिन्न मशीनें या सेटिंग्स एक संयुक्त आउटपुट स्ट्रीम का संभरण (feeding) कर रही हैं",
+      "पूरी प्रक्रिया के दौरान तोलन यंत्र (weighing instrument) को गलत तरीके से अंशांकित किया गया है",
+      "कोई भी सार्थक पैटर्न प्रकट होने के लिए लिया गया नमूना बहुत छोटा था"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Two peaks indicate a bimodal (double-peaked) histogram.<br>It usually means the data come from two different sources (two machines, operators, shifts or settings) mixed into one output stream, each with its own mean.<br>A stable centred process gives one bell-shaped peak; a calibration error would shift the whole distribution, not split it; 500 is a large enough sample.<br><br><b>Solution (HI):</b><br>दो शिखर द्विबहुलकी (bimodal) आयतचित्र दर्शाते हैं।<br>इसका सामान्य अर्थ है कि आँकड़े दो अलग स्रोतों (दो मशीनें, संचालक, पाली या सेटिंग्स) से आकर एक ही आउटपुट में मिल रहे हैं, जिनके माध्य अलग-अलग हैं।<br>स्थिर व केंद्रित प्रक्रिया में एक घंटाकार शिखर होता है; अंशांकन त्रुटि पूरे बंटन को खिसकाती है, विभाजित नहीं करती; 500 का नमूना पर्याप्त बड़ा है।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Design",
+    "difficulty": "Easy",
+    "q_en": "Which of the following options best describes design in everyday life?",
+    "q_hi": "निम्नलिखित में से कौन-सा विकल्प, दैनिक जीवन में डिजाइन का सर्वोत्तम ढंग से वर्णन करता है?",
+    "op_en": [
+      "It involves creating practical solutions for daily activities",
+      "It involves using technology to improve daily products",
+      "It involves applying artistic principles to everyday objects",
+      "It involves improving the visual appeal of everyday objects"
+    ],
+    "op_hi": [
+      "इसमें दैनिक गतिविधियों के लिए व्यावहारिक समाधान तैयार किया जाता है",
+      "इसमें दैनिक उत्पादों को बेहतर बनाने के लिए प्रौद्योगिकी का उपयोग किया जाता है",
+      "इसमें दैनिक वस्तुओं पर कलात्मक सिद्धांत प्रयुक्त किया जाता है",
+      "इसमें दैनिक वस्तुओं के दृश्य आकर्षण में सुधार किया जाता है"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Design in everyday life is essentially problem-solving: creating practical, functional solutions that make daily activities easier (e.g., a well-designed handle, chair or kitchen tool).<br>Technology, artistic principles and visual appeal are only parts of design; the broadest and best description is creating practical solutions.<br><br><b>Solution (HI):</b><br>दैनिक जीवन में डिज़ाइन मूलतः समस्या-समाधान है, अर्थात् दैनिक गतिविधियों को सरल बनाने के लिए व्यावहारिक एवं उपयोगी समाधान तैयार करना (जैसे सुविधाजनक हैंडल, कुर्सी, रसोई उपकरण)।<br>प्रौद्योगिकी, कलात्मक सिद्धांत और दृश्य आकर्षण डिज़ाइन के अंग मात्र हैं; सर्वोत्तम वर्णन व्यावहारिक समाधान तैयार करना है।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Home Science",
+    "difficulty": "Medium",
+    "q_en": "In evaluating a domestic interior, which criterion most effectively reflects the purpose of design from a functional point of view?",
+    "q_hi": "घरेलू इंटीरियर का मूल्यांकन करने में, कौन-सा मानदंड, कार्यात्मक दृष्टिकोण से डिजाइन के उद्देश्य को सबसे प्रभावी ढंग से दर्शाता है?",
+    "op_en": [
+      "How the selection of materials enhances the perceived quality of the interior",
+      "How wall and curtain colours create visual harmony within the interior",
+      "How the arrangement of furniture facilitates circulation and daily activities",
+      "How upholstery patterns reinforce the visual appearance of the interior"
+    ],
+    "op_hi": [
+      "सामग्री का चयन, इंटीरियर की प्रत्यक्षीकृत गुणवत्ता को कैसे बढ़ाता है",
+      "दीवार और पर्दे के रंग, इंटीरियर के भीतर दृश्य संगति का निर्माण कैसे करते हैं",
+      "फर्नीचर की व्यवस्था संचलन और दैनिक गतिविधियों को कैसे सुगम बनाती है",
+      "अपहोल्स्ट्री पैटर्न इंटीरियर के दृश्य स्वरूप को कैसे सुदृढ़ करते हैं"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Functional design is judged by how well the space serves its users: ease of movement (circulation) and convenience of daily activities. Furniture arrangement directly decides traffic paths and work convenience.<br>Materials, colours and upholstery patterns mainly concern aesthetics and visual appeal.<br>Answer: option 3.<br><br><b>Solution (HI):</b><br>कार्यात्मक डिजाइन का मूल्यांकन इस आधार पर होता है कि स्थान उपयोगकर्ता के लिए कितना सुविधाजनक है, अर्थात आवागमन (संचलन) और दैनिक कार्य कितनी आसानी से हो पाते हैं। फर्नीचर की व्यवस्था ही आवागमन के मार्ग और कार्य-सुविधा तय करती है।<br>सामग्री, रंग और अपहोल्स्ट्री पैटर्न मुख्यतः सौंदर्य (दृश्य आकर्षण) से संबंधित हैं।<br>उत्तर: विकल्प 3।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Entrepreneurship",
+    "difficulty": "Medium",
+    "q_en": "A startup founder finds that customers are using the product in a way different from its original purpose, and modifies the products accordingly. Which entrepreneurial competency is shown here?",
+    "q_hi": "एक स्टार्टअप संस्थापक यह पाता है कि ग्राहक, उत्पाद का उपयोग उसके मूल उद्देश्य से भिन्न तरीके से कर रहे हैं, और वह उसी के अनुसार अपने उत्पादों में संशोधन करता है। यहाँ किस उद्यम सक्षमता को दर्शाया गया है?",
+    "op_en": [
+      "Delegating all product-related decisions to competitors",
+      "Adaptability and opportunity recognition",
+      "Relying only on historical sales forecasts",
+      "Rigid adherence to the original business model"
+    ],
+    "op_hi": [
+      "उत्पाद संबंधी सभी निर्णयों को प्रतिस्पर्धियों को सौंपना",
+      "अनुकूलनशीलता और अवसर की पहचान",
+      "केवल ऐतिहासिक बिक्री पूर्वानुमानों पर निर्भरता",
+      "मूल व्यवसाय मॉडल का कठोरता से अनुपालन"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>The founder notices a new pattern of customer use (recognising an opportunity) and changes the product to fit it (adaptability). This is a key entrepreneurial competency, often called a 'pivot'.<br>The other options describe rigidity or poor decision-making.<br>Answer: option 2.<br><br><b>Solution (HI):</b><br>संस्थापक ने ग्राहकों के उपयोग के नए तरीके को पहचाना (अवसर की पहचान) और उसके अनुसार उत्पाद में बदलाव किया (अनुकूलनशीलता)। यह एक प्रमुख उद्यमी सक्षमता है, जिसे 'पिवट' (pivot) भी कहा जाता है।<br>अन्य विकल्प कठोरता या गलत निर्णय-प्रक्रिया दर्शाते हैं।<br>उत्तर: विकल्प 2।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Management",
+    "difficulty": "Medium",
+    "q_en": "Two branches of the same company adopt different organisational structures because they face considerably different operating environments. Which management approach supports this decision?",
+    "q_hi": "एक ही कंपनी की दो शाखाएँ अलग-अलग संगठनात्मक संरचनाएँ अपनाती हैं क्योंकि उन्हें काफी अलग-अलग परिचालन परिवेश का सामना करना पड़ता है। कौन-सा प्रबंधन दृष्टिकोण इस निर्णय का सपोर्ट करता है?",
+    "op_en": [
+      "Bureaucratic Approach",
+      "Quantitative Approach",
+      "Human Relations Approach",
+      "Contingency Approach"
+    ],
+    "op_hi": [
+      "नौकरशाही दृष्टिकोण (Bureaucratic Approach)",
+      "मात्रात्मक दृष्टिकोण (Quantitative Approach)",
+      "मानव संबंध दृष्टिकोण (Human Relations Approach)",
+      "आकस्मिकता दृष्टिकोण (Contingency Approach)"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>The Contingency (situational) Approach holds that there is no single best way to manage. The right structure depends on the situation, such as the environment, technology and size.<br>So different environments justify different structures in the two branches.<br>Answer: option 4.<br><br><b>Solution (HI):</b><br>आकस्मिकता (परिस्थितिजन्य) दृष्टिकोण के अनुसार प्रबंधन का कोई एक सर्वोत्तम तरीका नहीं होता। उचित संरचना परिस्थिति (परिवेश, तकनीक, आकार आदि) पर निर्भर करती है।<br>इसलिए अलग-अलग परिवेश में दोनों शाखाओं का अलग-अलग संरचना अपनाना उचित है।<br>उत्तर: विकल्प 4।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Human Resource Management",
+    "difficulty": "Medium",
+    "q_en": "An organisation wants trainees to learn a technical skill in such a way that they first watch an expert performing the task and then practise it themselves. Which training method is suitable for this?",
+    "q_hi": "एक संगठन चाहता है कि प्रशिक्षु किसी तकनीकी कौशल को इस तरह सीखें कि पहले वे किसी विशेषज्ञ को वह काम करते हुए देखें और फिर स्वयं उसका अभ्यास करें। इसके लिए कौन-सी प्रशिक्षण विधि उपयुक्त है?",
+    "op_en": [
+      "Conference method",
+      "Panel discussion",
+      "Demonstration method",
+      "Lecture method"
+    ],
+    "op_hi": [
+      "सम्मेलन विधि (Conference method)",
+      "पैनल चर्चा (Panel discussion)",
+      "प्रदर्शन विधि (Demonstration method)",
+      "व्याख्यान विधि (Lecture method)"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>In the demonstration method, an expert performs the task step by step while trainees observe, and then the trainees practise it. This makes it ideal for practical and technical skills.<br>Conference, panel discussion and lecture methods are mainly verbal and theoretical.<br>Answer: option 3.<br><br><b>Solution (HI):</b><br>प्रदर्शन विधि में विशेषज्ञ कार्य को चरणबद्ध रूप से करके दिखाता है, प्रशिक्षु उसे देखते हैं और फिर स्वयं अभ्यास करते हैं। इसलिए यह व्यावहारिक/तकनीकी कौशल सिखाने के लिए सबसे उपयुक्त है।<br>सम्मेलन, पैनल चर्चा और व्याख्यान विधियाँ मुख्यतः मौखिक और सैद्धांतिक हैं।<br>उत्तर: विकल्प 3।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Quality Management",
+    "difficulty": "Medium",
+    "q_en": "A manufacturer finds that its products conform to technical specifications, but consumers do not find them suitable for their needs. Which aspect of quality is the firm failing to address?",
+    "q_hi": "एक निर्माता को पता चलता है कि उसके उत्पाद तकनीकी विनिर्देशों के अनुरूप हैं, लेकिन उपभोक्ता उन्हें अपनी आवश्यकता के अनुरूप ठीक नहीं पाते। फर्म गुणवत्ता के किस पहलू का समाधान करने में असफल हो रही है?",
+    "op_en": [
+      "Fitness for use",
+      "Conformance to specifications",
+      "Inspection efficiency",
+      "Statistical process stability"
+    ],
+    "op_hi": [
+      "उपयोग के लिए उपयुक्तता",
+      "विनिर्देशों का अनुपालन",
+      "निरीक्षण दक्षता",
+      "सांख्यिकीय प्रक्रिया स्थिरता"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Juran defined quality as 'fitness for use', meaning the product must meet the customer's needs.<br>The products already conform to specifications (Crosby's view of quality), yet they fail to satisfy users.<br>So the gap lies in fitness for use.<br>Answer: option 1.<br><br><b>Solution (HI):</b><br>जुरान (Juran) ने गुणवत्ता को 'उपयोग के लिए उपयुक्तता' (fitness for use) के रूप में परिभाषित किया, अर्थात उत्पाद को ग्राहक की आवश्यकता पूरी करनी चाहिए।<br>यहाँ उत्पाद विनिर्देशों के अनुरूप तो हैं, फिर भी उपभोक्ता की आवश्यकता पूरी नहीं करते।<br>अतः कमी उपयोग के लिए उपयुक्तता में है।<br>उत्तर: विकल्प 1।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Quality Management",
+    "difficulty": "Easy",
+    "q_en": "A manufacturing supervisor uses a check sheet to record machine breakdowns shift-wise. What is the supervisor aiming to achieve?",
+    "q_hi": "एक विनिर्माण पर्यवेक्षक शिफ्ट के अनुसार मशीन के खराब होने को दर्ज करने के लिए एक चेक शीट का उपयोग करता है। पर्यवेक्षक का लक्ष्य क्या प्राप्त करना है?",
+    "op_en": [
+      "To directly measure the individual operational efficiency of employees at the workplace",
+      "To maintain a complete historical record of all routine maintenance activities",
+      "To identify recurring patterns and trends of equipment failures across different shifts",
+      "To ensure that immediate mechanical repairs are completed without any delay"
+    ],
+    "op_hi": [
+      "प्रत्यक्ष रूप से कार्यस्थल पर कर्मचारियों की व्यक्तिगत परिचालन दक्षता का मापन करना",
+      "सभी नियमित अनुरक्षण गतिविधियों का एक पूर्ण ऐतिहासिक रिकॉर्ड बनाए रखना",
+      "विभिन्न शिफ्टों में उपकरण विफलताओं के आवर्ती पैटर्न और प्रवृत्तियों की पहचान करना",
+      "यह सुनिश्चित करना कि बिना किसी विलंब के तत्काल यांत्रिक मरम्मत पूरी हो जाए"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>A check sheet is one of the 7 basic quality tools. It is a structured form for tallying how often an event occurs by category, here by shift.<br>Its purpose is to collect data that reveals patterns and trends, such as more breakdowns in a particular shift.<br>Answer: option 3.<br><br><b>Solution (HI):</b><br>चेक शीट गुणवत्ता के 7 मूल उपकरणों (7 QC tools) में से एक है। यह किसी घटना की आवृत्ति को श्रेणी के अनुसार (यहाँ शिफ्ट के अनुसार) दर्ज करने का संरचित प्रपत्र है।<br>इसका उद्देश्य ऐसे आँकड़े एकत्र करना है जिनसे आवर्ती पैटर्न/प्रवृत्तियाँ पहचानी जा सकें, जैसे किसी विशेष शिफ्ट में अधिक खराबी।<br>उत्तर: विकल्प 3।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Organisational Behaviour",
+    "difficulty": "Medium",
+    "q_en": "An employee strongly believes that environmental sustainability is important, but works for a company whose practices he considers harmful to the environment. The resulting psychological discomfort reflects _____________.",
+    "q_hi": "एक कर्मचारी का दृढ़ विश्वास है कि पर्यावरणीय संधारणीयता महत्वपूर्ण है, लेकिन वह एक ऐसी कंपनी के लिए काम करता है जिसके तौर-तरीकों को वह पर्यावरण के लिए हानिकारक मानता है। परिणामी मनोवैज्ञानिक असहजता _____________ को दर्शाती है।",
+    "op_en": [
+      "Social facilitation",
+      "Cognitive dissonance",
+      "Operant conditioning",
+      "Selective perception"
+    ],
+    "op_hi": [
+      "सामाजिक सुगमीकरण (Social facilitation)",
+      "संज्ञानात्मक विसंगति (Cognitive dissonance)",
+      "क्रियाप्रसूत अनुकूलन (Operant conditioning)",
+      "चयनात्मक प्रत्यक्षण (Selective perception)"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Cognitive dissonance (Leon Festinger) is the mental discomfort a person feels when their beliefs and behaviour conflict.<br>Here the employee believes in sustainability but works for a company that harms the environment, so the belief and the behaviour clash.<br>Answer: option 2.<br><br><b>Solution (HI):</b><br>संज्ञानात्मक विसंगति (लियोन फेस्टिंगर) वह मानसिक असहजता है जो व्यक्ति को तब होती है जब उसके विश्वास और व्यवहार में टकराव हो।<br>यहाँ कर्मचारी संधारणीयता में विश्वास करता है, पर पर्यावरण को हानि पहुँचाने वाली कंपनी में काम करता है।<br>उत्तर: विकल्प 2।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Textiles",
+    "difficulty": "Medium",
+    "q_en": "What is the effect on the light fastness grade of a standard azoic dyeing on cotton fabric when the relative humidity is increased from 0 to 100%?",
+    "q_hi": "सूती कपड़े पर मानक एज़ोइक रंजन के प्रकाश दृढ़ता ग्रेड (light fastness grade) पर सापेक्ष आर्द्रता को 0 से बढ़ाकर 100% करने का क्या प्रभाव पड़ता है?",
+    "op_en": [
+      "The light fastness grade remains constant at 5.",
+      "The light fastness grade fluctuates unpredictably.",
+      "The light fastness grade increases from 3 to 6–7.",
+      "The light fastness grade decreases from 6–7 to 3."
+    ],
+    "op_hi": [
+      "प्रकाश दृढ़ता ग्रेड 5 पर स्थिर रहती है।",
+      "प्रकाश दृढ़ता ग्रेड अप्रत्याशित रूप से उतार-चढ़ाव करती है।",
+      "प्रकाश दृढ़ता ग्रेड 3 से बढ़कर 6–7 हो जाती है।",
+      "प्रकाश दृढ़ता ग्रेड 6–7 से घटकर 3 हो जाती है।"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Moisture speeds up photo-fading. Water in the fibre aids photochemical (photo-oxidative) degradation of the dye.<br>For a standard azoic dyeing on cotton, light fastness is about grade 6–7 in dry air (0% RH) and drops to about grade 3 at 100% RH.<br>Answer: option 4.<br><br><b>Solution (HI):</b><br>नमी प्रकाश-जनित फीकापन (photo-fading) को तेज करती है, क्योंकि रेशे में उपस्थित जल रंजक के प्रकाश-रासायनिक (photo-oxidative) अपघटन में सहायक होता है।<br>सूती कपड़े पर मानक एज़ोइक रंजन की प्रकाश दृढ़ता शुष्क वायु (0% RH) में लगभग 6–7 होती है, जो 100% RH पर घटकर लगभग 3 रह जाती है।<br>उत्तर: विकल्प 4।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Resource Management",
+    "difficulty": "Medium",
+    "q_en": "A company has the option of disposing of untreated industrial waste at a low cost or investing in proper treatment before disposal. Which decision reflects ethical resource management?",
+    "q_hi": "किसी कंपनी के पास अनुपचारित औद्योगिक अपशिष्ट का निम्न लागत पर निपटान करने या निपटान से पूर्व उचित उपचार में निवेश करने का विकल्प है। कौन-सा निर्णय नैतिक संसाधन प्रबंधन को दर्शाता है?",
+    "op_en": [
+      "Delaying the recording of the waste until the organisation completes its financial reporting",
+      "Transferring the waste to an unregistered contractor without checking the disposal practices",
+      "Choosing untreated disposal because it reduces immediate operating expenses",
+      "Treating the waste in accordance with environmental and safety requirements"
+    ],
+    "op_hi": [
+      "संगठन द्वारा अपशिष्ट की वित्तीय रिपोर्टिंग पूर्ण होने तक इसकी रिकॉर्डिंग में विलंब करना",
+      "निपटान पद्धतियों की जांच किए बिना अपशिष्ट को किसी अपंजीकृत संविदाकार को हस्तांतरित करना",
+      "अनुपचारित निपटान का चयन करना क्योंकि यह तत्कालिक परिचालन व्यय को कम करता है।",
+      "पर्यावरण और सुरक्षा संबंधी अपेक्षाओं के अनुसार अपशिष्ट का उपचार करना"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Ethical resource management means using resources responsibly. It protects the environment, public health and future generations, and does not chase only short-term savings.<br>Treating waste as per environmental and safety norms meets legal duties and social responsibility.<br>Delaying records, handing waste to unregistered contractors, or dumping untreated waste to save costs are all unethical and unsustainable.<br>Answer: Option 4.<br><br><b>Solution (HI):</b><br>नैतिक संसाधन प्रबंधन का अर्थ है संसाधनों का जिम्मेदारीपूर्ण उपयोग। इसमें पर्यावरण, जन-स्वास्थ्य और भावी पीढ़ियों की रक्षा की जाती है, केवल अल्पकालिक बचत पर ध्यान नहीं दिया जाता।<br>पर्यावरण एवं सुरक्षा मानकों के अनुसार अपशिष्ट का उपचार करना कानूनी दायित्व और सामाजिक उत्तरदायित्व दोनों को पूरा करता है।<br>रिकॉर्डिंग में विलंब, अपंजीकृत संविदाकार को अपशिष्ट सौंपना या लागत बचाने हेतु अनुपचारित निपटान करना अनैतिक और असंधारणीय है।<br>उत्तर: विकल्प 4।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Management",
+    "difficulty": "Medium",
+    "q_en": "In a small enterprise, the accountant manages finance and the workshop supervisor manages manufacturing. The owner personally decides the product line, pricing, choice of outlets and promotional spending. Which functional area is the owner managing?",
+    "q_hi": "एक लघु उद्यम में, लेखाकार वित्त का प्रबंधन करता है और कार्यशाला पर्यवेक्षक विनिर्माण का प्रबंधन करता है। स्वामी व्यक्तिगत रूप से उत्पाद श्रृंखला, मूल्य निर्धारण, आउटलेट के चयन और प्रचार खर्च का निर्णय लेता है। स्वामी किस प्रकार्यात्मक क्षेत्र का प्रबंधन कर रहा है?",
+    "op_en": [
+      "Production management, which controls the conversion of inputs into finished output",
+      "Financial management, which controls the sourcing and deployment of capital",
+      "Personnel management, which controls recruitment, welfare and employee relations",
+      "Marketing management, which controls the offer and its route to the market"
+    ],
+    "op_hi": [
+      "उत्पादन प्रबंधन, जो तैयार उत्पादन में निवेश के रूपांतरण को नियंत्रित करता है",
+      "वित्तीय प्रबंधन, जो पूंजी के स्रोतन और परिनियोजन को नियंत्रित करता है",
+      "कार्मिक प्रबंधन, जो भर्ती, कल्याण और कर्मचारी संबंधों को नियंत्रित करता है",
+      "विपणन प्रबंधन, जो ऑफर और बाजार तक उसके मार्ग को नियंत्रित करता है"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>The owner's decisions on product line, pricing, choice of outlets and promotional spending match the 4 Ps of the marketing mix.<br>These are Product, Price, Place (distribution) and Promotion.<br>The 4 Ps fall under marketing management.<br>Finance and production are already handled by the accountant and the supervisor.<br>Answer: Option 4.<br><br><b>Solution (HI):</b><br>स्वामी के निर्णय उत्पाद श्रृंखला, मूल्य निर्धारण, आउटलेट का चयन और प्रचार खर्च विपणन मिश्रण (Marketing Mix) के 4P से मेल खाते हैं।<br>ये 4P हैं: उत्पाद (Product), मूल्य (Price), स्थान/वितरण (Place) और संवर्धन (Promotion)।<br>ये सभी विपणन प्रबंधन के अंतर्गत आते हैं।<br>वित्त और उत्पादन का कार्य पहले से लेखाकार व पर्यवेक्षक देख रहे हैं।<br>उत्तर: विकल्प 4।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Child Development",
+    "difficulty": "Medium",
+    "q_en": "Which of the following actions is classified as a secondary prevention strategy for childhood disabilities?",
+    "q_hi": "निम्नलिखित में से किस क्रिया को बाल्यावस्था में होने वाली अशक्तताओं (childhood disabilities) के लिए एक द्वितीयक रोकथाम रणनीति के रूप में वर्गीकृत किया जाता है?",
+    "op_en": [
+      "Educating pregnant women about the risks of alcohol consumption.",
+      "Identifying hearing loss in infants through universal screening.",
+      "Enrolling children with motor delays in physical therapy programmes.",
+      "Immunising children against polio during national campaigns."
+    ],
+    "op_hi": [
+      "गर्भवती महिलाओं को शराब के सेवन के जोखिमों के बारे में शिक्षित करना।",
+      "सार्वत्रिक स्क्रीनिंग के माध्यम से शिशुओं में श्रवण ह्रास (hearing loss) की पहचान करना।",
+      "गामक विलंब (motor delays) वाले बच्चों को शारीरिक चिकित्सा कार्यक्रमों में नामांकित करना।",
+      "राष्ट्रीय अभियानों के दौरान बच्चों का पोलियो के विरुद्ध प्रतिरक्षित करना।"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Prevention works at three levels:<br>Primary prevention stops the condition from occurring, e.g. health education and immunisation (options 1 and 4).<br>Secondary prevention means early detection through screening, so that intervention can begin early (option 2).<br>Tertiary prevention means rehabilitation or therapy to limit disability in an existing condition (option 3).<br>Universal newborn hearing screening is therefore secondary prevention.<br>Answer: Option 2.<br><br><b>Solution (HI):</b><br>रोकथाम के तीन स्तर होते हैं:<br>प्राथमिक रोकथाम स्थिति को उत्पन्न होने से रोकती है, जैसे स्वास्थ्य शिक्षा और टीकाकरण (विकल्प 1 व 4)।<br>द्वितीयक रोकथाम का अर्थ है स्क्रीनिंग द्वारा शीघ्र पहचान, ताकि हस्तक्षेप जल्दी शुरू हो सके (विकल्प 2)।<br>तृतीयक रोकथाम का अर्थ है मौजूदा स्थिति में पुनर्वास/चिकित्सा द्वारा अशक्तता को सीमित करना (विकल्प 3)।<br>अतः शिशुओं की सार्वत्रिक श्रवण स्क्रीनिंग द्वितीयक रोकथाम है।<br>उत्तर: विकल्प 2।"
+  },
+  {
+    "section": "Discipline3",
+    "topic": "Product Design",
+    "difficulty": "Easy",
+    "q_en": "What is a major advantage of thoughtful design in household items?",
+    "q_hi": "घरेलू वस्तुओं (household item) में विचारशील डिजाइन का एक प्रमुख लाभ क्या है?",
+    "op_en": [
+      "It increases the material value of the product",
+      "It enhances the visual appeal of the product",
+      "It increases the number of features of the product",
+      "It enhances ease of use and efficiency"
+    ],
+    "op_hi": [
+      "यह उत्पाद के भौतिक मूल्य को बढ़ाता है",
+      "यह उत्पाद के दृश्य आकर्षण को उन्नत करता है",
+      "यह उत्पाद की विशेषताओं की संख्या में वृद्धि करता है",
+      "यह आसान उपयोग और कुशलता को उन्नत करता है"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Thoughtful design is user-centred and ergonomic, so its main aim is function.<br>It makes household items easy, comfortable and efficient to use, and so saves time and energy.<br>Visual appeal or extra features are secondary benefits.<br>Answer: Option 4.<br><br><b>Solution (HI):</b><br>विचारशील डिजाइन उपयोगकर्ता-केंद्रित और एर्गोनॉमिक (ergonomic) होता है, इसलिए इसका मुख्य उद्देश्य कार्यात्मकता है।<br>यह घरेलू वस्तुओं को उपयोग में आसान, आरामदायक और कुशल बनाता है, जिससे समय व ऊर्जा की बचत होती है।<br>दृश्य आकर्षण या अधिक विशेषताएँ गौण लाभ हैं।<br>उत्तर: विकल्प 4।"
+  }
+]
