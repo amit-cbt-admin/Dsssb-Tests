@@ -1,0 +1,422 @@
+[
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "A, B, C, D, E and F live on six different floors of the same building. The lowermost floor of the building is numbered 1, the floor above it is numbered 2, and so on till the topmost floor, which is numbered 6. B lives on the 2nd floor. Only two people live between E and B. D lives on the floor immediately below B. C lives on the floor immediately above F.<br>Who lives on floor number 4?",
+    "q_hi": "A, B, C, D, E और F एक ही इमारत के छह अलग-अलग तलों पर रहते हैं। इमारत में सबसे निचले तल का क्रमांक 1 है, उसके ऊपर वाले तल का क्रमांक 2 है और इसी प्रकार सबसे ऊपरी तल का क्रमांक 6 है। B दूसरे तल पर रहता है। E और B के बीच केवल दो लोग रहते हैं। D, B के ठीक नीचे वाले तल पर रहता है। C, F के ठीक ऊपर वाले तल पर रहता है।<br>तल क्रमांक 4 पर कौन रहता है?",
+    "op_en": [
+      "A",
+      "E",
+      "C",
+      "F"
+    ],
+    "op_hi": [
+      "A",
+      "E",
+      "C",
+      "F"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>B = floor 2, and D is immediately below, so D = floor 1.<br>Only two people live between E and B, so E = floor 5.<br>Floors 3, 4 and 6 are left for A, C and F. C must be immediately above F, so F = 3 and C = 4. A then takes floor 6.<br>So C lives on floor 4.<br><br><b>Solution (HI):</b><br>B = तल 2 और D ठीक नीचे है, अतः D = तल 1।<br>E और B के बीच केवल दो लोग हैं, अतः E = तल 5।<br>शेष तल 3, 4, 6 पर A, C, F रहते हैं। C, F के ठीक ऊपर है, अतः F = 3 और C = 4। A तल 6 पर रहता है।<br>अतः तल 4 पर C रहता है।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Each vowel in the word AVULSED is changed to the letter immediately following it in the English alphabetical order, and each consonant is changed to the letter immediately preceding it in the English alphabetical order. How many letters will appear exactly twice in the group of letters thus formed?",
+    "q_hi": "शब्द AVULSED के प्रत्येक स्वर को अंग्रेजी वर्णमाला क्रम में उसके ठीक बाद आने वाले अक्षर से बदल दिया जाता है और प्रत्येक व्यंजन को अंग्रेजी वर्णमाला क्रम में उसके ठीक पहले आने वाले अक्षर से बदल दिया जाता है। इस प्रकार बने अक्षरों के समूह में कितने अक्षर ठीक दो बार आएंगे?",
+    "op_en": [
+      "Two",
+      "One",
+      "None",
+      "Three"
+    ],
+    "op_hi": [
+      "दो",
+      "एक",
+      "एक भी नहीं",
+      "तीन"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Vowels move +1 and consonants move −1:<br>A→B, V→U, U→V, L→K, S→R, E→F, D→C.<br>The new group is BUVKRFC, and all seven letters are different.<br>So no letter appears exactly twice. Answer: None.<br><br><b>Solution (HI):</b><br>स्वर +1 और व्यंजन −1 होते हैं:<br>A→B, V→U, U→V, L→K, S→R, E→F, D→C।<br>नया समूह BUVKRFC बनता है, जिसके सभी सात अक्षर भिन्न हैं।<br>अतः कोई भी अक्षर ठीक दो बार नहीं आता। उत्तर: एक भी नहीं।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Refer to the following number and symbol series and answer the question that follows. Counting is to be done from left to right only. (All numbers are single-digit numbers only.)<br>(Left) 2 @ 3 $ 5 &amp; ^ 9 * + 4 @ 1 % 6 &amp; ! 3 $ 2 (Right)<br>How many symbols are there each of which is immediately preceded by a number and immediately followed by a number?",
+    "q_hi": "निम्नलिखित संख्या, प्रतीक श्रृंखला का संदर्भ लीजिए और दिए गए प्रश्न का उत्तर दीजिए। गिनती केवल बाएं से दाएं की जानी है। (सभी संख्याएँ केवल एकल-अंकीय संख्याएँ हैं।)<br>(बाएं) 2 @ 3 $ 5 &amp; ^ 9 * + 4 @ 1 % 6 &amp; ! 3 $ 2 (दाएं)<br>ऐसे कितने प्रतीक हैं जिनमें से प्रत्येक के ठीक पहले एक संख्या है और ठीक बाद में एक संख्या है?",
+    "op_en": [
+      "Five",
+      "Three",
+      "Four",
+      "Two"
+    ],
+    "op_hi": [
+      "पांच",
+      "तीन",
+      "चार",
+      "दो"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Look for the pattern Number–Symbol–Number:<br>2@3, 3$5, 4@1, 1%6, 3$2.<br>That gives 5 such symbols.<br><br><b>Solution (HI):</b><br>संख्या–प्रतीक–संख्या का क्रम खोजें:<br>2@3, 3$5, 4@1, 1%6, 3$2।<br>ऐसे कुल 5 प्रतीक हैं।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Hard",
+    "q_en": "Study the given diagram carefully and answer the question. The numbers in different sections indicate the number of persons.<br>(Note: You have to consider the given data as true, even if it seems to be at variance with commonly known facts.)<br><img src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/b64_cupcgy_ovmppy_100492.png\" style=\"max-width:100%;width:366px;height:auto;vertical-align:middle;background:#fff\" alt=\"\"><br>How many neurosurgeons are also photographers?",
+    "q_hi": "दिए गए आरेख का ध्यानपूर्वक अध्ययन कीजिए और प्रश्न का उत्तर दीजिए। विभिन्न सेक्शन में संख्याएं व्यक्तियों की संख्या को इंगित करती हैं।<br>(नोट: आपको दिए गए डेटा को सत्य मानना है, भले ही वे सामान्य रूप से ज्ञात तथ्यों से भिन्न प्रतीत हों।)<br><img src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/b64_cupcgy_ovmppy_100492.png\" style=\"max-width:100%;width:366px;height:auto;vertical-align:middle;background:#fff\" alt=\"\"><br>कितने न्यूरोसर्जन, फोटोग्राफर भी हैं?",
+    "op_en": [
+      "27",
+      "12",
+      "25",
+      "13"
+    ],
+    "op_hi": [
+      "27",
+      "12",
+      "25",
+      "13"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Neurosurgeons who are also photographers make up the whole overlap of the Neurosurgeon and Photographer circles.<br>Only Neurosurgeon ∩ Photographer = 12, and all three circles together = 13.<br>Total = 12 + 13 = 25.<br><br><b>Solution (HI):</b><br>न्यूरोसर्जन जो फोटोग्राफर भी हैं, वे न्यूरोसर्जन और फोटोग्राफर वृत्तों के पूरे उभयनिष्ठ भाग में आते हैं।<br>केवल न्यूरोसर्जन ∩ फोटोग्राफर = 12 और तीनों वृत्तों का उभयनिष्ठ भाग = 13।<br>कुल = 12 + 13 = 25।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Which letter-number cluster will replace the question mark (?) to make the given series logically complete?<br>PTZ12, HLR25, ZDJ38, RVB51, ?",
+    "q_hi": "दी गई शृंखला को तार्किक रूप से पूर्ण बनाने के लिए, प्रश्न-चिह्न (?) को निम्नलिखित में से किस अक्षर-संख्या समूह द्वारा प्रतिस्थापित किया जाना चाहिए?<br>PTZ12, HLR25, ZDJ38, RVB51, ?",
+    "op_en": [
+      "MNT64",
+      "JNT64",
+      "JUT64",
+      "JNI64"
+    ],
+    "op_hi": [
+      "MNT64",
+      "JNT64",
+      "JUT64",
+      "JNI64"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Each letter moves back 8 positions, wrapping around the alphabet:<br>1st letter: P→H→Z→R→J<br>2nd letter: T→L→D→V→N<br>3rd letter: Z→R→J→B→T<br>The numbers increase by 13 each time: 12, 25, 38, 51, 64.<br>So the missing term is JNT64.<br><br><b>Solution (HI):</b><br>प्रत्येक अक्षर में −8 का अंतर है (वर्णमाला चक्रीय रूप से आगे बढ़ती है):<br>पहला अक्षर: P→H→Z→R→J<br>दूसरा अक्षर: T→L→D→V→N<br>तीसरा अक्षर: Z→R→J→B→T<br>संख्याओं में हर बार +13 का अंतर है: 12, 25, 38, 51, 64।<br>अतः लुप्त पद JNT64 है।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "In the following number-pairs, the second number is obtained by performing certain mathematical operations on the first number. Select the set in which the numbers are related in the same way as are the numbers of the following sets.<br>(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)<br>5, 23<br>10, 48",
+    "q_hi": "निम्नलिखित संख्या-युग्मों में, पहली संख्या पर कुछ गणितीय संक्रियाएँ करके दूसरी संख्या प्राप्त की गई है। उस समुच्चय का चयन कीजिए जिसमें संख्याएँ उसी प्रकार संबंधित हैं जिस प्रकार निम्नलिखित समुच्चय की संख्याएँ संबंधित हैं।<br>(नोट: संख्याओं को उनके घटक अंकों में तोड़े बिना, पूर्ण संख्याओं पर संक्रियाएँ की जानी चाहिए। उदाहरण के लिए 13 को लीजिए - 13 पर संक्रियाएँ जैसे कि 13 में जोड़ना/घटाना/गुणा करना आदि 13 पर की जा सकती हैं। 13 को 1 व 3 में तोड़ना और फिर 1 व 3 पर गणितीय संक्रियाएँ करने की अनुमति नहीं है।)<br>5, 23<br>10, 48",
+    "op_en": [
+      "20, 98",
+      "15, 62",
+      "25, 127",
+      "30, 153"
+    ],
+    "op_hi": [
+      "20, 98",
+      "15, 62",
+      "25, 127",
+      "30, 153"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Rule: second number = first × 5 − 2.<br>Check: 5×5−2 = 23 and 10×5−2 = 48.<br>Apply to the options: 20×5−2 = 98, which matches option 1.<br>The others fail: 15→73, 25→123, 30→148.<br><br><b>Solution (HI):</b><br>नियम: दूसरी संख्या = पहली × 5 − 2।<br>जाँच: 5×5−2 = 23 तथा 10×5−2 = 48।<br>विकल्पों पर लागू करें: 20×5−2 = 98, जो विकल्प 1 से मेल खाता है।<br>अन्य विकल्प गलत हैं: 15→73, 25→123, 30→148।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "In a certain code language,<br>P + Q means ‘P is the son of Q’<br>P - Q means ‘P is the wife of Q’<br>P # Q means ‘P is the husband of Q’<br>P ÷ Q means ‘P is the daughter of Q’<br>Based on the above, if ‘V + B # L ÷ K - Z’, then how is V related to Z?",
+    "q_hi": "एक निश्चित कूट भाषा में,<br>P + Q का अर्थ है कि ‘P, Q का पुत्र है’<br>P - Q का अर्थ है कि ‘P, Q की पत्नी है’<br>P # Q का अर्थ है कि ‘P, Q का पति है’<br>P ÷ Q का अर्थ है कि ‘P, Q की पुत्री है’<br>उपर्युक्त के आधार पर, यदि ‘V + B # L ÷ K - Z’ है, तो V का Z से क्या संबंध है?",
+    "op_en": [
+      "Son's son",
+      "Daughter's son",
+      "Brother's son",
+      "Daughter's daughter"
+    ],
+    "op_hi": [
+      "पुत्र का पुत्र",
+      "पुत्री का पुत्र",
+      "भाई का पुत्र",
+      "पुत्री की पुत्री"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Decode each part:<br>V + B: V is the son of B.<br>B # L: B is the husband of L, so V is also L's son.<br>L ÷ K: L is the daughter of K.<br>K - Z: K is the wife of Z, so L is Z's daughter.<br>Hence V is Z's daughter's son.<br><br><b>Solution (HI):</b><br>प्रत्येक भाग को डिकोड करें:<br>V + B: V, B का पुत्र है।<br>B # L: B, L का पति है, अतः V, L का भी पुत्र है।<br>L ÷ K: L, K की पुत्री है।<br>K - Z: K, Z की पत्नी है, अतः L, Z की पुत्री है।<br>अतः V, Z की पुत्री का पुत्र है।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "In a certain code language, 'rose smells sweet' is coded as 'kg ju qf' and 'she loves rose' is coded as 'ju xa mz'. How will 'rose' be coded in the given language? (All codes are two-letter codes only.)",
+    "q_hi": "एक निश्चित कूट भाषा में, 'rose smells sweet' को 'kg ju qf' के रूप में कूटबद्ध किया जाता है और 'she loves rose' को ‘ju xa mz' के रूप में कूटबद्ध किया जाता है। दी गई कूट भाषा में 'rose' को किस प्रकार कूटबद्ध किया जाएगा? (सभी कूट दो-अक्षर वाले कूट हैं।)",
+    "op_en": [
+      "kg",
+      "qf",
+      "mz",
+      "ju"
+    ],
+    "op_hi": [
+      "kg",
+      "qf",
+      "mz",
+      "ju"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>The only word common to both sentences is 'rose'.<br>The only code common to both coded groups is 'ju'.<br>So 'rose' = ju (option 4).<br>Note: options 2 and 3 were missing in the source and have been reconstructed (qf, mz); this does not affect the answer.<br><br><b>Solution (HI):</b><br>दोनों वाक्यों में उभयनिष्ठ शब्द केवल 'rose' है।<br>दोनों कूट समूहों में उभयनिष्ठ कूट केवल 'ju' है।<br>अतः 'rose' = ju (विकल्प 4)।<br>नोट: स्रोत में विकल्प 2 और 3 उपलब्ध नहीं थे, इन्हें पुनर्निर्मित किया गया है (qf, mz); इससे उत्तर प्रभावित नहीं होता।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Logical Reasoning",
+    "difficulty": "Hard",
+    "q_en": "A statement is given below followed by possible reasons. Read the statement carefully and decide which reason(s) explain the event/observation/information given in the statement.<br>Statement: A tech startup 'Y' has developed a highly accurate diagnostic tool (Software D) for rare diseases, whose results have also been proven; yet large hospitals have consistently refused to adopt it.<br>Reasons:<br>I. Software D requires expensive proprietary hardware, which is incompatible with standard hospital IT systems.<br>II. The founder of startup Y previously worked at a major consumer electronics company.<br>III. The diagnostic tool (Software D) has not received regulatory approval or medical board safety certification.<br>IV. Most hospitals already use digital record-keeping software for patient billing.",
+    "q_hi": "नीचे एक कथन दिया गया है जिसके बाद संभावित कारण दिए गए हैं। कथन को ध्यानपूर्वक पढ़िए और तय कीजिए कि कथन में दी गई घटना/अवलोकन/जानकारी को कौन-सा कारण स्पष्ट करता है।<br>कथन: एक टेक स्टार्टअप 'Y' ने दुर्लभ रोगों के लिए एक अत्यंत यथार्थ डायग्नोस्टिक टूल (सॉफ्टवेयर D) विकसित किया है, जिसके परिणाम भी सिद्ध हो चुके हैं; फिर भी बड़े अस्पतालों ने लगातार इसे अपनाने से इनकार किया है।<br>कारण:<br>I. सॉफ्टवेयर D के लिए महंगे प्रोपराइटरी हार्डवेयर (expensive proprietary hardware) की आवश्यकता होती है, जो मानक अस्पताल IT सिस्टम के साथ असंगत है।<br>II. स्टार्टअप Y के संस्थापक ने पहले एक प्रमुख उपभोक्ता इलेक्ट्रॉनिक्स कंपनी में कार्य किया था।<br>III. डायग्नोस्टिक टूल (सॉफ्टवेयर D) को नियामक अनुमति या मेडिकल बोर्ड सेफ्टी सर्टिफिकेशन प्राप्त नहीं हुआ है।<br>IV. अधिकांश अस्पताल रोगी की बिलिंग के लिए पहले से ही डिजिटल रिकॉर्ड-कीपिंग सॉफ़्टवेयर का उपयोग करते हैं।",
+    "op_en": [
+      "Only I and II",
+      "Only II and IV",
+      "Only III and IV",
+      "Only I and III"
+    ],
+    "op_hi": [
+      "केवल I और II",
+      "केवल II और IV",
+      "केवल III और IV",
+      "केवल I और III"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>I: Costly proprietary hardware that does not work with standard hospital IT systems is a direct practical barrier to adoption, so it explains the refusal.<br>III: Without regulatory approval or a safety certificate, hospitals cannot legally or safely use the tool, so it explains the refusal.<br>II: The founder's past job has no bearing on whether hospitals adopt the tool.<br>IV: Billing software serves a different purpose from diagnosis, so it does not explain the refusal.<br>Hence only I and III explain the statement.<br><br><b>Solution (HI):</b><br>I: महंगा प्रोपराइटरी हार्डवेयर, जो मानक अस्पताल IT सिस्टम के साथ काम नहीं करता, अपनाने में सीधी व्यावहारिक बाधा है। अतः यह इनकार का कारण है।<br>III: नियामक अनुमति या सुरक्षा प्रमाणन के बिना अस्पताल इस टूल का कानूनी या सुरक्षित रूप से उपयोग नहीं कर सकते। अतः यह भी कारण है।<br>II: संस्थापक की पिछली नौकरी का टूल अपनाने से कोई संबंध नहीं है।<br>IV: बिलिंग सॉफ़्टवेयर का कार्य निदान (diagnosis) से अलग है, इसलिए यह इनकार को स्पष्ट नहीं करता।<br>अतः केवल I और III सही हैं।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Logical Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.<br>Statements: Some cows are flowers. Some cows are mats. Some flowers are plants.<br>Conclusion (I): Some cows are plants.<br>Conclusion (II): Some flowers are mats.",
+    "q_hi": "दिए गए कथनों और निष्कर्षों को ध्यानपूर्वक पढ़िए। यह मानते हुए कि कथनों में दी गई जानकारी सत्य है, भले ही वह सामान्यतः ज्ञात तथ्यों से भिन्न प्रतीत हो, तय कीजिए कि दिए गए निष्कर्षों में से कौन-से निष्कर्ष, कथनों का तार्किक रूप से अनुसरण करते हैं।<br>कथन: कुछ गायें, फूल हैं। कुछ गायें, चटाइयाँ हैं। कुछ फूल, पौधे हैं।<br>निष्कर्ष (I): कुछ गायें, पौधे हैं।<br>निष्कर्ष (II): कुछ फूल, चटाइयाँ हैं।",
+    "op_en": [
+      "Neither conclusion (I) nor (II) follows",
+      "Only conclusion (I) follows",
+      "Both conclusions (I) and (II) follow",
+      "Only conclusion (II) follows"
+    ],
+    "op_hi": [
+      "न तो निष्कर्ष (I) और न ही (II) अनुसरण करता है",
+      "केवल निष्कर्ष (I) अनुसरण करता है",
+      "निष्कर्ष (I) और (II) दोनों अनुसरण करते हैं",
+      "केवल निष्कर्ष (II) अनुसरण करता है"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Cows connect with plants only through flowers, and both links are 'some'. Two 'some' statements give no definite conclusion, so (I) does not follow.<br>Flowers and mats are linked only through cows, again by two 'some' statements, so no definite relation exists and (II) does not follow.<br>Hence neither conclusion follows.<br><br><b>Solution (HI):</b><br>गायें और पौधे केवल फूलों के माध्यम से जुड़े हैं, और दोनों संबंध 'कुछ' वाले हैं। दो 'कुछ' कथनों से कोई निश्चित निष्कर्ष नहीं निकलता, अतः (I) अनुसरण नहीं करता।<br>फूल और चटाइयाँ केवल गायों के माध्यम से जुड़े हैं, यह भी दो 'कुछ' कथनों से है। अतः कोई निश्चित संबंध नहीं बनता और (II) भी अनुसरण नहीं करता।<br>अतः कोई भी निष्कर्ष अनुसरण नहीं करता।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster does NOT belong to that group?<br>(Note: The odd letter-cluster is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+    "q_hi": "अंग्रेजी वर्णमाला क्रम पर आधारित, निम्नलिखित चार अक्षर-समूहों में से तीन एक निश्चित तरीके से समान हैं और इस प्रकार वे एक ग्रुप बनाते हैं। कौन-सा अक्षर-समूह उस ग्रुप से संबंधित नहीं है?<br>(नोट: असंगत अक्षर समूह, उसमें व्यंजनों/स्वरों की संख्या या उनकी स्थिति पर आधारित नहीं है।)",
+    "op_en": [
+      "UYA",
+      "FIL",
+      "CFI",
+      "JMP"
+    ],
+    "op_hi": [
+      "UYA",
+      "FIL",
+      "CFI",
+      "JMP"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>FIL: F(6) +3 = I(9), and I +3 = L(12).<br>CFI: C(3) +3 = F(6), and F +3 = I(9).<br>JMP: J(10) +3 = M(13), and M +3 = P(16).<br>UYA: U(21) +4 = Y(25), and Y +2 = A (counting cyclically).<br>UYA does not follow the +3, +3 pattern, so it is the odd one.<br><br><b>Solution (HI):</b><br>FIL: F(6) +3 = I(9), तथा I +3 = L(12)।<br>CFI: C(3) +3 = F(6), तथा F +3 = I(9)।<br>JMP: J(10) +3 = M(13), तथा M +3 = P(16)।<br>UYA: U(21) +4 = Y(25), तथा Y +2 = A (चक्रीय गणना से)।<br>UYA, +3, +3 के पैटर्न का पालन नहीं करता, अतः यह असंगत है।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Easy",
+    "q_en": "Refer to the following letter, symbol series and answer the question that follows.<br>(Left) @ Y = V N % X + µ U ± R ≠ E $ J I F &amp; O K (Right)<br>If all the letters are removed from the series, which of the following will be fourth from the right?",
+    "q_hi": "निम्नलिखित अक्षर, प्रतीक श्रृंखला का संदर्भ लीजिए और दिए गए प्रश्न का उत्तर दीजिए।<br>(बाएं) @ Y = V N % X + µ U ± R ≠ E $ J I F &amp; O K (दाएं)<br>यदि श्रृंखला से सभी अक्षरों को हटा दिया जाए, तो निम्नलिखित में से कौन-सा दाईं ओर से चौथे स्थान पर होगा?",
+    "op_en": [
+      "%",
+      "≠",
+      "±",
+      "&amp;"
+    ],
+    "op_hi": [
+      "%",
+      "≠",
+      "±",
+      "&amp;"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>After removing all the letters, the series becomes: @ = % + µ ± ≠ $ &amp;<br>Counting from the right: &amp; (1st), $ (2nd), ≠ (3rd), ± (4th).<br>Answer: ±<br><br><b>Solution (HI):</b><br>सभी अक्षर हटाने पर श्रृंखला बनती है: @ = % + µ ± ≠ $ &amp;<br>दाईं ओर से गिनने पर: &amp; (पहला), $ (दूसरा), ≠ (तीसरा), ± (चौथा)।<br>उत्तर: ±"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Easy",
+    "q_en": "What will come in place of the question mark (?) in the given series?<br>120, 60, 30, 15, ?, 3.75",
+    "q_hi": "दी गई श्रृंखला में प्रश्न-चिह्न (?) के स्थान पर क्या आएगा?<br>120, 60, 30, 15, ?, 3.75",
+    "op_en": [
+      "5",
+      "10",
+      "7.5",
+      "8"
+    ],
+    "op_hi": [
+      "5",
+      "10",
+      "7.5",
+      "8"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Each term is half of the previous term.<br>120 ÷ 2 = 60<br>60 ÷ 2 = 30<br>30 ÷ 2 = 15<br>15 ÷ 2 = 7.5<br>Check: 7.5 ÷ 2 = 3.75<br>Answer: 7.5<br><br><b>Solution (HI):</b><br>प्रत्येक पद पिछले पद का आधा है।<br>120 ÷ 2 = 60<br>60 ÷ 2 = 30<br>30 ÷ 2 = 15<br>15 ÷ 2 = 7.5<br>जाँच: 7.5 ÷ 2 = 3.75<br>उत्तर: 7.5"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Based on the English alphabetical order, POLH is related to JIFB in a certain way. In the same way, HGDZ is related to BAXT. Following the same logic, FEBX is related to which of the given options?",
+    "q_hi": "अंग्रेजी वर्णमाला क्रम के आधार पर, POLH एक निश्चित तरीके से JIFB से संबंधित है। उसी तरीके से, HGDZ का संबंध BAXT से है। उसी तर्क का पालन करते हुए, FEBX का संबंध दिए गए विकल्पों में से किससे है?",
+    "op_en": [
+      "MNOP",
+      "UVWX",
+      "ABCD",
+      "ZYVR"
+    ],
+    "op_hi": [
+      "MNOP",
+      "UVWX",
+      "ABCD",
+      "ZYVR"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Rule: each letter moves 6 places back.<br>POLH: P−6 = J, O−6 = I, L−6 = F, H−6 = B, giving JIFB.<br>HGDZ: H−6 = B, G−6 = A, D−6 = X, Z−6 = T, giving BAXT.<br>FEBX: F−6 = Z, E−6 = Y, B−6 = V, X−6 = R, giving ZYVR.<br>Answer: ZYVR<br><br><b>Solution (HI):</b><br>नियम: प्रत्येक अक्षर 6 स्थान पीछे जाता है।<br>POLH: P−6 = J, O−6 = I, L−6 = F, H−6 = B, अतः JIFB।<br>HGDZ: H−6 = B, G−6 = A, D−6 = X, Z−6 = T, अतः BAXT।<br>FEBX: F−6 = Z, E−6 = Y, B−6 = V, X−6 = R, अतः ZYVR।<br>उत्तर: ZYVR"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Easy",
+    "q_en": "S is the brother of E. E is the father of L. F is the father of Y. Y is the son of L. How is S related to Y?",
+    "q_hi": "S, E का भाई है। E, L का पिता है। F, Y का पिता है। Y, L का पुत्र है। S का Y से क्या संबंध है?",
+    "op_en": [
+      "Mother's father's father",
+      "Mother's father's brother",
+      "Mother's father",
+      "Mother's father's son"
+    ],
+    "op_hi": [
+      "माता के पिता का पिता",
+      "माता के पिता का भाई",
+      "माता का पिता",
+      "माता के पिता का पुत्र"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>F is Y's father, and Y is L's son, so L is Y's mother.<br>E is L's father, so E is Y's mother's father.<br>S is E's brother, so S is Y's mother's father's brother.<br><br><b>Solution (HI):</b><br>F, Y का पिता है और Y, L का पुत्र है, अतः L, Y की माता है।<br>E, L का पिता है, अतः E, Y की माता का पिता है।<br>S, E का भाई है, अतः S, Y की माता के पिता का भाई है।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "Mr. Lan starts from Point A and drives 16 km towards East. He then takes a left turn, drives 12 km, turns left and drives 18 km. He then takes a left turn and drives 29 km. He takes a final left turn, drives 2 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90 degrees turns only unless specified.)",
+    "q_hi": "श्री लैन बिंदु A से चलना शुरू करते हैं और 16 km पूर्व की ओर गाड़ी चलाते हैं। फिर वे बाएं मुड़ते हैं, 12 km गाड़ी चलाते हैं, बाएं मुड़ते हैं और 18 km गाड़ी चलाते हैं। फिर वे बाएं मुड़ते हैं और 29 km गाड़ी चलाते हैं। वे अंतिम बार बाएं मुड़ते हैं, 2 km गाड़ी चलाते हैं और बिंदु P पर रुक जाते हैं। बिंदु A पर पुनः पहुँचने के लिए उन्हें कितनी दूरी (न्यूनतम दूरी) तक और किस दिशा में गाड़ी चलानी होगी? (जब तक निर्दिष्ट न हो, सभी मोड़ केवल 90 डिग्री के मोड़ हैं।)",
+    "op_en": [
+      "15 km to the West",
+      "16 km to the East",
+      "18 km to the South",
+      "17 km to the North"
+    ],
+    "op_hi": [
+      "पश्चिम की ओर 15 km",
+      "पूर्व की ओर 16 km",
+      "दक्षिण की ओर 18 km",
+      "उत्तर की ओर 17 km"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Take A as (0, 0).<br>16 km East: (16, 0).<br>Left turn, now facing North, 12 km: (16, 12).<br>Left turn, now facing West, 18 km: (−2, 12).<br>Left turn, now facing South, 29 km: (−2, −17).<br>Left turn, now facing East, 2 km: P = (0, −17).<br>P is 17 km directly South of A, so he must drive 17 km to the North.<br><br><b>Solution (HI):</b><br>A को (0, 0) मानें।<br>16 km पूर्व: (16, 0)।<br>बाएं मुड़कर उत्तर की ओर 12 km: (16, 12)।<br>बाएं मुड़कर पश्चिम की ओर 18 km: (−2, 12)।<br>बाएं मुड़कर दक्षिण की ओर 29 km: (−2, −17)।<br>बाएं मुड़कर पूर्व की ओर 2 km: P = (0, −17)।<br>P, A के ठीक दक्षिण में 17 km पर है, अतः उन्हें उत्तर की ओर 17 km गाड़ी चलानी होगी।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Medium",
+    "q_en": "This question is based on the following words:<br>JET CAR MOP WIN<br>How many letters are there between the first letter of the third word from the left and the third letter of the first word from the right as per the English alphabetical order?",
+    "q_hi": "यह प्रश्न निम्नलिखित शब्दों पर आधारित है:<br>JET CAR MOP WIN<br>अंग्रेज़ी वर्णमाला क्रम के अनुसार, बाएँ से तीसरे शब्द के पहले अक्षर और दाएँ से पहले शब्द के तीसरे अक्षर के बीच कितने अक्षर हैं?",
+    "op_en": [
+      "None",
+      "Three",
+      "One",
+      "Two"
+    ],
+    "op_hi": [
+      "कोई नहीं",
+      "तीन",
+      "एक",
+      "दो"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Third word from the left = MOP, and its first letter = M.<br>First word from the right = WIN, and its third letter = N.<br>M (13) and N (14) are consecutive letters, so no letter lies between them.<br>Answer: None.<br><br><b>Solution (HI):</b><br>बाएँ से तीसरा शब्द = MOP, इसका पहला अक्षर = M।<br>दाएँ से पहला शब्द = WIN, इसका तीसरा अक्षर = N।<br>M (13) और N (14) क्रमागत अक्षर हैं, इसलिए इनके बीच कोई अक्षर नहीं है।<br>उत्तर: कोई नहीं।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Easy",
+    "q_en": "If '+' and '-' are interchanged and '×' and '÷' are interchanged, then what will come in place of '?' in the following equation?<br>37 - 32 + 11 × 46 ÷ 46 = ?",
+    "q_hi": "यदि '+' और '-' को आपस में बदल दिया जाए तथा '×' और '÷' को आपस में बदल दिया जाए, तो निम्नलिखित समीकरण में '?' के स्थान पर क्या आएगा?<br>37 - 32 + 11 × 46 ÷ 46 = ?",
+    "op_en": [
+      "58",
+      "60",
+      "59",
+      "56"
+    ],
+    "op_hi": [
+      "58",
+      "60",
+      "59",
+      "56"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>After interchanging the signs: 37 + 32 - 11 ÷ 46 × 46<br>Apply BODMAS: 11 ÷ 46 × 46 = 11<br>37 + 32 - 11 = 58<br>Answer: 58.<br><br><b>Solution (HI):</b><br>चिह्न बदलने के बाद: 37 + 32 - 11 ÷ 46 × 46<br>BODMAS लगाने पर: 11 ÷ 46 × 46 = 11<br>37 + 32 - 11 = 58<br>उत्तर: 58।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Hard",
+    "q_en": "Seven people, F, J, M, L, R, V and X are sitting in a row, facing the north. Only two people are seated to the left of L. Only three people are seated between L and J. M is seated second to the right of L. Only two people are seated between M and F. R is seated at some place to the right of V but at some place to the left of X. How many people are seated to the left of F?",
+    "q_hi": "सात व्यक्ति F, J, M, L, R, V और X एक पंक्ति में उत्तर की ओर मुख करके बैठे हैं। L के बाईं ओर केवल दो व्यक्ति बैठे हैं। L और J के बीच केवल तीन व्यक्ति बैठे हैं। M, L के दाईं ओर दूसरे स्थान पर बैठा है। M और F के बीच केवल दो व्यक्ति बैठे हैं। R, V के दाईं ओर किसी स्थान पर, परंतु X के बाईं ओर किसी स्थान पर बैठा है। F के बाईं ओर कितने व्यक्ति बैठे हैं?",
+    "op_en": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "op_hi": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Number the seats 1 to 7 from left to right.<br>Two people are to the left of L, so L = 3.<br>Three people are between L and J, so J = 7.<br>M is second to the right of L, so M = 5.<br>Two people are between M and F, so F = 2 (seat 8 does not exist).<br>The remaining seats are 1, 4 and 6, and the order V &lt; R &lt; X gives V = 1, R = 4, X = 6.<br>Arrangement: V F L R M X J. Only one person (V) is to the left of F.<br>Answer: 1.<br><br><b>Solution (HI):</b><br>बाएँ से दाएँ स्थान 1 से 7 मानें।<br>L के बाईं ओर दो व्यक्ति हैं, अतः L = 3।<br>L और J के बीच तीन व्यक्ति हैं, अतः J = 7।<br>M, L के दाईं ओर दूसरे स्थान पर है, अतः M = 5।<br>M और F के बीच दो व्यक्ति हैं, अतः F = 2 (स्थान 8 संभव नहीं है)।<br>शेष स्थान 1, 4, 6 बचते हैं; क्रम V &lt; R &lt; X से V = 1, R = 4, X = 6।<br>व्यवस्था: V F L R M X J। F के बाईं ओर केवल 1 व्यक्ति (V) है।<br>उत्तर: 1।"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Reasoning",
+    "difficulty": "Easy",
+    "q_en": "What should come in place of '?' in the given series?<br>316 305 283 272 250 ?",
+    "q_hi": "दी गई श्रृंखला में '?' के स्थान पर क्या आना चाहिए?<br>316 305 283 272 250 ?",
+    "op_en": [
+      "241",
+      "239",
+      "211",
+      "217"
+    ],
+    "op_hi": [
+      "241",
+      "239",
+      "211",
+      "217"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>The terms decrease alternately by 11 and 22:<br>316 - 11 = 305; 305 - 22 = 283; 283 - 11 = 272; 272 - 22 = 250.<br>Next term = 250 - 11 = 239.<br>Answer: 239.<br><br><b>Solution (HI):</b><br>पद बारी-बारी से 11 और 22 घटते हैं:<br>316 - 11 = 305; 305 - 22 = 283; 283 - 11 = 272; 272 - 22 = 250।<br>अगला पद = 250 - 11 = 239।<br>उत्तर: 239।"
+  }
+]
