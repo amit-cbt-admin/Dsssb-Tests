@@ -1,0 +1,212 @@
+[
+  {
+    "section": "Teaching Methodology",
+    "topic": "Assessment and Evaluation",
+    "difficulty": "Easy",
+    "q_en": "While designing assessment strategies for learning at the undergraduate level, which principle best supports meaningful evaluation?",
+    "q_hi": "स्नातक स्तर पर अधिगम के लिए आकलन रणनीतियाँ तैयार करते समय, कौन-सा सिद्धांत सार्थक मूल्यांकन में सर्वोत्तम सहायता करता है?",
+    "op_en": [
+      "Conducting random assessments without any clear criteria",
+      "Using a single assessment type for all important topics",
+      "Aligning assessment with learning objectives and feedback",
+      "Prioritizing grades over feedback for all types of students"
+    ],
+    "op_hi": [
+      "किसी स्पष्ट मानदंड के बिना यादृच्छिक आकलन आयोजित करना",
+      "सभी महत्वपूर्ण टॉपिक्स के लिए एकल आकलन प्रकार का उपयोग करना",
+      "आकलन को अधिगम उद्देश्यों और फीडबैक के साथ संरेखित करना",
+      "सभी प्रकार के विद्यार्थियों के लिए फीडबैक की तुलना में ग्रेड को प्राथमिकता देना"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Meaningful evaluation (constructive alignment) requires that assessment tasks directly measure the stated <b>learning objectives</b> and provide timely, constructive <b>feedback</b> so learners can improve.<br>Random testing, relying on a single rigid method, or prioritizing grades over feedback undermines effective learning.<br><br><b>Solution (HI):</b><br>सार्थक मूल्यांकन का मुख्य सिद्धांत यह है कि आकलन के तरीके सीधे <b>अधिगम उद्देश्यों (Learning objectives)</b> से जुड़े हों और विद्यार्थियों को सुधार हेतु सार्थक <b>फीडबैक (प्रतिपुष्टि)</b> मिले।<br>केवल ग्रेड पर ध्यान देना या बिना मानदंड के परीक्षण करना प्रभावी मूल्यांकन नहीं है।<br><br><b>Short Trick:</b><br>सकारात्मक शिक्षण कीवर्ड: <b>अधिगम उद्देश्य (Learning objectives) + फीडबैक (Feedback)</b> $\\Rightarrow$ विकल्प 3।<br><br><b>Final Answer:</b> Aligning assessment with learning objectives and feedback (आकलन को अधिगम उद्देश्यों और फीडबैक के साथ संरेखित करना)"
+  },
+  {
+    "section": "Teaching Methodology",
+    "topic": "Constructivism",
+    "difficulty": "Easy",
+    "q_en": "What is the main focus of the constructivist perspective in teaching methodology?",
+    "q_hi": "शिक्षण पद्धति में रचनावादी (Constructivist) दृष्टिकोण का मुख्य केंद्रबिंदु क्या है?",
+    "op_en": [
+      "Learners passively receive information",
+      "Knowledge is delivered by experts",
+      "Learners actively build knowledge",
+      "Teachers direct all the steps of learning"
+    ],
+    "op_hi": [
+      "शिक्षार्थी निष्क्रिय रूप से जानकारी प्राप्त करते हैं",
+      "ज्ञान विशेषज्ञों द्वारा प्रदान किया जाता है",
+      "शिक्षार्थी सक्रिय रूप से ज्ञान का निर्माण करते हैं",
+      "शिक्षक अधिगम के सभी चरणों को निर्देशित करते हैं"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>The <b>constructivist perspective</b> (championed by Jean Piaget and Lev Vygotsky) holds that learners are not passive recipients of information; instead, <b>learners actively construct their own knowledge</b> through experiences, reflection, and interaction.<br>In this approach, the teacher acts as a facilitator rather than a mere lecturer.<br><br><b>Solution (HI):</b><br><b>रचनावादी (Constructivist) दृष्टिकोण</b> (पियाजे और वायगोत्स्की द्वारा समर्थित) के अनुसार शिक्षार्थी ज्ञान के निष्क्रिय श्रोता नहीं होते, बल्कि वे अपने अनुभवों और गतिविधियों के माध्यम से <b>सक्रिय रूप से ज्ञान का निर्माण करते हैं</b>।<br>इसमें शिक्षक की भूमिका एक मार्गदर्शक (Facilitator) की होती है।<br><br><b>Short Trick:</b><br><b>Construct</b> (निर्माण करना) $\\Rightarrow$ <b>Learners actively build knowledge</b> (शिक्षार्थी सक्रिय रूप से ज्ञान का निर्माण करते हैं)।<br><br><b>Final Answer:</b> Learners actively build knowledge (शिक्षार्थी सक्रिय रूप से ज्ञान का निर्माण करते हैं)"
+  },
+  {
+    "section": "Teaching Methodology",
+    "topic": "Inclusive Education",
+    "difficulty": "Easy",
+    "q_en": "What is the main component of teaching methodology in an inclusive classroom?",
+    "q_hi": "समावेशी कक्षा में शिक्षण पद्धति का मुख्य घटक क्या है?",
+    "op_en": [
+      "Organizing group activities only for similar students",
+      "Differentiated instruction to meet the needs of diverse learners",
+      "Ignoring individual differences in the classroom",
+      "Using a fixed curriculum for all types of learners"
+    ],
+    "op_hi": [
+      "केवल एक जैसे विद्यार्थियों की समूह गतिविधियाँ आयोजित करना",
+      "विविध शिक्षार्थियों की आवश्यकताओं को पूरा करने के लिए विभेदित शिक्षण",
+      "कक्षा में व्यक्तिगत अंतरों की उपेक्षा करना",
+      "सभी प्रकार के शिक्षार्थियों के लिए निश्चित पाठ्यचर्या का उपयोग करना"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>An <b>inclusive classroom</b> welcomes students of all abilities, backgrounds, and learning styles.<br>Its core pedagogical component is <b>differentiated instruction</b>—adapting content, teaching processes, and assessments to meet the diverse needs of every learner rather than using a rigid, one-size-fits-all approach.<br><br><b>Solution (HI):</b><br><b>समावेशी कक्षा (Inclusive classroom)</b> में विभिन्न क्षमताओं और पृष्ठभूमि वाले विद्यार्थी एक साथ पढ़ते हैं।<br>इसलिए इसका मुख्य घटक <b>विभेदित शिक्षण (Differentiated instruction)</b> है, जिसमें प्रत्येक विविध शिक्षार्थी की व्यक्तिगत आवश्यकताओं के अनुसार शिक्षण विधियों को लचीला बनाया जाता है।<br><br><b>Short Trick:</b><br>समावेशी शिक्षा = सभी को साथ लेकर चलना $\\Rightarrow$ <b>विविध आवश्यकताओं के लिए विभेदित शिक्षण</b>।<br><br><b>Final Answer:</b> Differentiated instruction to meet the needs of diverse learners (विविध शिक्षार्थियों की आवश्यकताओं को पूरा करने के लिए विभेदित शिक्षण)"
+  },
+  {
+    "section": "Teaching Methodology",
+    "topic": "Gender and Society",
+    "difficulty": "Easy",
+    "q_en": "Which of the following terms refers to the process by which individuals learn gender roles within society?",
+    "q_hi": "निम्नलिखित में से कौन-सा पद उस प्रक्रिया को संदर्भित करता है जिसके द्वारा व्यक्ति समाज के भीतर जेंडर भूमिकाएँ सीखते हैं?",
+    "op_en": [
+      "Gender socialization",
+      "Gender equality",
+      "Gender identity",
+      "Gender division"
+    ],
+    "op_hi": [
+      "जेंडर समाजीकरण (Gender socialization)",
+      "जेंडर समानता (Gender equality)",
+      "जेंडर पहचान (Gender identity)",
+      "जेंडर विभाजन (Gender division)"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br><b>Gender socialization</b> is the lifelong process through which individuals learn socially constructed norms, expectations, behaviours, and roles associated with their gender via family, school, peers, and media.<br>Other terms: Gender equality (equal rights/opportunities), Gender identity (internal sense of one's gender), Gender division (allocation of tasks based on gender).<br><br><b>Solution (HI):</b><br><b>जेंडर समाजीकरण (Gender socialization)</b> वह प्रक्रिया है जिसके माध्यम से व्यक्ति परिवार, विद्यालय, समाज और मीडिया के संपर्क में आकर समाज द्वारा निर्धारित जेंडर भूमिकाएँ, व्यवहार और अपेक्षाएँ सीखता है।<br><br><b>Short Trick:</b><br>समाज से भूमिकाएँ सीखने की प्रक्रिया = <b>समाजीकरण (Gender socialization)</b>।<br><br><b>Final Answer:</b> Gender socialization (जेंडर समाजीकरण)"
+  },
+  {
+    "section": "Teaching Methodology",
+    "topic": "Drama and Art in Education",
+    "difficulty": "Easy",
+    "q_en": "Which classroom activity would most effectively foster aesthetic awareness through drama and art?",
+    "q_hi": "कौन-सी कक्षा गतिविधि नाटक और कला के माध्यम से सौंदर्यात्मक जागरूकता (Aesthetic awareness) को सबसे प्रभावी ढंग से बढ़ावा देगी?",
+    "op_en": [
+      "Encouraging students to interpret the emotional theme.",
+      "Assigning tasks focused only on creating stage props.",
+      "Requiring students to memorize stage directions exactly.",
+      "Having students copy scripts for memorization."
+    ],
+    "op_hi": [
+      "विद्यार्थियों को भावनात्मक विषय की व्याख्या करने के लिए प्रोत्साहित करना।",
+      "केवल मंच के उपकरण (Props) बनाने पर केंद्रित कार्य सौंपना।",
+      "विद्यार्थियों से मंच के निर्देशों को हूबहू रटने की अपेक्षा करना।",
+      "रटने के लिए विद्यार्थियों से स्क्रिप्ट की नकल करवाना।"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br><b>Aesthetic awareness</b> involves sensitivity to beauty, artistic expression, and deeper emotional meaning.<br><b>Encouraging students to interpret the emotional theme</b> engages their creativity, empathy, and artistic appreciation, whereas rote memorization, copying scripts, or mechanical prop-making do not develop aesthetic sensibility.<br><br><b>Solution (HI):</b><br><b>सौंदर्यात्मक जागरूकता</b> का अर्थ कला के सौंदर्य, भाव और संवेदनशीलता को महसूस करना व अभिव्यक्त करना है।<br><b>विद्यार्थियों को भावनात्मक विषय की व्याख्या करने के लिए प्रोत्साहित करना</b> उनकी सृजनात्मकता और कलात्मक समझ को विकसित करता है, जबकि रटना या नकल करना इस उद्देश्य को पूरा नहीं करता।<br><br><b>Short Trick:</b><br>रटना/नकल करना/केवल (only) वाले विकल्प नकारात्मक होते हैं $\\Rightarrow$ <b>भावनात्मक विषय की व्याख्या (Interpret the emotional theme)</b>।<br><br><b>Final Answer:</b> Encouraging students to interpret the emotional theme. (विद्यार्थियों को भावनात्मक विषय की व्याख्या करने के लिए प्रोत्साहित करना।)"
+  },
+  {
+    "section": "Teaching Methodology",
+    "topic": "Early Childhood Education",
+    "difficulty": "Easy",
+    "q_en": "Which teaching strategy is most effective for promoting holistic development in early childhood education?",
+    "q_hi": "प्रारंभिक बाल्यावस्था शिक्षा में सर्वांगीण विकास को बढ़ावा देने के लिए कौन-सी शिक्षण रणनीति सर्वाधिक प्रभावी है?",
+    "op_en": [
+      "Focusing only on physical classroom activities",
+      "Limiting tasks only to academic skills",
+      "Teaching all lessons through the lecture method",
+      "Integrating physical, cognitive, and affective development"
+    ],
+    "op_hi": [
+      "केवल शारीरिक कक्षा की गतिविधियों पर ध्यान केंद्रित करना",
+      "कार्यों को केवल शैक्षणिक कौशलों तक सीमित रखना",
+      "सभी पाठों को व्याख्यान विधि के माध्यम से पढ़ाना",
+      "शारीरिक, संज्ञानात्मक, भावात्मक विकास को एकीकृत करना"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br><b>Holistic development</b> (all-round development) in Early Childhood Care and Education (ECCE) addresses every dimension of a child's growth.<br>Therefore, <b>integrating physical, cognitive, and affective (emotional/social) development</b> through play-based and activity-centered learning is the most effective strategy.<br><br><b>Solution (HI):</b><br>प्रारंभिक बाल्यावस्था शिक्षा (ECCE) में <b>सर्वांगीण विकास</b> का तात्पर्य बच्चे के हर पहलू के संतुलित विकास से है।<br>इसलिए खेल और गतिविधियों के माध्यम से <b>शारीरिक, संज्ञानात्मक और भावात्मक विकास को एकीकृत करना</b> सर्वाधिक प्रभावी रणनीति है।<br><br><b>Short Trick:</b><br><b>सर्वांगीण (Holistic)</b> = सभी पक्षों का एकीकरण (शारीरिक + संज्ञानात्मक + भावात्मक)।<br><br><b>Final Answer:</b> Integrating physical, cognitive, and affective development (शारीरिक, संज्ञानात्मक, भावात्मक विकास को एकीकृत करना)"
+  },
+  {
+    "section": "Teaching Methodology",
+    "topic": "Curriculum Construction",
+    "difficulty": "Easy",
+    "q_en": "Which principle of curriculum construction focuses on organizing learning experiences from simple to complex to facilitate understanding?",
+    "q_hi": "पाठ्यचर्या निर्माण का कौन-सा सिद्धांत समझ को सुगम बनाने के लिए अधिगम अनुभवों को सरल से जटिल (Simple to complex) क्रम में व्यवस्थित करने पर केंद्रित है?",
+    "op_en": [
+      "Sequencing learning experiences",
+      "Integrating assessment tools",
+      "Promoting collaborative teaching",
+      "Emphasizing classroom management"
+    ],
+    "op_hi": [
+      "अधिगम अनुभवों का अनुक्रमण (Sequencing learning experiences)",
+      "आकलन उपकरणों का एकीकरण",
+      "सहयोगात्मक शिक्षण को बढ़ावा देना",
+      "कक्षा प्रबंधन पर बल देना"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>In curriculum design (such as Tyler's model), <b>sequencing learning experiences</b> refers to arranging content and activities in a logical, progressive order—such as <b>from simple to complex</b>, concrete to abstract, or known to unknown—so that each experience builds upon the previous one.<br><br><b>Solution (HI):</b><br>पाठ्यचर्या निर्माण में <b>अधिगम अनुभवों का अनुक्रमण (Sequencing learning experiences)</b> विषयवस्तु को तार्किक और क्रमिक रूप से (जैसे <b>सरल से जटिल</b>, ज्ञात से अज्ञात, मूर्त से अमूर्त) व्यवस्थित करने से संबंधित है, जिससे विद्यार्थियों की समझ क्रमिक रूप से विकसित हो सके।<br><br><b>Short Trick:</b><br>सरल से जटिल (Simple to complex) = एक <b>क्रम (Sequence)</b> $\\Rightarrow$ <b>Sequencing learning experiences</b>।<br><br><b>Final Answer:</b> Sequencing learning experiences (अधिगम अनुभवों का अनुक्रमण)"
+  },
+  {
+    "section": "Teaching Methodology",
+    "topic": "Language Across the Curriculum",
+    "difficulty": "Easy",
+    "q_en": "In the context of teaching methodology, what does 'language across the curriculum' primarily emphasize?",
+    "q_hi": "शिक्षण पद्धति के संदर्भ में, 'पाठ्यचर्या में भाषा (Language across the curriculum)' मुख्य रूप से किस पर बल देता है?",
+    "op_en": [
+      "Reading only in literature classes",
+      "Focusing on vocabulary in math",
+      "Teaching grammar in science lessons",
+      "Integrating language skills in all subjects"
+    ],
+    "op_hi": [
+      "केवल साहित्य की कक्षाओं में पठन",
+      "गणित में शब्दावली पर ध्यान केंद्रित करना",
+      "विज्ञान के पाठों में व्याकरण पढ़ाना",
+      "सभी विषयों में भाषा कौशलों को एकीकृत करना"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>The <b>Language Across the Curriculum (LAC)</b> approach recognizes that language is the medium of all learning and not limited to language classrooms alone.<br>It emphasizes <b>integrating language skills (listening, speaking, reading, writing) across all school subjects</b> such as Science, Maths, and Social Studies.<br><br><b>Solution (HI):</b><br><b>पाठ्यचर्या में भाषा (LAC)</b> उपागम इस सिद्धांत पर आधारित है कि भाषा केवल भाषा की कक्षा तक सीमित नहीं है, बल्कि यह सभी विषयों को सीखने का माध्यम है।<br>यह <b>सभी विषयों में भाषा कौशलों (सुनना, बोलना, पढ़ना, लिखना) को एकीकृत करने</b> पर बल देता है।<br><br><b>Short Trick:</b><br><b>Across the curriculum</b> (संपूर्ण पाठ्यचर्या में) = <b>Integrating language skills in all subjects</b>।<br><br><b>Final Answer:</b> Integrating language skills in all subjects (सभी विषयों में भाषा कौशलों को एकीकृत करना)"
+  },
+  {
+    "section": "Teaching Methodology",
+    "topic": "Academic Disciplines",
+    "difficulty": "Medium",
+    "q_en": "In the context of teaching methodology, which of the following best describes a 'discipline of knowledge'?",
+    "q_hi": "शिक्षण पद्धति के संदर्भ में, 'ज्ञान की विद्याशाखा (discipline of knowledge)' का सर्वोत्तम वर्णन निम्नलिखित में से क्या है?",
+    "op_en": [
+      "A flexible teaching style used in classrooms for all lessons",
+      "Basic general knowledge shared by everyone through lectures",
+      "A set of rules for classroom management while teaching lessons",
+      "A recognized field with established methods and boundaries"
+    ],
+    "op_hi": [
+      "सभी पाठों के लिए कक्षाओं में प्रयुक्त की जाने वाली लचीली शिक्षण शैली",
+      "व्याख्यानों के माध्यम से सभी द्वारा साझा किया जाने वाला मूलभूत सामान्य ज्ञान",
+      "पाठ पढ़ाते समय कक्षा प्रबंधन के लिए नियमों का समूह",
+      "स्थापित विधियों और सीमाओं वाला मान्यता प्राप्त क्षेत्र"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>An academic <b>discipline of knowledge</b> (such as Physics, History, or Economics) is defined as a structured, <b>recognized field of study with its own specialized body of knowledge, established research methods, concepts, and boundaries</b>.<br>It should not be confused with classroom discipline (management rules) or general teaching style.<br><br><b>Solution (HI):</b><br><b>ज्ञान की विद्याशाखा (Discipline of knowledge)</b> से तात्पर्य अध्ययन के किसी ऐसे संगठित एवं <b>मान्यता प्राप्त क्षेत्र</b> से है जिसकी अपनी विशेष अवधारणाएँ, <b>स्थापित शोध विधियाँ और स्पष्ट सीमाएँ</b> होती हैं (जैसे इतिहास, भौतिकी, अर्थशास्त्र)।<br>इसे कक्षा अनुशासन के नियमों से भ्रमित नहीं करना चाहिए।<br><br><b>Short Trick:</b><br>Discipline of knowledge = अनुशासन नहीं, बल्कि <b>स्थापित विधियों व सीमाओं वाला ज्ञान का क्षेत्र</b>।<br><br><b>Final Answer:</b> A recognized field with established methods and boundaries (स्थापित विधियों और सीमाओं वाला मान्यता प्राप्त क्षेत्र)"
+  },
+  {
+    "section": "Teaching Methodology",
+    "topic": "Bloom's Taxonomy & Content Analysis",
+    "difficulty": "Medium",
+    "q_en": "Which of the following best exemplifies the alignment of subject content analysis with clearly defined learning objectives in a school subject?",
+    "q_hi": "निम्नलिखित में से कौन-सा किसी विद्यालयी विषय में विषयवस्तु विश्लेषण (Subject content analysis) के स्पष्ट रूप से परिभाषित अधिगम उद्देश्यों के साथ संरेखण का सर्वोत्तम उदाहरण है?",
+    "op_en": [
+      "Presenting textbook chapters sequentially without linking them to outcomes",
+      "Emphasizing factual knowledge without considering broader instructional goals",
+      "Organizing subject matter as per cognitive, affective, psychomotor objectives",
+      "Selecting subject topics based on teacher familiarity and personal preference"
+    ],
+    "op_hi": [
+      "पाठ्यपुस्तक के अध्यायों को परिणामों से जोड़े बिना क्रमिक रूप से प्रस्तुत करना",
+      "व्यापक अनुदेशात्मक लक्ष्यों पर विचार किए बिना तथ्यात्मक ज्ञान पर बल देना",
+      "विषयवस्तु को संज्ञानात्मक, भावात्मक और मनोगत्यात्मक उद्देश्यों के अनुसार व्यवस्थित करना",
+      "शिक्षक की परिचितता और व्यक्तिगत पसंद के आधार पर विषय के टॉपिक्स का चयन करना"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Effective pedagogical content analysis aligns subject matter directly with well-defined learning outcomes based on <b>Bloom's Taxonomy</b>—specifically the three domains: <b>Cognitive</b> (knowledge/thinking), <b>Affective</b> (attitudes/values), and <b>Psychomotor</b> (skills/actions).<br>Simply following textbook order mechanically or teacher preference fails to align content with educational objectives.<br><br><b>Solution (HI):</b><br>प्रभावी विषयवस्तु विश्लेषण में पाठ की सामग्री को <b>ब्लूम के वर्गीकरण (Bloom's Taxonomy)</b> के तीनों पक्षों—<b>संज्ञानात्मक (Cognitive), भावात्मक (Affective) और मनोगत्यात्मक (Psychomotor) उद्देश्यों</b>—के अनुरूप व्यवस्थित किया जाता है।<br>अन्य विकल्प अधिगम परिणामों (Outcomes) की उपेक्षा करते हैं।<br><br><b>Short Trick:</b><br>Learning Objectives = <b>Bloom's 3 Domains (Cognitive, Affective, Psychomotor)</b> $\\Rightarrow$ विकल्प 3।<br><br><b>Final Answer:</b> Organizing subject matter as per cognitive, affective, psychomotor objectives (विषयवस्तु को संज्ञानात्मक, भावात्मक और मनोगत्यात्मक उद्देश्यों के अनुसार व्यवस्थित करना)"
+  }
+]
