@@ -1,6 +1,6 @@
 {
-  "updatedAt": 1796733987429,
-  "totalStudents": 752,
+  "updatedAt": 1796882695824,
+  "totalStudents": 753,
   "totalSubmissions": 5000,
   "global": [
     {
@@ -355,186 +355,6 @@
     }
   ],
   "tests": {
-    "Warder_hindi_language_and_comprehension1": {
-      "total": 83,
-      "top": [
-        {
-          "h": "u_1aqn2mo",
-          "n": "Ravi",
-          "s": 20,
-          "t": 149,
-          "a": 0
-        },
-        {
-          "h": "u_1nngez7",
-          "n": "Rajan tiwari",
-          "s": 20,
-          "t": 169,
-          "a": 100
-        },
-        {
-          "h": "u_1ps5sb",
-          "n": "Sajid khan",
-          "s": 20,
-          "t": 229,
-          "a": 0
-        },
-        {
-          "h": "u_9q7lp8",
-          "n": "Mohammad Arsalan",
-          "s": 20,
-          "t": 322,
-          "a": 0
-        },
-        {
-          "h": "u_1vcnn72",
-          "n": "rahul",
-          "s": 18.75,
-          "t": 304,
-          "a": 0
-        },
-        {
-          "h": "u_13oziju",
-          "n": "Anjalu",
-          "s": 18.75,
-          "t": 412,
-          "a": 0
-        },
-        {
-          "h": "u_gnj8to",
-          "n": "Mohit Rana",
-          "s": 17.75,
-          "t": 376,
-          "a": 95
-        },
-        {
-          "h": "u_dmpgms",
-          "n": "Vivek tiwari",
-          "s": 17.5,
-          "t": 236,
-          "a": 90
-        },
-        {
-          "h": "u_1swhjtn",
-          "n": "Viv",
-          "s": 17.5,
-          "t": 368,
-          "a": 0
-        },
-        {
-          "h": "u_1jt7r4w",
-          "n": "pratibha",
-          "s": 17.5,
-          "t": 481,
-          "a": 90
-        },
-        {
-          "h": "u_1c7nh2a",
-          "n": "Ashish Tevathiya",
-          "s": 16.25,
-          "t": 350,
-          "a": 85
-        },
-        {
-          "h": "u_1966oxy",
-          "n": "Shub",
-          "s": 16.25,
-          "t": 469,
-          "a": 85
-        },
-        {
-          "h": "u_1uxzl5t",
-          "n": "manmohan",
-          "s": 16.25,
-          "t": 472,
-          "a": 0
-        },
-        {
-          "h": "u_1yclxwy",
-          "n": "Prachi Sharma",
-          "s": 15.5,
-          "t": 280,
-          "a": 89
-        },
-        {
-          "h": "u_a2sokk",
-          "n": "Sumit Gaur",
-          "s": 15.25,
-          "t": 285,
-          "a": 84
-        },
-        {
-          "h": "u_ncf254",
-          "n": "Kirti Singh",
-          "s": 15.25,
-          "t": 328,
-          "a": 84
-        },
-        {
-          "h": "u_tht4wd",
-          "n": "Tarun",
-          "s": 15.25,
-          "t": 419,
-          "a": 84
-        },
-        {
-          "h": "u_rw8zf5",
-          "n": "Deepak",
-          "s": 15.25,
-          "t": 542,
-          "a": 84
-        },
-        {
-          "h": "u_vivy2m",
-          "n": "Amit yadav",
-          "s": 15.25,
-          "t": 543,
-          "a": 84
-        },
-        {
-          "h": "u_dw3fj3",
-          "n": "Mohit",
-          "s": 15,
-          "t": 376,
-          "a": 80
-        },
-        {
-          "h": "u_1mkc3vg",
-          "n": "Sagar",
-          "s": 15,
-          "t": 429,
-          "a": 80
-        },
-        {
-          "h": "u_ijlt90",
-          "n": "Vishal Baliyan",
-          "s": 15,
-          "t": 488,
-          "a": 0
-        },
-        {
-          "h": "u_k915xr",
-          "n": "Tyagi",
-          "s": 15,
-          "t": 566,
-          "a": 80
-        },
-        {
-          "h": "u_1utonjz",
-          "n": "Manmohan",
-          "s": 14,
-          "t": 220,
-          "a": 79
-        },
-        {
-          "h": "u_1ua5p76",
-          "n": "Jeet",
-          "s": 14,
-          "t": 315,
-          "a": 79
-        }
-      ]
-    },
     "Assistant Superintendent English": {
       "total": 16,
       "top": [
@@ -2908,6 +2728,186 @@
           "s": 0,
           "t": 481,
           "a": 0
+        }
+      ]
+    },
+    "Warder_hindi_language_and_comprehension1": {
+      "total": 82,
+      "top": [
+        {
+          "h": "u_1aqn2mo",
+          "n": "Ravi",
+          "s": 20,
+          "t": 149,
+          "a": 0
+        },
+        {
+          "h": "u_1nngez7",
+          "n": "Rajan tiwari",
+          "s": 20,
+          "t": 169,
+          "a": 100
+        },
+        {
+          "h": "u_1ps5sb",
+          "n": "Sajid khan",
+          "s": 20,
+          "t": 229,
+          "a": 0
+        },
+        {
+          "h": "u_9q7lp8",
+          "n": "Mohammad Arsalan",
+          "s": 20,
+          "t": 322,
+          "a": 0
+        },
+        {
+          "h": "u_1vcnn72",
+          "n": "rahul",
+          "s": 18.75,
+          "t": 304,
+          "a": 0
+        },
+        {
+          "h": "u_13oziju",
+          "n": "Anjalu",
+          "s": 18.75,
+          "t": 412,
+          "a": 0
+        },
+        {
+          "h": "u_gnj8to",
+          "n": "Mohit Rana",
+          "s": 17.75,
+          "t": 376,
+          "a": 95
+        },
+        {
+          "h": "u_dmpgms",
+          "n": "Vivek tiwari",
+          "s": 17.5,
+          "t": 236,
+          "a": 90
+        },
+        {
+          "h": "u_1swhjtn",
+          "n": "Viv",
+          "s": 17.5,
+          "t": 368,
+          "a": 0
+        },
+        {
+          "h": "u_1jt7r4w",
+          "n": "pratibha",
+          "s": 17.5,
+          "t": 481,
+          "a": 90
+        },
+        {
+          "h": "u_1c7nh2a",
+          "n": "Ashish Tevathiya",
+          "s": 16.25,
+          "t": 350,
+          "a": 85
+        },
+        {
+          "h": "u_1966oxy",
+          "n": "Shub",
+          "s": 16.25,
+          "t": 469,
+          "a": 85
+        },
+        {
+          "h": "u_1uxzl5t",
+          "n": "manmohan",
+          "s": 16.25,
+          "t": 472,
+          "a": 0
+        },
+        {
+          "h": "u_1yclxwy",
+          "n": "Prachi Sharma",
+          "s": 15.5,
+          "t": 280,
+          "a": 89
+        },
+        {
+          "h": "u_a2sokk",
+          "n": "Sumit Gaur",
+          "s": 15.25,
+          "t": 285,
+          "a": 84
+        },
+        {
+          "h": "u_ncf254",
+          "n": "Kirti Singh",
+          "s": 15.25,
+          "t": 328,
+          "a": 84
+        },
+        {
+          "h": "u_tht4wd",
+          "n": "Tarun",
+          "s": 15.25,
+          "t": 419,
+          "a": 84
+        },
+        {
+          "h": "u_rw8zf5",
+          "n": "Deepak",
+          "s": 15.25,
+          "t": 542,
+          "a": 84
+        },
+        {
+          "h": "u_vivy2m",
+          "n": "Amit yadav",
+          "s": 15.25,
+          "t": 543,
+          "a": 84
+        },
+        {
+          "h": "u_dw3fj3",
+          "n": "Mohit",
+          "s": 15,
+          "t": 376,
+          "a": 80
+        },
+        {
+          "h": "u_1mkc3vg",
+          "n": "Sagar",
+          "s": 15,
+          "t": 429,
+          "a": 80
+        },
+        {
+          "h": "u_ijlt90",
+          "n": "Vishal Baliyan",
+          "s": 15,
+          "t": 488,
+          "a": 0
+        },
+        {
+          "h": "u_k915xr",
+          "n": "Tyagi",
+          "s": 15,
+          "t": 566,
+          "a": 80
+        },
+        {
+          "h": "u_1utonjz",
+          "n": "Manmohan",
+          "s": 14,
+          "t": 220,
+          "a": 79
+        },
+        {
+          "h": "u_1ua5p76",
+          "n": "Jeet",
+          "s": 14,
+          "t": 315,
+          "a": 79
         }
       ]
     },
@@ -9173,6 +9173,13 @@
           "a": 0
         },
         {
+          "h": "u_fm0akq",
+          "n": "AMIT KUMAR",
+          "s": 1.75,
+          "t": 83,
+          "a": 28
+        },
+        {
           "h": "u_v28bo8",
           "n": "Aki",
           "s": 1,
@@ -9206,13 +9213,6 @@
           "s": -0.25,
           "t": 84,
           "a": 0
-        },
-        {
-          "h": "u_fm0akq",
-          "n": "AMIT KUMAR",
-          "s": -0.5,
-          "t": 114,
-          "a": 19
         },
         {
           "h": "u_1ws7fxy",
@@ -18817,6 +18817,18 @@
           "s": 122,
           "t": 7187,
           "a": 77
+        }
+      ]
+    },
+    "quick_drill_1796833295548": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_w66qg4",
+          "n": "8587961053",
+          "s": 1.25,
+          "t": 12,
+          "a": 30
         }
       ]
     }
