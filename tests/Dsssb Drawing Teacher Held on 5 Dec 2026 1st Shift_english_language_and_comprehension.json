@@ -1,0 +1,422 @@
+[
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Sentence Rearrangement",
+    "difficulty": "Easy",
+    "q_en": "Parts of a sentence are given below. The first and last parts (1 and 6) are fixed. Rearrange the remaining parts (A, B, C, and D) in the correct order to form a meaningful sentence.<br>(1) The startup overcame early / (A) challenges by revising its / (B) investor support, expanding into / (C) business model, gaining / (D) new markets, and strengthening / (6) its long-term credibility.",
+    "q_hi": "Parts of a sentence are given below. The first and last parts (1 and 6) are fixed. Rearrange the remaining parts (A, B, C, and D) in the correct order to form a meaningful sentence.<br>(1) The startup overcame early / (A) challenges by revising its / (B) investor support, expanding into / (C) business model, gaining / (D) new markets, and strengthening / (6) its long-term credibility.",
+    "op_en": [
+      "ABCD",
+      "ACBD",
+      "BACD",
+      "CABD"
+    ],
+    "op_hi": [
+      "ABCD",
+      "ACBD",
+      "BACD",
+      "CABD"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Connect the phrases logically:<br>(1) The startup overcame early $\\Rightarrow$ (A) challenges by revising its<br>(A) revising its $\\Rightarrow$ (C) business model, gaining<br>(C) gaining $\\Rightarrow$ (B) investor support, expanding into<br>(B) expanding into $\\Rightarrow$ (D) new markets, and strengthening<br>(6) its long-term credibility.<br>Correct order: <b>ACBD</b>.<br><br><b>Solution (HI):</b><br>वाक्य खंडों को सही क्रम में जोड़ें:<br>(1) early के बाद (A) challenges आएगा।<br>(A) revising its के बाद (C) business model, gaining आएगा।<br>(C) gaining के बाद (B) investor support, expanding into आएगा।<br>(B) expanding into के बाद (D) new markets, and strengthening (6) से जुड़ेगा।<br>सही क्रम: <b>ACBD</b>।<br><br><b>Short Trick:</b><br>Mandatory pairs बनाएँ: \"early\" $+$ \"challenges\" (1–A) और \"revising its\" $+$ \"business model\" (A–C) $\\Rightarrow$ <b>ACBD</b>।<br><br><b>Final Answer:</b> ACBD"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Fill in the Blanks",
+    "difficulty": "Easy",
+    "q_en": "Select the most appropriate option to fill in the blank.<br><br>After a long week of work, she would _____ spend her weekend hiking in the mountains, enjoying the fresh air and peaceful surroundings, than staying at home watching TV or running errands.",
+    "q_hi": "Select the most appropriate option to fill in the blank.<br><br>After a long week of work, she would _____ spend her weekend hiking in the mountains, enjoying the fresh air and peaceful surroundings, than staying at home watching TV or running errands.",
+    "op_en": [
+      "really",
+      "confidently",
+      "rather",
+      "quite"
+    ],
+    "op_hi": [
+      "really",
+      "confidently",
+      "rather",
+      "quite"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>To express preference between two choices, English grammar uses the fixed correlative structure <b>\"would rather ... than\"</b>.<br>Here, \"than staying at home\" clearly pairs with <b>rather</b>.<br><br><b>Solution (HI):</b><br>दो विकल्पों में से किसी एक को प्राथमिकता (Preference) देने के लिए अंग्रेजी व्याकरण में <b>\"would rather ... than\"</b> संरचना का प्रयोग होता है।<br>वाक्य में 'would' और 'than' दोनों दिए गए हैं, इसलिए रिक्त स्थान में <b>rather</b> आएगा।<br><br><b>Short Trick:</b><br>Fixed Pair Rule: <b>would + rather + ... + than</b> $\\Rightarrow$ <b>rather</b>।<br><br><b>Final Answer:</b> rather"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "One-Word Substitution",
+    "difficulty": "Easy",
+    "q_en": "Choose an option, which can be substituted for the highlighted words.<br>The doctors worked tirelessly to contain a/an <u><b>disease that spreads quickly</b></u> before it could endanger the population.",
+    "q_hi": "Choose an option, which can be substituted for the highlighted words.<br>The doctors worked tirelessly to contain a/an <u><b>disease that spreads quickly</b></u> before it could endanger the population.",
+    "op_en": [
+      "panacea",
+      "epidemic",
+      "antidote",
+      "immune"
+    ],
+    "op_hi": [
+      "panacea",
+      "epidemic",
+      "antidote",
+      "immune"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br><b>Epidemic</b> means a widespread occurrence of an infectious disease in a community at a particular time that spreads rapidly.<br>Other options:<br>Panacea $\\Rightarrow$ A remedy for all diseases or difficulties.<br>Antidote $\\Rightarrow$ A medicine taken to counteract a particular poison.<br>Immune $\\Rightarrow$ Resistant to a particular infection.<br><br><b>Solution (HI):</b><br><b>Epidemic (महामारी)</b> का अर्थ ऐसी संक्रामक बीमारी है जो किसी क्षेत्र में बहुत तेजी से फैलती है।<br>अन्य विकल्प: Panacea (रामबाण औषधि), Antidote (विषनाशक), Immune (प्रतिरक्षित)।<br><br><b>Short Trick:</b><br>Epi (upon) + demos (people) $\\Rightarrow$ लोगों में तेजी से फैलने वाला रोग = <b>epidemic</b>।<br><br><b>Final Answer:</b> epidemic"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Spelling Error",
+    "difficulty": "Easy",
+    "q_en": "Select the most appropriate option that rectifies the incorrectly spelt word in the given sentence.<br><br>The machinery was damaged due to irregullar maintenance.",
+    "q_hi": "Select the most appropriate option that rectifies the incorrectly spelt word in the given sentence.<br><br>The machinery was damaged due to irregullar maintenance.",
+    "op_en": [
+      "dameged",
+      "machinary",
+      "maintenence",
+      "irregular"
+    ],
+    "op_hi": [
+      "dameged",
+      "machinary",
+      "maintenence",
+      "irregular"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>In the sentence, the word <b>\"irregullar\"</b> is spelt incorrectly with a double 'l'.<br>Its correct spelling is <b>irregular</b> (i-r-r-e-g-u-l-a-r).<br>The other three options (dameged, machinary, maintenence) are misspelt.<br><br><b>Solution (HI):</b><br>दिए गए वाक्य में <b>\"irregullar\"</b> की वर्तनी गलत है (इसमें दो 'l' नहीं, एक 'l' आता है)।<br>इसकी सही वर्तनी <b>irregular</b> (अनियमित) है। अन्य तीनों विकल्पों की वर्तनी गलत दी गई है।<br><br><b>Short Trick:</b><br>ir + regular = <b>irregular</b> (केवल 'r' दो बार आता है, 'l' एक बार)।<br><br><b>Final Answer:</b> irregular"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "One-Word Substitution",
+    "difficulty": "Easy",
+    "q_en": "Select the option from the given alternatives that can be used as a one-word substitute for the given phrase:<br>He identified himself as <b>a person who believes in the absence of government and laws</b>, arguing that society functions best without imposed authority.",
+    "q_hi": "Select the option from the given alternatives that can be used as a one-word substitute for the given phrase:<br>He identified himself as <b>a person who believes in the absence of government and laws</b>, arguing that society functions best without imposed authority.",
+    "op_en": [
+      "Nihilist",
+      "Atheist",
+      "Anarchist",
+      "Pacifist"
+    ],
+    "op_hi": [
+      "Nihilist",
+      "Atheist",
+      "Anarchist",
+      "Pacifist"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>An <b>Anarchist</b> is a person who believes in or advocates the abolition of all government and laws.<br>Other options:<br>Nihilist $\\Rightarrow$ One who rejects all religious and moral principles, believing life is meaningless.<br>Atheist $\\Rightarrow$ One who does not believe in the existence of God.<br>Pacifist $\\Rightarrow$ One who opposes war and violence.<br><br><b>Solution (HI):</b><br><b>Anarchist (अराजकतावादी)</b> उस व्यक्ति को कहते हैं जो सरकार और कानूनों के अभाव में विश्वास रखता है।<br>अन्य विकल्प: Nihilist (शून्यवादी), Atheist (नास्तिक), Pacifist (शांतिवादी)।<br><br><b>Short Trick:</b><br>An (without) + archy (rule/government) + ist (person) = <b>Anarchist</b>।<br><br><b>Final Answer:</b> Anarchist"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Antonyms",
+    "difficulty": "Easy",
+    "q_en": "Select the most appropriate ANTONYM of the highlighted word.<br>During the interview, it was noticed that his demeanor was exceptionally <b>cordial</b>.",
+    "q_hi": "Select the most appropriate ANTONYM of the highlighted word.<br>During the interview, it was noticed that his demeanor was exceptionally <b>cordial</b>.",
+    "op_en": [
+      "amiable",
+      "affable",
+      "genial",
+      "hostile"
+    ],
+    "op_hi": [
+      "amiable",
+      "affable",
+      "genial",
+      "hostile"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br><b>Cordial</b> means warm, friendly, and polite.<br>Its exact antonym is <b>hostile</b> (unfriendly, antagonistic).<br>Amiable, affable, and genial are all synonyms of cordial.<br><br><b>Solution (HI):</b><br><b>Cordial</b> का अर्थ सौहार्दपूर्ण, मिलनसार या मैत्रीपूर्ण होता है।<br>इसका सही विलोम शब्द <b>hostile</b> (शत्रुतापूर्ण / अमित्रवत) है।<br>Amiable, affable और genial तीनों cordial के पर्यायवाची हैं।<br><br><b>Short Trick:</b><br>Odd-one-out लगाएँ: amiable, affable, genial (तीनों सकारात्मक/मिलनसार) $\\Rightarrow$ केवल <b>hostile</b> नकारात्मक है।<br><br><b>Final Answer:</b> hostile"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Articles",
+    "difficulty": "Easy",
+    "q_en": "Select the most appropriate option to fill in the blanks. If no article is required, select the option with ‘No article required’.<br><br>It was during _____ final moments of the negotiation that _____ team of diplomats from the small island nation proposed an innovative solution, which was eventually accepted by all parties involved in the peace talks, marking a milestone in global diplomacy.",
+    "q_hi": "Select the most appropriate option to fill in the blanks. If no article is required, select the option with ‘No article required’.<br><br>It was during _____ final moments of the negotiation that _____ team of diplomats from the small island nation proposed an innovative solution, which was eventually accepted by all parties involved in the peace talks, marking a milestone in global diplomacy.",
+    "op_en": [
+      "the, a",
+      "the, the",
+      "a, the",
+      "no article required, the"
+    ],
+    "op_hi": [
+      "the, a",
+      "the, the",
+      "a, the",
+      "no article required, the"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>1) <b>the final moments</b>: Definite article 'the' is used before specific/ordinal adjectives like 'final', 'first', 'last', especially when specified by 'of the negotiation'.<br>2) <b>a team of diplomats</b>: Indefinite article 'a' is used because this singular collective noun ('team') is introduced for the first time in the sentence.<br>Therefore, <b>the, a</b> is correct.<br><br><b>Solution (HI):</b><br>1) पहले रिक्त स्थान में <b>the</b> आएगा क्योंकि 'final moments of the negotiation' एक निश्चित समय की ओर संकेत कर रहा है ('final' से पहले 'the' लगता है)।<br>2) दूसरे रिक्त स्थान में <b>a</b> आएगा क्योंकि 'team of diplomats' का उल्लेख पहली बार एकवचन संज्ञा के रूप में हुआ है।<br>अतः सही विकल्प <b>the, a</b> है।<br><br><b>Short Trick:</b><br>the + final/first/last + noun तथा पहली बार आने वाले singular noun से पहले 'a' $\\Rightarrow$ <b>the, a</b>।<br><br><b>Final Answer:</b> the, a"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "One-Word Substitution",
+    "difficulty": "Easy",
+    "q_en": "Select the most appropriate option that can substitute the highlighted words in the given sentence.<br><br>The young prince will take over the throne after the <b>legal ending of the current king’s rule.</b>",
+    "q_hi": "Select the most appropriate option that can substitute the highlighted words in the given sentence.<br><br>The young prince will take over the throne after the <b>legal ending of the current king’s rule.</b>",
+    "op_en": [
+      "decoration",
+      "invitation",
+      "navigation",
+      "abdication"
+    ],
+    "op_hi": [
+      "decoration",
+      "invitation",
+      "navigation",
+      "abdication"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br><b>Abdication</b> refers to the formal act of a monarch stepping down from or legally renouncing the throne/rule.<br>Other options: decoration (ornamentation), invitation (request to attend), navigation (directing a course).<br><br><b>Solution (HI):</b><br><b>Abdication (पदत्याग / सिंहासन त्याग)</b> का अर्थ किसी राजा द्वारा औपचारिक रूप से अपना शासन या राजगद्दी त्याग देना होता है।<br>अन्य विकल्प (सजावट, निमंत्रण, दिशा-निर्देशन) असंगत हैं।<br><br><b>Short Trick:</b><br>Throne / King's rule छोड़ना = <b>abdication</b> (ab = away, dicare = declare)।<br><br><b>Final Answer:</b> abdication"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Antonyms",
+    "difficulty": "Easy",
+    "q_en": "Select the most appropriate ANTONYM of the highlighted word.<br><br>He gave an <b>honest</b> opinion, even though it was difficult to express.",
+    "q_hi": "Select the most appropriate ANTONYM of the highlighted word.<br><br>He gave an <b>honest</b> opinion, even though it was difficult to express.",
+    "op_en": [
+      "genuine",
+      "sincere",
+      "unethical",
+      "truthful"
+    ],
+    "op_hi": [
+      "genuine",
+      "sincere",
+      "unethical",
+      "truthful"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br><b>Honest</b> means truthful, fair, and morally upright.<br>Among the options, genuine, sincere, and truthful are synonyms of honest, while <b>unethical</b> (lacking moral principles/dishonest) is the most appropriate antonym.<br><br><b>Solution (HI):</b><br><b>Honest</b> का अर्थ ईमानदार या सच्चा होता है।<br>विकल्पों में genuine, sincere और truthful इसके पर्यायवाची हैं, जबकि <b>unethical</b> (अनैतिक) इसका सबसे उपयुक्त विलोम शब्द है।<br><br><b>Short Trick:</b><br>तीन सकारात्मक विकल्प (genuine, sincere, truthful) हटा दें $\\Rightarrow$ एकमात्र नकारात्मक विकल्प <b>unethical</b>।<br><br><b>Final Answer:</b> unethical"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Prepositions",
+    "difficulty": "Easy",
+    "q_en": "<b>Select the most appropriate option to fill in the blank.</b><br><br>I saw the children wandering slowly __________ the road.",
+    "q_hi": "<b>Select the most appropriate option to fill in the blank.</b><br><br>I saw the children wandering slowly __________ the road.",
+    "op_en": [
+      "during",
+      "along",
+      "through",
+      "with"
+    ],
+    "op_hi": [
+      "during",
+      "along",
+      "through",
+      "with"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>The preposition <b>along</b> is used to show movement in a line next to or following the length of something (like a road, river, or beach).<br>Sentence: \"I saw the children wandering slowly <b>along</b> the road.\"<br><br><b>Solution (HI):</b><br>सड़क, नदी या किनारे के साथ-साथ चलने के लिए Preposition <b>along</b> का प्रयोग किया जाता है।<br>अन्य विकल्प: during (समय के लिए), through (किसी बंद स्थान के आर-पार), with (साथ/साधन के लिए)।<br><br><b>Short Trick:</b><br>Road / River / Street के किनारे-किनारे चलना $\\Rightarrow$ हमेशा <b>along</b>।<br><br><b>Final Answer:</b> along"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Idioms & Phrases",
+    "difficulty": "Medium",
+    "q_en": "In the following question, a statement has been given with a highlighted text. You are required to replace the highlighted text with the correct proverb given in the options.<br><br>The manager's sudden outburst created a serious problem in the office. Everyone was taken aback by the commotion, but they quickly realized it was just <b><u>a trivial matter</u></b> that would eventually resolve itself.",
+    "q_hi": "In the following question, a statement has been given with a highlighted text. You are required to replace the highlighted text with the correct proverb given in the options.<br><br>The manager's sudden outburst created a serious problem in the office. Everyone was taken aback by the commotion, but they quickly realized it was just <b><u>a trivial matter</u></b> that would eventually resolve itself.",
+    "op_en": [
+      "the straw that broke the camel's back",
+      "much ado about nothing",
+      "making a fuss over nothing",
+      "a tempest in a teapot"
+    ],
+    "op_hi": [
+      "the straw that broke the camel's back",
+      "much ado about nothing",
+      "making a fuss over nothing",
+      "a tempest in a teapot"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br><b>A tempest in a teapot</b> (also 'a storm in a teacup') is an idiom/proverb meaning great excitement, commotion, or anger over <b>a trivial matter</b>.<br>It also fits grammatically after \"it was just ...\".<br>Note: \"The straw that broke the camel's back\" means the final minor burden that causes a complete breakdown.<br><br><b>Solution (HI):</b><br><b>A tempest in a teapot</b> का अर्थ है — किसी छोटी या तुच्छ बात (trivial matter) पर बहुत बड़ा हंगामा खड़ा करना (राई का पहाड़ बनाना)।<br>वाक्य में \"it was just ...\" के बाद संज्ञा वाक्यांश के रूप में यही सबसे उपयुक्त बैठता है।<br><br><b>Short Trick:</b><br>चायदानी में तूफान (tempest in a teapot) = तुच्छ बात पर बड़ा हंगामा (a trivial matter)।<br><br><b>Final Answer:</b> a tempest in a teapot"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Spelling Error",
+    "difficulty": "Medium",
+    "q_en": "Identify the INCORRECTLY spelt word.",
+    "q_hi": "Identify the INCORRECTLY spelt word.",
+    "op_en": [
+      "Alliteration",
+      "Argument",
+      "Caprisious",
+      "Mischievous"
+    ],
+    "op_hi": [
+      "Alliteration",
+      "Argument",
+      "Caprisious",
+      "Mischievous"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>The word <b>\"Caprisious\"</b> is spelt incorrectly.<br>Its correct spelling is <b>Capricious</b> (c-a-p-r-i-c-i-o-u-s), meaning given to sudden and unaccountable changes of mood or behaviour.<br>Alliteration, Argument, and Mischievous are correctly spelt.<br><br><b>Solution (HI):</b><br>दिए गए शब्दों में <b>\"Caprisious\"</b> की वर्तनी गलत है।<br>सही वर्तनी <b>Capricious</b> (मनमौजी / चंचल) होती है, जिसमें 's' के स्थान पर 'c' आता है।<br>अन्य तीनों शब्द सही लिखे गए हैं।<br><br><b>Short Trick:</b><br>Caprice (सनक) से बना <b>Capricious</b> $\\Rightarrow$ इसमें 'c' आता है, 's' नहीं।<br><br><b>Final Answer:</b> Caprisious"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Sentence Rearrangement",
+    "difficulty": "Easy",
+    "q_en": "Parts of a sentence are given below. The first part (S1) is in the correct order, while the other parts of the sentence are jumbled up. Arrange the parts in the correct order to form a meaningful and coherent sentence.<br><br>S1. If you study consistently<br>A. and you'll feel more confident during<br>B. and ask questions when confused,<br>C. tests and presentations at school<br>D. your understanding will improve,",
+    "q_hi": "Parts of a sentence are given below. The first part (S1) is in the correct order, while the other parts of the sentence are jumbled up. Arrange the parts in the correct order to form a meaningful and coherent sentence.<br><br>S1. If you study consistently<br>A. and you'll feel more confident during<br>B. and ask questions when confused,<br>C. tests and presentations at school<br>D. your understanding will improve,",
+    "op_en": [
+      "C, D, B, A",
+      "B, D, A, C",
+      "B, C, D, A",
+      "D, B, C, A"
+    ],
+    "op_hi": [
+      "C, D, B, A",
+      "B, D, A, C",
+      "B, C, D, A",
+      "D, B, C, A"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Arrange the clauses step by step:<br>(S1) If you study consistently $\\Rightarrow$ (B) and ask questions when confused,<br>(D) your understanding will improve, $\\Rightarrow$ (A) and you'll feel more confident during<br>(C) tests and presentations at school.<br>Correct sequence: <b>B, D, A, C</b>.<br><br><b>Solution (HI):</b><br>वाक्य को क्रम से जोड़ें:<br>(S1) If you study consistently के साथ (B) and ask questions when confused, जुड़कर शर्त (If-clause) पूरी करता है।<br>इसके बाद परिणाम (D) your understanding will improve, फिर (A) और अंत में (C) tests and presentations at school आएगा।<br>सही क्रम: <b>B, D, A, C</b>।<br><br><b>Short Trick:</b><br>अंतिम जोड़ा देखें: \"during\" (A) $+$ \"tests and presentations\" (C) $\\Rightarrow$ वाक्य AC पर खत्म होगा। केवल विकल्प 2 (<b>B, D, A, C</b>) में A, C अंत में हैं।<br><br><b>Final Answer:</b> B, D, A, C"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Idioms & Phrases",
+    "difficulty": "Medium",
+    "q_en": "Select the most appropriate idiom that can substitute the underlined words in the given sentence.<br><br>During the heated argument at the meeting, Priya <u>accidentally revealed the confidential project details</u> that were meant to stay within the management team.",
+    "q_hi": "Select the most appropriate idiom that can substitute the underlined words in the given sentence.<br><br>During the heated argument at the meeting, Priya <u>accidentally revealed the confidential project details</u> that were meant to stay within the management team.",
+    "op_en": [
+      "added fuel to the fire",
+      "let the cat out of the bag",
+      "spilled the beans",
+      "beat around the bush"
+    ],
+    "op_hi": [
+      "added fuel to the fire",
+      "let the cat out of the bag",
+      "spilled the beans",
+      "beat around the bush"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br><b>Let the cat out of the bag</b> specifically means to reveal a secret carelessly or <b>accidentally</b>.<br>Note: Although \"spilled the beans\" also means revealing a secret, \"let the cat out of the bag\" best captures the nuance of *accidentally* revealing confidential information.<br>Other idioms: added fuel to the fire (made a bad situation worse), beat around the bush (avoided the main topic).<br><br><b>Solution (HI):</b><br><b>Let the cat out of the bag</b> मुहावरे का सटीक अर्थ <b>अनजाने में या गलती से कोई गुप्त बात उजागर कर देना</b> (accidentally reveal a secret) होता है।<br>अन्य विकल्प: added fuel to the fire (आग में घी डालना), beat around the bush (घुमा-फिराकर बात करना)।<br><br><b>Short Trick:</b><br><b>Accidentally</b> reveal a secret = <b>let the cat out of the bag</b>।<br><br><b>Final Answer:</b> let the cat out of the bag"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Antonyms",
+    "difficulty": "Medium",
+    "q_en": "Select the most appropriate ANTONYM of the highlighted word.<br><br>The city’s <b>vibrant</b> cultural scene reflects its rich history and dynamic modern life.",
+    "q_hi": "Select the most appropriate ANTONYM of the highlighted word.<br><br>The city’s <b>vibrant</b> cultural scene reflects its rich history and dynamic modern life.",
+    "op_en": [
+      "spiritless",
+      "colorful",
+      "brilliant",
+      "boring"
+    ],
+    "op_hi": [
+      "spiritless",
+      "colorful",
+      "brilliant",
+      "boring"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br><b>Vibrant</b> means full of energy, spirit, and life.<br>Its most precise antonym is <b>spiritless</b> (lacking energy, vigour, or life).<br>Colorful and brilliant are closer in meaning to vibrant, while boring means uninteresting rather than lifeless.<br><br><b>Solution (HI):</b><br><b>Vibrant</b> का अर्थ जीवंत, ऊर्जावान और उत्साह से भरपूर होता है।<br>इसका सबसे सटीक विलोम शब्द <b>spiritless</b> (निर्जीव / उत्साहहीन / बेजान) है।<br>Colorful और brilliant इसके समानार्थी भाव रखते हैं।<br><br><b>Short Trick:</b><br>Vibrant = Full of life/spirit $\\leftrightarrow$ <b>spiritless</b> (Without spirit)।<br><br><b>Final Answer:</b> spiritless"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "q_en": "<div class=\"mock-passage\"><strong>Comprehension</strong><div class=\"mock-comprehension\">Read the given passage and answer the questions that follow. <br><br>Video games are increasingly studied for their potential to enhance a range of cognitive skills, challenging the view that they are merely recreational distractions. Research in cognitive psychology suggests that certain types of games, particularly action and strategy games, can improve attention, spatial awareness and reaction speed. Players are often required to track multiple visual elements simultaneously, make rapid decisions and adjust strategies in response to changing conditions, all of which exercise core mental processes.<br><br>Problem-solving skills are also strengthened through gameplay. Many games present complex tasks that demand planning, hypothesis testing and flexible thinking. Puzzle-based and role-playing games, for instance, encourage players to analyse patterns, manage resources and anticipate consequences. Multiplayer games add a social dimension, requiring communication, cooperation and the ability to interpret others’ intentions.<br><br>Studies further indicate that these cognitive benefits depend on moderation and game design. Not all games produce the same effects, and excessive play can reduce the positive impact. When balanced with other activities, however, video games can function as informal cognitive training tools, illustrating how interactive digital environments may support learning, adaptability and mental agility in everyday life.</div></div>Which type of games can improve attention and spatial awareness?",
+    "q_hi": "<div class=\"mock-passage\"><strong>Comprehension</strong><div class=\"mock-comprehension\">Read the given passage and answer the questions that follow. <br><br>Video games are increasingly studied for their potential to enhance a range of cognitive skills, challenging the view that they are merely recreational distractions. Research in cognitive psychology suggests that certain types of games, particularly action and strategy games, can improve attention, spatial awareness and reaction speed. Players are often required to track multiple visual elements simultaneously, make rapid decisions and adjust strategies in response to changing conditions, all of which exercise core mental processes.<br><br>Problem-solving skills are also strengthened through gameplay. Many games present complex tasks that demand planning, hypothesis testing and flexible thinking. Puzzle-based and role-playing games, for instance, encourage players to analyse patterns, manage resources and anticipate consequences. Multiplayer games add a social dimension, requiring communication, cooperation and the ability to interpret others’ intentions.<br><br>Studies further indicate that these cognitive benefits depend on moderation and game design. Not all games produce the same effects, and excessive play can reduce the positive impact. When balanced with other activities, however, video games can function as informal cognitive training tools, illustrating how interactive digital environments may support learning, adaptability and mental agility in everyday life.</div></div>Which type of games can improve attention and spatial awareness?",
+    "op_en": [
+      "Simulation and sports games",
+      "Single-player board games",
+      "Action and strategy games",
+      "Puzzle and educational games"
+    ],
+    "op_hi": [
+      "Simulation and sports games",
+      "Single-player board games",
+      "Action and strategy games",
+      "Puzzle and educational games"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>The second sentence of the first paragraph directly states:<br>\"...certain types of games, particularly <b>action and strategy games</b>, can improve attention, spatial awareness and reaction speed.\"<br><br><b>Solution (HI):</b><br>पहले अनुच्छेद के दूसरे वाक्य में स्पष्ट लिखा है कि विशेष रूप से <b>एक्शन और स्ट्रेटेजी गेम्स (Action and strategy games)</b> ध्यान (attention) और स्थानिक जागरूकता (spatial awareness) में सुधार कर सकते हैं।<br><br><b>Short Trick:</b><br>Keyword \"spatial awareness\" पैराग्राफ 1 में खोजें $\\Rightarrow$ <b>Action and strategy games</b>।<br><br><b>Final Answer:</b> Action and strategy games"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "q_en": "<div class=\"mock-passage\"><strong>Comprehension</strong><div class=\"mock-comprehension\">Read the given passage and answer the questions that follow. <br><br>Video games are increasingly studied for their potential to enhance a range of cognitive skills, challenging the view that they are merely recreational distractions. Research in cognitive psychology suggests that certain types of games, particularly action and strategy games, can improve attention, spatial awareness and reaction speed. Players are often required to track multiple visual elements simultaneously, make rapid decisions and adjust strategies in response to changing conditions, all of which exercise core mental processes.<br><br>Problem-solving skills are also strengthened through gameplay. Many games present complex tasks that demand planning, hypothesis testing and flexible thinking. Puzzle-based and role-playing games, for instance, encourage players to analyse patterns, manage resources and anticipate consequences. Multiplayer games add a social dimension, requiring communication, cooperation and the ability to interpret others’ intentions.<br><br>Studies further indicate that these cognitive benefits depend on moderation and game design. Not all games produce the same effects, and excessive play can reduce the positive impact. When balanced with other activities, however, video games can function as informal cognitive training tools, illustrating how interactive digital environments may support learning, adaptability and mental agility in everyday life.</div></div>What mental demand is placed on players during gameplay?",
+    "q_hi": "<div class=\"mock-passage\"><strong>Comprehension</strong><div class=\"mock-comprehension\">Read the given passage and answer the questions that follow. <br><br>Video games are increasingly studied for their potential to enhance a range of cognitive skills, challenging the view that they are merely recreational distractions. Research in cognitive psychology suggests that certain types of games, particularly action and strategy games, can improve attention, spatial awareness and reaction speed. Players are often required to track multiple visual elements simultaneously, make rapid decisions and adjust strategies in response to changing conditions, all of which exercise core mental processes.<br><br>Problem-solving skills are also strengthened through gameplay. Many games present complex tasks that demand planning, hypothesis testing and flexible thinking. Puzzle-based and role-playing games, for instance, encourage players to analyse patterns, manage resources and anticipate consequences. Multiplayer games add a social dimension, requiring communication, cooperation and the ability to interpret others’ intentions.<br><br>Studies further indicate that these cognitive benefits depend on moderation and game design. Not all games produce the same effects, and excessive play can reduce the positive impact. When balanced with other activities, however, video games can function as informal cognitive training tools, illustrating how interactive digital environments may support learning, adaptability and mental agility in everyday life.</div></div>What mental demand is placed on players during gameplay?",
+    "op_en": [
+      "Making rapid decisions",
+      "Minimising attention shifts",
+      "Following linear instructions",
+      "Repeating identical actions"
+    ],
+    "op_hi": [
+      "Making rapid decisions",
+      "Minimising attention shifts",
+      "Following linear instructions",
+      "Repeating identical actions"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>According to the first paragraph:<br>\"Players are often required to track multiple visual elements simultaneously, <b>make rapid decisions</b> and adjust strategies in response to changing conditions...\"<br>Hence, Option 1 is directly supported.<br><br><b>Solution (HI):</b><br>पहले अनुच्छेद के अनुसार, खिलाड़ियों को अक्सर एक साथ कई दृश्य तत्वों पर नज़र रखनी होती है, <b>तेज़ी से निर्णय लेने (Making rapid decisions)</b> होते हैं और बदलती परिस्थितियों के अनुसार रणनीतियाँ बदलनी होती हैं।<br><br><b>Short Trick:</b><br>पैराग्राफ 1 में \"Players are often required to...\" पढ़ें $\\Rightarrow$ <b>Making rapid decisions</b>।<br><br><b>Final Answer:</b> Making rapid decisions"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "q_en": "<div class=\"mock-passage\"><strong>Comprehension</strong><div class=\"mock-comprehension\">Read the given passage and answer the questions that follow. <br><br>Video games are increasingly studied for their potential to enhance a range of cognitive skills, challenging the view that they are merely recreational distractions. Research in cognitive psychology suggests that certain types of games, particularly action and strategy games, can improve attention, spatial awareness and reaction speed. Players are often required to track multiple visual elements simultaneously, make rapid decisions and adjust strategies in response to changing conditions, all of which exercise core mental processes.<br><br>Problem-solving skills are also strengthened through gameplay. Many games present complex tasks that demand planning, hypothesis testing and flexible thinking. Puzzle-based and role-playing games, for instance, encourage players to analyse patterns, manage resources and anticipate consequences. Multiplayer games add a social dimension, requiring communication, cooperation and the ability to interpret others’ intentions.<br><br>Studies further indicate that these cognitive benefits depend on moderation and game design. Not all games produce the same effects, and excessive play can reduce the positive impact. When balanced with other activities, however, video games can function as informal cognitive training tools, illustrating how interactive digital environments may support learning, adaptability and mental agility in everyday life.</div></div>What does the passage imply about cognitive training?",
+    "q_hi": "<div class=\"mock-passage\"><strong>Comprehension</strong><div class=\"mock-comprehension\">Read the given passage and answer the questions that follow. <br><br>Video games are increasingly studied for their potential to enhance a range of cognitive skills, challenging the view that they are merely recreational distractions. Research in cognitive psychology suggests that certain types of games, particularly action and strategy games, can improve attention, spatial awareness and reaction speed. Players are often required to track multiple visual elements simultaneously, make rapid decisions and adjust strategies in response to changing conditions, all of which exercise core mental processes.<br><br>Problem-solving skills are also strengthened through gameplay. Many games present complex tasks that demand planning, hypothesis testing and flexible thinking. Puzzle-based and role-playing games, for instance, encourage players to analyse patterns, manage resources and anticipate consequences. Multiplayer games add a social dimension, requiring communication, cooperation and the ability to interpret others’ intentions.<br><br>Studies further indicate that these cognitive benefits depend on moderation and game design. Not all games produce the same effects, and excessive play can reduce the positive impact. When balanced with other activities, however, video games can function as informal cognitive training tools, illustrating how interactive digital environments may support learning, adaptability and mental agility in everyday life.</div></div>What does the passage imply about cognitive training?",
+    "op_en": [
+      "It excludes entertainment media",
+      "It can occur through interactive play",
+      "It requires expert supervision",
+      "It is effective only in adulthood"
+    ],
+    "op_hi": [
+      "It excludes entertainment media",
+      "It can occur through interactive play",
+      "It requires expert supervision",
+      "It is effective only in adulthood"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>The concluding sentence states that when balanced with other activities, \"video games can function as informal cognitive training tools, illustrating how <b>interactive digital environments</b> may support learning, adaptability and mental agility...\"<br>This directly implies that cognitive training <b>can occur through interactive play</b>.<br><br><b>Solution (HI):</b><br>अंतिम वाक्य बताता है कि संतुलित रूप में खेले जाने पर वीडियो गेम अनौपचारिक संज्ञानात्मक प्रशिक्षण उपकरण (informal cognitive training tools) के रूप में काम कर सकते हैं।<br>इससे स्पष्ट होता है कि संज्ञानात्मक प्रशिक्षण <b>इंटरैक्टिव खेल के माध्यम से भी हो सकता है (It can occur through interactive play)</b>।<br><br><b>Short Trick:</b><br>अंतिम पैराग्राफ में \"cognitive training tools\" + \"interactive digital environments\" $\\Rightarrow$ <b>It can occur through interactive play</b>।<br><br><b>Final Answer:</b> It can occur through interactive play"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Reading Comprehension",
+    "difficulty": "Easy",
+    "q_en": "<div class=\"mock-passage\"><strong>Comprehension</strong><div class=\"mock-comprehension\">Read the given passage and answer the questions that follow. <br><br>Video games are increasingly studied for their potential to enhance a range of cognitive skills, challenging the view that they are merely recreational distractions. Research in cognitive psychology suggests that certain types of games, particularly action and strategy games, can improve attention, spatial awareness and reaction speed. Players are often required to track multiple visual elements simultaneously, make rapid decisions and adjust strategies in response to changing conditions, all of which exercise core mental processes.<br><br>Problem-solving skills are also strengthened through gameplay. Many games present complex tasks that demand planning, hypothesis testing and flexible thinking. Puzzle-based and role-playing games, for instance, encourage players to analyse patterns, manage resources and anticipate consequences. Multiplayer games add a social dimension, requiring communication, cooperation and the ability to interpret others’ intentions.<br><br>Studies further indicate that these cognitive benefits depend on moderation and game design. Not all games produce the same effects, and excessive play can reduce the positive impact. When balanced with other activities, however, video games can function as informal cognitive training tools, illustrating how interactive digital environments may support learning, adaptability and mental agility in everyday life.</div></div>Select the most appropriate title for the passage.",
+    "q_hi": "<div class=\"mock-passage\"><strong>Comprehension</strong><div class=\"mock-comprehension\">Read the given passage and answer the questions that follow. <br><br>Video games are increasingly studied for their potential to enhance a range of cognitive skills, challenging the view that they are merely recreational distractions. Research in cognitive psychology suggests that certain types of games, particularly action and strategy games, can improve attention, spatial awareness and reaction speed. Players are often required to track multiple visual elements simultaneously, make rapid decisions and adjust strategies in response to changing conditions, all of which exercise core mental processes.<br><br>Problem-solving skills are also strengthened through gameplay. Many games present complex tasks that demand planning, hypothesis testing and flexible thinking. Puzzle-based and role-playing games, for instance, encourage players to analyse patterns, manage resources and anticipate consequences. Multiplayer games add a social dimension, requiring communication, cooperation and the ability to interpret others’ intentions.<br><br>Studies further indicate that these cognitive benefits depend on moderation and game design. Not all games produce the same effects, and excessive play can reduce the positive impact. When balanced with other activities, however, video games can function as informal cognitive training tools, illustrating how interactive digital environments may support learning, adaptability and mental agility in everyday life.</div></div>Select the most appropriate title for the passage.",
+    "op_en": [
+      "The History of Interactive Media",
+      "How Screen Time Deteriorate Mental Health",
+      "How Video Games Enhance Cognitive Skills",
+      "The Risks of Digital Gaming"
+    ],
+    "op_hi": [
+      "The History of Interactive Media",
+      "How Screen Time Deteriorate Mental Health",
+      "How Video Games Enhance Cognitive Skills",
+      "The Risks of Digital Gaming"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>The entire passage focuses on how different genres of video games improve attention, spatial awareness, problem-solving, and social cognition when played in moderation.<br>Therefore, <b>\"How Video Games Enhance Cognitive Skills\"</b> best captures the central theme.<br><br><b>Solution (HI):</b><br>पूरा गद्यांश इस बात पर केंद्रित है कि विभिन्न प्रकार के वीडियो गेम किस प्रकार ध्यान, समस्या-समाधान और मानसिक चपलता जैसे संज्ञानात्मक कौशल को बढ़ाते हैं।<br>अतः सबसे उपयुक्त शीर्षक <b>How Video Games Enhance Cognitive Skills</b> है।<br><br><b>Short Trick:</b><br>गद्यांश की पहली ही पंक्ति देखें: \"Video games ... potential to enhance a range of cognitive skills\" $\\Rightarrow$ <b>How Video Games Enhance Cognitive Skills</b>।<br><br><b>Final Answer:</b> How Video Games Enhance Cognitive Skills"
+  },
+  {
+    "section": "English Language and Comprehension",
+    "topic": "Reading Comprehension",
+    "difficulty": "Medium",
+    "q_en": "<div class=\"mock-passage\"><strong>Comprehension</strong><div class=\"mock-comprehension\">Read the given passage and answer the questions that follow. <br><br>Video games are increasingly studied for their potential to enhance a range of cognitive skills, challenging the view that they are merely recreational distractions. Research in cognitive psychology suggests that certain types of games, particularly action and strategy games, can improve attention, spatial awareness and reaction speed. Players are often required to track multiple visual elements simultaneously, make rapid decisions and adjust strategies in response to changing conditions, all of which exercise core mental processes.<br><br>Problem-solving skills are also strengthened through gameplay. Many games present complex tasks that demand planning, hypothesis testing and flexible thinking. Puzzle-based and role-playing games, for instance, encourage players to analyse patterns, manage resources and anticipate consequences. Multiplayer games add a social dimension, requiring communication, cooperation and the ability to interpret others’ intentions.<br><br>Studies further indicate that these cognitive benefits depend on moderation and game design. Not all games produce the same effects, and excessive play can reduce the positive impact. When balanced with other activities, however, video games can function as informal cognitive training tools, illustrating how interactive digital environments may support learning, adaptability and mental agility in everyday life.</div></div>Identify the tone of the passage.",
+    "q_hi": "<div class=\"mock-passage\"><strong>Comprehension</strong><div class=\"mock-comprehension\">Read the given passage and answer the questions that follow. <br><br>Video games are increasingly studied for their potential to enhance a range of cognitive skills, challenging the view that they are merely recreational distractions. Research in cognitive psychology suggests that certain types of games, particularly action and strategy games, can improve attention, spatial awareness and reaction speed. Players are often required to track multiple visual elements simultaneously, make rapid decisions and adjust strategies in response to changing conditions, all of which exercise core mental processes.<br><br>Problem-solving skills are also strengthened through gameplay. Many games present complex tasks that demand planning, hypothesis testing and flexible thinking. Puzzle-based and role-playing games, for instance, encourage players to analyse patterns, manage resources and anticipate consequences. Multiplayer games add a social dimension, requiring communication, cooperation and the ability to interpret others’ intentions.<br><br>Studies further indicate that these cognitive benefits depend on moderation and game design. Not all games produce the same effects, and excessive play can reduce the positive impact. When balanced with other activities, however, video games can function as informal cognitive training tools, illustrating how interactive digital environments may support learning, adaptability and mental agility in everyday life.</div></div>Identify the tone of the passage.",
+    "op_en": [
+      "Analytical",
+      "Ironical",
+      "Dismissive",
+      "Humorous"
+    ],
+    "op_hi": [
+      "Analytical",
+      "Ironical",
+      "Dismissive",
+      "Humorous"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>The author objectively examines research findings in cognitive psychology, categorizes different types of games, and evaluates both their benefits and limitations (such as excessive play).<br>This balanced, evidence-based examination reflects an <b>Analytical</b> tone.<br>It is neither sarcastic (ironical), mocking/rejecting (dismissive), nor funny (humorous).<br><br><b>Solution (HI):</b><br>लेखक ने संज्ञानात्मक मनोविज्ञान के शोध के आधार पर विभिन्न खेलों के लाभ और सीमाओं (अधिक खेलने के नुकसान) का संतुलित और तर्कसंगत विश्लेषण किया है।<br>अतः गद्यांश का स्वर <b>Analytical (विश्लेषणात्मक)</b> है।<br><br><b>Short Trick:</b><br>Research, studies, benefits + limitations का संतुलित विवरण = <b>Analytical</b> tone।<br><br><b>Final Answer:</b> Analytical"
+  }
+]
