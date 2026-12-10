@@ -1,0 +1,422 @@
+[
+  {
+    "section": "Discipline1",
+    "topic": "Elements of Art",
+    "difficulty": "Easy",
+    "q_en": "How do form and shape differ as elements of art based on their dimensional properties?",
+    "q_hi": "आयामी गुणों के आधार पर कला के अवयवों के रूप में रूप (form) और आकृति (shape) किस प्रकार भिन्न हैं?",
+    "op_en": [
+      "Both are three-dimensional",
+      "Both are two-dimensional",
+      "Form is three-dimensional, shape is two-dimensional",
+      "Shape is three-dimensional, form is two-dimensional"
+    ],
+    "op_hi": [
+      "दोनों त्रि-आयामी हैं",
+      "दोनों द्वि-आयामी हैं",
+      "रूप त्रि-आयामी है, आकृति द्वि-आयामी है",
+      "आकृति त्रि-आयामी है, रूप द्वि-आयामी है"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>In art, a <b>shape</b> is a flat, enclosed area that is two-dimensional (having only height and width). A <b>form</b> is three-dimensional (having height, width, and depth) and encloses volume.<br><br><b>Solution (HI):</b><br>कला में, <b>आकृति (Shape)</b> द्वि-आयामी (2D) होती है, जिसमें केवल लंबाई और चौड़ाई होती है। जबकि <b>रूप (Form)</b> त्रि-आयामी (3D) होता है, जिसमें लंबाई, चौड़ाई के साथ गहराई (आयतन) भी होती है।<br><br><b>Short Trick:</b><br>Shape = 2D (सपाट, जैसे वर्ग/वृत्त), Form = 3D (ठोस, जैसे घन/गोला)।<br><br><b>Final Answer:</b> Form is three-dimensional, shape is two-dimensional"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Graphic Design",
+    "difficulty": "Easy",
+    "q_en": "Which of the following elements is important for organizing visual content in a magazine layout?",
+    "q_hi": "पत्रिका के लेआउट में दृश्य सामग्री को व्यवस्थित करने के लिए निम्नलिखित में से कौन-सा अवयव महत्वपूर्ण है?",
+    "op_en": [
+      "Font size",
+      "Grid",
+      "Power corner",
+      "Gutter"
+    ],
+    "op_hi": [
+      "फॉन्ट साइज (Font size)",
+      "ग्रिड (Grid)",
+      "पावर कॉर्नर (Power corner)",
+      "गटर (Gutter)"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>A <b>Grid</b> is a framework of intersecting horizontal and vertical lines used in magazine layouts to align and organize text, images, and other visual elements consistently.<br><br><b>Solution (HI):</b><br><b>ग्रिड (Grid)</b> क्षैतिज और ऊर्ध्वाधर रेखाओं की एक संरचना है, जिसका उपयोग पत्रिका के लेआउट में टेक्स्ट, चित्रों और अन्य दृश्य सामग्री को सुव्यवस्थित और संरेखित करने के लिए किया जाता है।<br><br><b>Short Trick:</b><br>Layout Organization = Grid (ग्रिड हमेशा संरचना और व्यवस्था देता है)।<br><br><b>Final Answer:</b> Grid"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Creative Process",
+    "difficulty": "Easy",
+    "q_en": "What is the initial stage in the creative process where an artist becomes aware of stimuli through their senses?",
+    "q_hi": "सृजनात्मक प्रक्रिया में वह प्रारंभिक चरण कौन-सा है जहाँ एक कलाकार अपनी इंद्रियों के माध्यम से उद्दीपनों (stimuli) के प्रति जागरूक होता है?",
+    "op_en": [
+      "Perception",
+      "Creation",
+      "Material",
+      "Imagination"
+    ],
+    "op_hi": [
+      "अवबोधन (Perception)",
+      "सृजन (Creation)",
+      "सामग्री (Material)",
+      "कल्पना (Imagination)"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br><b>Perception</b> is the initial stage where an artist observes and becomes aware of external stimuli through their senses before processing them into imagination and creation.<br><br><b>Solution (HI):</b><br><b>अवबोधन (Perception)</b> सृजनात्मक प्रक्रिया का प्रारंभिक चरण है, जिसमें कलाकार अपनी इंद्रियों के माध्यम से बाहरी उद्दीपनों को ग्रहण और महसूस करता है।<br><br><b>Short Trick:</b><br>इंद्रियों से जागरूकता = Perception (अवबोधन)।<br><br><b>Final Answer:</b> Perception"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Graphic Design",
+    "difficulty": "Easy",
+    "q_en": "Which element is most important to make information easy to understand in a social issue poster?",
+    "q_hi": "सामाजिक मुद्दे वाले पोस्टर में जानकारी को समझने में आसान बनाने के लिए कौन-सा अवयव सबसे महत्वपूर्ण है?",
+    "op_en": [
+      "Clear layout",
+      "Detailed text",
+      "Complex graphics",
+      "Multiple fonts"
+    ],
+    "op_hi": [
+      "स्पष्ट लेआउट",
+      "विस्तृत टेक्स्ट",
+      "जटिल ग्राफिक्स",
+      "एकाधिक फॉन्ट"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>A <b>clear layout</b> ensures visual hierarchy and readability, allowing viewers to quickly grasp the core message of a social issue poster at a glance.<br><br><b>Solution (HI):</b><br>एक <b>स्पष्ट लेआउट (Clear layout)</b> दृश्य क्रम और पठनीयता सुनिश्चित करता है, जिससे दर्शक एक ही नज़र में सामाजिक मुद्दे के मुख्य संदेश को आसानी से समझ सकते हैं।<br><br><b>Short Trick:</b><br>पोस्टर का मुख्य उद्देश्य त्वरित संदेश देना है, जो केवल 'स्पष्ट लेआउट' से संभव है।<br><br><b>Final Answer:</b> Clear layout"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Applied Arts",
+    "difficulty": "Easy",
+    "q_en": "If a company needs to promote its services, which form of art is most likely to be used?",
+    "q_hi": "यदि किसी कंपनी को अपनी सेवाओं का प्रचार करने की आवश्यकता है, तो कला के किस रूप का सर्वाधिक उपयोग किए जाने की संभावना है?",
+    "op_en": [
+      "Fine art",
+      "Applied art or commercial art",
+      "Performing art",
+      "Literary art"
+    ],
+    "op_hi": [
+      "ललित कला",
+      "अनुप्रयुक्त कला या वाणिज्यिक कला",
+      "प्रदर्शन कला",
+      "साहित्यिक कला"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br><b>Applied art or commercial art</b> is specifically created for functional and commercial purposes, such as advertising, branding, and promoting a company's products or services.<br><br><b>Solution (HI):</b><br><b>अनुप्रयुक्त कला या वाणिज्यिक कला (Applied/Commercial art)</b> का उपयोग विशेष रूप से व्यावसायिक उद्देश्यों जैसे विज्ञापन, ब्रांडिंग और कंपनी की सेवाओं के प्रचार के लिए किया जाता है।<br><br><b>Short Trick:</b><br>प्रचार / विज्ञापन = Commercial Art (वाणिज्यिक कला)।<br><br><b>Final Answer:</b> Applied art or commercial art"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Principles of Design",
+    "difficulty": "Medium",
+    "q_en": "A mural designer wants to make a large wall painting coherent and organized, while also making certain elements pop out to viewers. Which two principles should they combine to achieve this effect?",
+    "q_hi": "एक भित्तिचित्र डिजाइनर एक बड़ी दीवार पेंटिंग को सुसंगत और व्यवस्थित बनाना चाहता है, साथ ही कुछ अवयवों को दर्शकों के सामने उभारना (pop out) भी चाहता है। इस प्रभाव को प्राप्त करने के लिए उसे किन दो सिद्धांतों को मिलाना चाहिए?",
+    "op_en": [
+      "Unity and contrast",
+      "Rhythm and balance",
+      "Balance and rhythm",
+      "Perspective and harmony"
+    ],
+    "op_hi": [
+      "एकरूपता और विषमता",
+      "लय और संतुलन",
+      "संतुलन और लय",
+      "परिप्रेक्ष्य और सामंजस्य"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br><b>Unity</b> brings coherence and organization to the entire mural, while <b>Contrast</b> highlights specific elements so they stand out (pop out) to the viewer.<br><br><b>Solution (HI):</b><br><b>एकरूपता (Unity)</b> पूरी पेंटिंग को सुसंगत और व्यवस्थित बनाती है, जबकि <b>विषमता (Contrast)</b> विशिष्ट तत्वों को दर्शकों के सामने उभारने (pop out) का काम करती है।<br><br><b>Short Trick:</b><br>सुसंगत = एकरूपता (Unity), उभारना (Pop out) = विषमता (Contrast)।<br><br><b>Final Answer:</b> Unity and contrast"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Typography",
+    "difficulty": "Easy",
+    "q_en": "The word 'typography' is derived from Greek words meaning __________.",
+    "q_hi": "'टाइपोग्राफी (typography)' शब्द की व्युत्पत्ति ग्रीक शब्दों से हुई है, जिनका अर्थ __________ है।",
+    "op_en": [
+      "Color and shape",
+      "Form and writing",
+      "Scale and balance",
+      "Sound and vision"
+    ],
+    "op_hi": [
+      "रंग और आकृति",
+      "रूप और लेखन",
+      "पैमाना और संतुलन",
+      "ध्वनि और दृष्टि"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>The term 'typography' comes from the Greek words <b>typos</b> (meaning form or impression) and <b>graphein</b> (meaning to write).<br><br><b>Solution (HI):</b><br>'टाइपोग्राफी' शब्द ग्रीक भाषा के दो शब्दों <b>typos</b> (रूप या छाप) और <b>graphein</b> (लेखन) से मिलकर बना है।<br><br><b>Short Trick:</b><br>Typos = रूप (Form), Graphy = लेखन (Writing)।<br><br><b>Final Answer:</b> Form and writing"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Principles of Design",
+    "difficulty": "Easy",
+    "q_en": "What does Harmony represent in a visual artwork?",
+    "q_hi": "किसी दृश्य कलाकृति में सामंजस्य (Harmony) क्या दर्शाता है?",
+    "op_en": [
+      "Dominance of one visual element over others",
+      "Balance of visual weight along an axis",
+      "Repetition of similar shapes throughout the work",
+      "A pleasing relationship between different parts of a composition"
+    ],
+    "op_hi": [
+      "एक दृश्य तत्व का अन्य तत्वों पर प्रभुत्व",
+      "एक अक्ष पर दृश्य भार का संतुलन",
+      "संपूर्ण कृति में समरूप आकृतियों की पुनरावृत्ति",
+      "किसी संघटन (composition) के विभिन्न भागों के बीच एक प्रीतिकर संबंध"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br><b>Harmony</b> refers to the visually satisfying and pleasing arrangement or relationship among the different elements of a composition, creating a sense of cohesion.<br><br><b>Solution (HI):</b><br><b>सामंजस्य (Harmony)</b> किसी कलाकृति या संघटन (composition) के विभिन्न भागों के बीच एक सुखद और प्रीतिकर संबंध को दर्शाता है, जिससे पूरी रचना एकजुट लगती है।<br><br><b>Short Trick:</b><br>Harmony = आपसी तालमेल और प्रीतिकर संबंध।<br><br><b>Final Answer:</b> A pleasing relationship between different parts of a composition"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Indian Folk & Tribal Art",
+    "difficulty": "Easy",
+    "q_en": "Which of the following is a traditional embroidery art of Bengal?",
+    "q_hi": "निम्नलिखित में से कौन-सी बंगाल की एक पारंपरिक कशीदाकारी कला (embroidery art) है?",
+    "op_en": [
+      "Phulkari",
+      "Kalighat",
+      "Kantha",
+      "Aipan"
+    ],
+    "op_hi": [
+      "फुलकारी (Phulkari)",
+      "कालीघाट (Kalighat)",
+      "कांथा (Kantha)",
+      "ऐपण (Aipan)"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br><b>Kantha</b> is a traditional embroidery craft of West Bengal and Bangladesh, known for its simple running stitches on layered old cloth. (Phulkari is from Punjab, Kalighat is Bengal painting, and Aipan is Uttarakhand floor art).<br><br><b>Solution (HI):</b><br><b>कांथा (Kantha)</b> पश्चिम बंगाल की पारंपरिक कशीदाकारी कला है, जिसमें पुराने कपड़ों की परतों पर कच्चे टांकों से कढ़ाई की जाती है। (फुलकारी-पंजाब, कालीघाट-बंगाल की चित्रकला, ऐपण-उत्तराखंड की लोक कला है)।<br><br><b>Short Trick:</b><br>बंगाल की कशीदाकारी = कांथा (Kantha)।<br><br><b>Final Answer:</b> Kantha"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Applied Arts",
+    "difficulty": "Medium",
+    "q_en": "Which of the following combinations best represents the essential parts of interior design and package design?",
+    "q_hi": "निम्नलिखित में से कौन-सा संयोजन इंटीरियर डिजाइन और पैकेज डिजाइन के आवश्यक भागों को सर्वोत्तम रूप से दर्शाता है?",
+    "op_en": [
+      "Legal contracts and advertising",
+      "Floor plan and material selection",
+      "Marketing strategy and lighting plan",
+      "Exterior paint and signage"
+    ],
+    "op_hi": [
+      "विधिक संविदा और विज्ञापन",
+      "फ्लोर प्लान और सामग्री चयन",
+      "विपणन रणनीति और लाइटिंग प्लान",
+      "बाह्य पेंट और साइनेज"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>A <b>floor plan</b> is fundamental to interior design for spatial organization, while <b>material selection</b> is crucial for package design to ensure durability, aesthetics, and product safety.<br><br><b>Solution (HI):</b><br>इंटीरियर डिजाइन में स्थान के सही उपयोग के लिए <b>फ्लोर प्लान</b> आवश्यक है, और पैकेज डिजाइन में उत्पाद की सुरक्षा व मजबूती के लिए <b>सामग्री चयन</b> सबसे महत्वपूर्ण भाग है।<br><br><b>Short Trick:</b><br>Interior = Floor Plan, Package = Material Selection.<br><br><b>Final Answer:</b> Floor plan and material selection"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Painting Mediums & Techniques",
+    "difficulty": "Easy",
+    "q_en": "What is the difference between oil paint and acrylic paint in creative arts?",
+    "q_hi": "सृजनात्मक कलाओं में ऑयल पेंट और ऐक्रिलिक पेंट के बीच क्या अंतर है?",
+    "op_en": [
+      "Oil paint is used only for collages",
+      "Acrylic paint is more expensive than oil paint",
+      "Oil paint dries slower than acrylic paint",
+      "Acrylic paint cannot be mixed with water"
+    ],
+    "op_hi": [
+      "ऑयल पेंट का उपयोग केवल कोलाज के लिए किया जाता है",
+      "ऐक्रिलिक पेंट, ऑयल पेंट की तुलना में अधिक महंगा होता है",
+      "ऑयल पेंट, ऐक्रिलिक पेंट की तुलना में धीरे-धीरे शुष्कित होता है",
+      "ऐक्रिलिक पेंट को पानी के साथ नहीं मिलाया जा सकता है"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br><b>Oil paint</b> uses drying oils (like linseed oil) as a binder and dries very slowly (taking days or weeks), allowing longer blending time. <b>Acrylic paint</b> is water-based and dries very quickly.<br><br><b>Solution (HI):</b><br><b>ऑयल पेंट</b> तेल आधारित होता है और बहुत धीरे-धीरे सूखता है (कई दिन लग सकते हैं), जबकि <b>ऐक्रिलिक पेंट</b> जल-आधारित होता है और बहुत जल्दी सूख जाता है।<br><br><b>Short Trick:</b><br>Oil = Slow drying, Acrylic = Fast drying.<br><br><b>Final Answer:</b> Oil paint dries slower than acrylic paint"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Painting Mediums & Techniques",
+    "difficulty": "Medium",
+    "q_en": "What does the term \"Granulation\" refer to in watercolor?",
+    "q_hi": "जल रंग में \"कणिकायन (Granulation)\" शब्द क्या संदर्भित करता है?",
+    "op_en": [
+      "Mixing of complementary colors",
+      "Fading of colors in sunlight",
+      "Separation of pigment particles creating a textured effect",
+      "Cracking in layers of dried paint"
+    ],
+    "op_hi": [
+      "संपूरक रंगों का सम्मिश्रण",
+      "सूर्य के प्रकाश में रंगों का फीका पड़ना (fading)",
+      "वर्णक कणों का अलग होना जिससे एक टेक्सचर वाला प्रभाव (textured effect) उत्पन्न होता है",
+      "सूखे हुए पेंट की परतों में दरारें आना"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>In watercolor painting, <b>granulation</b> occurs when heavier pigment particles settle into the valleys of textured paper, separating from the water to create a mottled, grainy, textured effect.<br><br><b>Solution (HI):</b><br>जल रंग में <b>कणिकायन (Granulation)</b> तब होता है जब भारी वर्णक (pigment) के कण अलग होकर कागज़ की खुरदरी सतह के गड्ढों में बैठ जाते हैं, जिससे दानेदार या टेक्सचर वाला प्रभाव उत्पन्न होता है।<br><br><b>Short Trick:</b><br>Granulation (कणिकायन) = कणों (Particles) का दानेदार टेक्सचर प्रभाव।<br><br><b>Final Answer:</b> Separation of pigment particles creating a textured effect"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Indian Folk & Tribal Art",
+    "difficulty": "Easy",
+    "q_en": "What is the main identifying feature of Phulkari embroidery?",
+    "q_hi": "फुलकारी कशीदाकारी की विशिष्टता की मुख्य पहचान क्या है?",
+    "op_en": [
+      "Story scenes on painted panels",
+      "Block-printed outlines",
+      "Geometric and floral patterns made with bright threads",
+      "Running stitch designs on old clothes"
+    ],
+    "op_hi": [
+      "चित्रित फलकों पर कहानी के दृश्य",
+      "ब्लॉक-प्रिंटेड रूपरेखाएँ",
+      "चमकीले धागों से बने ज्यामितीय और पुष्प संबंधी पैटर्न",
+      "पुराने कपड़ों पर कच्ची सिलाई के डिज़ाइन"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br><b>Phulkari</b> (literally 'flower work') is a famous traditional embroidery of Punjab characterized by vibrant, bright silk threads stitched into dense geometric and floral motifs on coarse cotton (khaddar).<br><br><b>Solution (HI):</b><br><b>फुलकारी</b> (अर्थात् फूलों का काम) पंजाब की प्रसिद्ध पारंपरिक कशीदाकारी है, जिसकी मुख्य पहचान खद्दर के कपड़े पर चमकीले रेशमी धागों से बने ज्यामितीय और पुष्प पैटर्न हैं।<br><br><b>Short Trick:</b><br>फुलकारी (Phul = फूल) = चमकीले धागों के पुष्प व ज्यामितीय पैटर्न।<br><br><b>Final Answer:</b> Geometric and floral patterns made with bright threads"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Applied Arts",
+    "difficulty": "Easy",
+    "q_en": "Which practice in package design directly aids environmental sustainability?",
+    "q_hi": "पैकेज डिज़ाइन का कौन-सा उपयोग सीधे तौर पर पर्यावरणीय स्थिरता में सहायता करता है?",
+    "op_en": [
+      "Use of recyclable materials",
+      "Including extra plastic",
+      "Making packages larger",
+      "Using bright colors"
+    ],
+    "op_hi": [
+      "पुनर्चक्रण योग्य सामग्रियों का उपयोग",
+      "अतिरिक्त प्लास्टिक शामिल करना",
+      "पैकेजों को बड़ा बनाना",
+      "चमकीले रंगों का उपयोग करना"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Using <b>recyclable materials</b> reduces waste, conserves natural resources, and minimizes the environmental footprint of packaging.<br><br><b>Solution (HI):</b><br><b>पुनर्चक्रण योग्य (Recyclable)</b> सामग्रियों का उपयोग कचरे को कम करता है और सीधे तौर पर पर्यावरण संरक्षण व स्थिरता में योगदान देता है।<br><br><b>Short Trick:</b><br>पर्यावरणीय स्थिरता = Recyclable materials (पुनर्चक्रण योग्य सामग्री)।<br><br><b>Final Answer:</b> Use of recyclable materials"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Elements of Art",
+    "difficulty": "Easy",
+    "q_en": "The combination of which two elements can help express both the structure and the surface feel of an object?",
+    "q_hi": "किन दो अवयवों के संयोजन से किसी वस्तु की संरचना और उसके पृष्ठीय स्पर्श, दोनों को व्यक्त करने में सहायता मिल सकती है?",
+    "op_en": [
+      "Form and Texture",
+      "Tone and Space",
+      "Color and Space",
+      "Line and Tone"
+    ],
+    "op_hi": [
+      "आकार और टेक्सचर (Form and Texture)",
+      "टोन और स्थान (Tone and Space)",
+      "रंग और स्थान (Color and Space)",
+      "रेखा और टोन (Line and Tone)"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br><b>Form</b> defines the three-dimensional structure and volume of an object, while <b>Texture</b> conveys its surface quality or feel (rough, smooth, soft, etc.).<br><br><b>Solution (HI):</b><br><b>आकार/रूप (Form)</b> किसी वस्तु की त्रि-आयामी संरचना को दर्शाता है, जबकि <b>टेक्सचर (Texture)</b> उसकी सतह के स्पर्श (खुरदरा, चिकना आदि) को व्यक्त करता है।<br><br><b>Short Trick:</b><br>संरचना = Form, पृष्ठीय स्पर्श = Texture.<br><br><b>Final Answer:</b> Form and Texture"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Indian Folk & Tribal Art",
+    "difficulty": "Easy",
+    "q_en": "The tribal art style, Saura art technique, is mainly found in which region?",
+    "q_hi": "जनजातीय कला शैली, सौरा कला (Saura art) तकनीक मुख्य रूप से किस क्षेत्र में पाई जाती है?",
+    "op_en": [
+      "Rajasthan",
+      "Tamil Nadu",
+      "Punjab",
+      "Odisha"
+    ],
+    "op_hi": [
+      "राजस्थान",
+      "तमिलनाडु",
+      "पंजाब",
+      "ओडिशा"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br><b>Saura art</b> (also known as Ikons) is a traditional tribal mural painting style practiced by the Saura tribe of <b>Odisha</b>.<br><br><b>Solution (HI):</b><br><b>सौरा कला (Saura art)</b> मुख्य रूप से <b>ओडिशा</b> की सौरा जनजाति द्वारा की जाने वाली पारंपरिक भित्ति चित्रकला है।<br><br><b>Short Trick:</b><br>सौरा जनजाति और सौरा कला = ओडिशा (Odisha)।<br><br><b>Final Answer:</b> Odisha"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Creative Process",
+    "difficulty": "Medium",
+    "q_en": "Which sequence best describes the flow from sensation to creation in the creative arts process?",
+    "q_hi": "सृजनात्मक कला प्रक्रिया में संवेदना (sensation) से सृजन (creation) तक के प्रवाह का सबसे अच्छा वर्णन कौन-सा क्रम करता है?",
+    "op_en": [
+      "Perception → Creation → Sensation → Imagination",
+      "Imagination → Sensation → Creation → Perception",
+      "Sensation → Perception → Imagination → Creation",
+      "Creation → Imagination → Perception → Sensation"
+    ],
+    "op_hi": [
+      "अवबोधन → सृजन → संवेदना → कल्पना",
+      "कल्पना → संवेदना → सृजन → अवबोधन",
+      "संवेदना → अवबोधन → कल्पना → सृजन",
+      "सृजन → कल्पना → अवबोधन → संवेदना"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>The logical psychological flow of artistic creation begins with receiving raw sensory input (<b>Sensation</b>), interpreting it (<b>Perception</b>), forming mental images/ideas (<b>Imagination</b>), and finally producing the artwork (<b>Creation</b>).<br><br><b>Solution (HI):</b><br>कलात्मक सृजन का सही क्रम सबसे पहले इंद्रियों द्वारा अनुभव (<b>संवेदना</b>), फिर उसे समझना (<b>अवबोधन</b>), मन में विचार बनाना (<b>कल्पना</b>) और अंत में कलाकृति का निर्माण (<b>सृजन</b>) है।<br><br><b>Short Trick:</b><br>SPIC याद रखें: Sensation → Perception → Imagination → Creation.<br><br><b>Final Answer:</b> Sensation → Perception → Imagination → Creation"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Graphic Design",
+    "difficulty": "Easy",
+    "q_en": "Which of the following is a recommended practice for magazine cover design?",
+    "q_hi": "निम्नलिखित में से कौन-सा, पत्रिका के कवर पृष्ठ (magazine cover) के डिज़ाइन के लिए एक अनुशंसित अभ्यास है?",
+    "op_en": [
+      "Ignoring brand consistency",
+      "Overcrowding the cover with too many headlines",
+      "Giving equal emphasis to all text elements",
+      "Limiting the number of competing elements"
+    ],
+    "op_hi": [
+      "ब्रांड की निरंतरता की उपेक्षा करना",
+      "कवर पृष्ठ को कई मुख्य शीर्षकों (headlines) से अत्यधिक भर देना",
+      "सभी पाठ्य (text) तत्वों पर समान बल देना",
+      "प्रतिस्पर्धी तत्वों (competing elements) की संख्या को सीमित रखना"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>A strong magazine cover maintains a clear focal point and visual hierarchy by <b>limiting the number of competing elements</b> so the viewer's eye is drawn cleanly to the main subject and headline.<br><br><b>Solution (HI):</b><br>एक अच्छे पत्रिका कवर पृष्ठ के लिए <b>प्रतिस्पर्धी तत्वों की संख्या को सीमित रखना</b> आवश्यक है ताकि कवर साफ-सुथरा दिखे और मुख्य शीर्षक व छवि पर पाठक का ध्यान तुरंत जाए।<br><br><b>Short Trick:</b><br>अच्छा डिज़ाइन = कम भीड़ (कम प्रतिस्पर्धी तत्व) और स्पष्ट फोकस।<br><br><b>Final Answer:</b> Limiting the number of competing elements"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Indian Folk & Tribal Art",
+    "difficulty": "Easy",
+    "q_en": "Which major material is used by the Bhotiya tribe in weaving their textiles?",
+    "q_hi": "भोटिया जनजाति द्वारा अपने वस्त्रों की बुनाई में किस प्रमुख सामग्री का उपयोग किया जाता है?",
+    "op_en": [
+      "Cotton",
+      "Wool",
+      "Bamboo",
+      "Silk"
+    ],
+    "op_hi": [
+      "कपास",
+      "ऊन",
+      "बांस",
+      "रेशम"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>The <b>Bhotiya tribe</b>, inhabiting the high-altitude Himalayan regions (like Uttarakhand), primarily uses <b>wool</b> to weave warm textiles, shawls, and carpets (dan/chutka).<br><br><b>Solution (HI):</b><br>उत्तराखंड के उच्च हिमालयी क्षेत्रों में निवास करने वाली <b>भोटिया जनजाति</b> ठंडे मौसम के कारण अपने पारंपरिक वस्त्रों, शॉल और कालीनों की बुनाई के लिए मुख्य रूप से <b>ऊन (Wool)</b> का उपयोग करती है।<br><br><b>Short Trick:</b><br>भोटिया जनजाति = हिमालयी क्षेत्र (ठंडा मौसम) = ऊन (Wool)।<br><br><b>Final Answer:</b> Wool"
+  },
+  {
+    "section": "Discipline1",
+    "topic": "Fashion Design",
+    "difficulty": "Medium",
+    "q_en": "Which is the most iconic event of Brazilian fashion?",
+    "q_hi": "ब्राज़ीलियाई फ़ैशन का सबसे प्रतिष्ठित कार्यक्रम (iconic event) कौन-सा है?",
+    "op_en": [
+      "Brazil Fashion Expo",
+      "Latin America Fashion Show",
+      "Rio Carnival",
+      "São Paulo Fashion Week"
+    ],
+    "op_hi": [
+      "ब्राज़ील फैशन एक्सपो (Brazil Fashion Expo)",
+      "लैटिन अमेरिका फैशन शो (Latin America Fashion Show)",
+      "रियो कार्निवल (Rio Carnival)",
+      "साओ पाउलो फ़ैशन वीक (São Paulo Fashion Week)"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br><b>São Paulo Fashion Week (SPFW)</b> is the largest and most prestigious fashion event in Brazil and all of Latin America.<br><br><b>Solution (HI):</b><br><b>साओ पाउलो फ़ैशन वीक (SPFW)</b> ब्राज़ील और पूरे लैटिन अमेरिका का सबसे बड़ा और प्रतिष्ठित फ़ैशन कार्यक्रम है।<br><br><b>Short Trick:</b><br>ब्राज़ील का सबसे बड़ा फ़ैशन शो = साओ पाउलो फ़ैशन वीक।<br><br><b>Final Answer:</b> São Paulo Fashion Week"
+  }
+]
