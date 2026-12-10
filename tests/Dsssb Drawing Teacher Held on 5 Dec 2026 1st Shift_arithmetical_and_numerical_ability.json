@@ -1,0 +1,422 @@
+[
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Mensuration",
+    "difficulty": "Easy",
+    "q_en": "A solid cube of edge $39$ cm is melted and recast into a solid cuboid of length $33$ cm and breadth $46$ cm. Find its height (in cm). (Round off your answer to the nearest integer)",
+    "q_hi": "$39$ cm कोर वाले एक ठोस घन को पिघलाकर इसे $33$ cm लंबाई और $46$ cm चौड़ाई के एक ठोस घनाभ में ढाला जाता है। इसकी ऊँचाई (cm में) ज्ञात कीजिए। (अपने उत्तर को निकटतम पूर्णांक तक पूर्णांकित कीजिए)",
+    "op_en": [
+      "38",
+      "39",
+      "40",
+      "37"
+    ],
+    "op_hi": [
+      "38",
+      "39",
+      "40",
+      "37"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>When a solid is melted and recast, its volume remains constant.<br>Volume of cube $=$ Volume of cuboid<br>$a^3 = l \\times b \\times h$<br>$39 \\times 39 \\times 39 = 33 \\times 46 \\times h$<br>$59,319 = 1,518 \\times h$<br>$h = \\dfrac{59,319}{1,518}$<br>$h \\approx 39.08 \\approx 39$ cm<br><br><b>Solution (HI):</b><br>जब किसी ठोस को पिघलाकर दूसरे आकार में ढाला जाता है, तो उसका आयतन समान रहता है।<br>घन का आयतन $=$ घनाभ का आयतन<br>$a^3 = l \\times b \\times h$<br>$39 \\times 39 \\times 39 = 33 \\times 46 \\times h$<br>$59,319 = 1,518 \\times h$<br>$h = \\dfrac{59,319}{1,518}$<br>$h \\approx 39.08 \\approx 39$ cm<br><br><b>Short Trick:</b><br>$39^2 = 1,521$ और $33 \\times 46 = 1,518$<br>चूँकि $1,521 \\approx 1,518$ है, इसलिए:<br>$h = \\dfrac{1,521 \\times 39}{1,518} \\approx 39$ cm<br><br><b>Final Answer:</b> $39$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Profit & Loss",
+    "difficulty": "Easy",
+    "q_en": "A trader allows a discount of $44$% on the marked price of goods. Yet he manages to earn a profit of $40$% on the cost price. If the trader had sold the goods at the marked price, what would have been his profit percentage?",
+    "q_hi": "एक व्यापारी, वस्तुओं के अंकित मूल्य पर $44$% की छूट देता है। फिर भी वह क्रय मूल्य पर $40$% का लाभ अर्जित करने में सफल रहता है। यदि व्यापारी ने वस्तुओं को अंकित मूल्य पर बेचा होता, तो उसका लाभ प्रतिशत कितना होता?",
+    "op_en": [
+      "153%",
+      "149%",
+      "150%",
+      "152%"
+    ],
+    "op_hi": [
+      "153%",
+      "149%",
+      "150%",
+      "152%"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Relation between Cost Price (CP) and Marked Price (MP):<br>$\\dfrac{CP}{MP} = \\dfrac{100 - \\text{Discount}\\%}{100 + \\text{Profit}\\%}$<br>Using values ($44$% discount and $40$% profit):<br>$\\dfrac{CP}{MP} = \\dfrac{100 - 44}{100 + 40}$<br>$\\dfrac{CP}{MP} = \\dfrac{56}{140} = \\dfrac{2}{5}$<br>Let $CP = 2$ units and $MP = 5$ units.<br>If sold at MP, Profit $= 5 - 2 = 3$ units<br>Profit percentage:<br>$= \\dfrac{3}{2} \\times 100 = 150$%<br><br><b>Solution (HI):</b><br>क्रय मूल्य (CP) और अंकित मूल्य (MP) का अनुपात:<br>$CP : MP = (100 - 44) : (100 + 40)$<br>$CP : MP = 56 : 140$<br>$CP : MP = 2 : 5$<br>यदि वस्तु को अंकित मूल्य ($5$) पर बेचा जाए, तो लाभ:<br>$5 - 2 = 3$ units<br>लाभ प्रतिशत:<br>$= \\dfrac{3}{2} \\times 100 = 150$%<br><br><b>Short Trick:</b><br>$CP = 100 - 44 = 56$<br>$MP = 100 + 40 = 140$<br>अंतर $= 140 - 56 = 84$<br>लाभ % $= \\dfrac{84}{56} \\times 100 = \\dfrac{3}{2} \\times 100 = 150$%<br><br><b>Final Answer:</b> $150$%"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Easy",
+    "q_en": "A person travels from point A to B at a speed of $35$ km/h and returns to A by the same route increasing his previous speed by $50$%. Find his average speed (in km/h) for the entire journey.",
+    "q_hi": "एक व्यक्ति बिंदु A से B तक $35$ km/h की चाल से यात्रा करता है और अपनी पिछली चाल में $50$% की वृद्धि करके उसी मार्ग से A पर वापस लौटता है। संपूर्ण यात्रा के लिए उसकी औसत चाल (km/h में) ज्ञात कीजिए।",
+    "op_en": [
+      "40",
+      "42",
+      "38",
+      "39"
+    ],
+    "op_hi": [
+      "40",
+      "42",
+      "38",
+      "39"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Speed from A to B ($S_1$) $= 35$ km/h<br>Return speed ($S_2$) $= 35 + 50$% of $35$<br>$S_2 = 35 \\times \\dfrac{150}{100} = 52.5$ km/h<br>Average speed for equal distance:<br>$= \\dfrac{2 \\times S_1 \\times S_2}{S_1 + S_2}$<br>$= \\dfrac{2 \\times 35 \\times 52.5}{35 + 52.5}$<br>$= \\dfrac{3,675}{87.5} = 42$ km/h<br><br><b>Solution (HI):</b><br>A से B तक की चाल ($S_1$) $= 35$ km/h<br>वापसी की चाल ($S_2$) $= 35 \\times \\dfrac{150}{100} = 52.5$ km/h<br>समान दूरी के लिए औसत चाल:<br>$= \\dfrac{2 \\times S_1 \\times S_2}{S_1 + S_2}$<br>$= \\dfrac{2 \\times 35 \\times 52.5}{35 + 52.5}$<br>$= \\dfrac{3,675}{87.5} = 42$ km/h<br><br><b>Short Trick:</b><br>$50$% वृद्धि का अर्थ है चाल का अनुपात $= 2 : 3$<br>अनुपात में औसत चाल $= \\dfrac{2 \\times 2 \\times 3}{2 + 3} = \\dfrac{12}{5}$ units<br>$2$ units $= 35 \\Rightarrow 1$ unit $= 17.5$<br>औसत चाल $= \\dfrac{12}{5} \\times 17.5 = 12 \\times 3.5 = 42$ km/h<br><br><b>Final Answer:</b> $42$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Simple Interest",
+    "difficulty": "Easy",
+    "q_en": "On what sum of money will a simple interest of ₹$1,200$ be earned in $2$ years at the rate of $4$% per annum?",
+    "q_hi": "कितनी धनराशि पर $4$% वार्षिक ब्याज की दर पर $2$ वर्षों में साधारण ब्याज के रूप में ₹$1,200$ प्राप्त होंगे?",
+    "op_en": [
+      "₹10,000",
+      "₹12,000",
+      "₹18,000",
+      "₹15,000"
+    ],
+    "op_hi": [
+      "₹10,000",
+      "₹12,000",
+      "₹18,000",
+      "₹15,000"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Given:<br>Simple Interest (SI) $=$ ₹$1,200$<br>Rate ($R$) $= 4$% per annum<br>Time ($T$) $= 2$ years<br>Formula: $SI = \\dfrac{P \\times R \\times T}{100}$<br>$1,200 = \\dfrac{P \\times 4 \\times 2}{100}$<br>$P = \\dfrac{1,200 \\times 100}{8}$<br>$P = 150 \\times 100 =$ ₹$15,000$<br><br><b>Solution (HI):</b><br>दिया गया है:<br>साधारण ब्याज (SI) $=$ ₹$1,200$<br>दर ($R$) $= 4$% वार्षिक<br>समय ($T$) $= 2$ वर्ष<br>सूत्र: $SI = \\dfrac{P \\times R \\times T}{100}$<br>$1,200 = \\dfrac{P \\times 4 \\times 2}{100}$<br>$P = \\dfrac{1,200 \\times 100}{8}$<br>$P = 150 \\times 100 =$ ₹$15,000$<br><br><b>Short Trick:</b><br>कुल ब्याज % $= 4 \\times 2 = 8$%<br>$8$% $=$ ₹$1,200$<br>$1$% $= \\dfrac{1,200}{8} =$ ₹$150$<br>$100$% (मूलधन) $= 150 \\times 100 =$ ₹$15,000$<br><br><b>Final Answer:</b> ₹$15,000$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Profit & Loss",
+    "difficulty": "Easy",
+    "q_en": "Mukund bought $10$ kg of rice at the rate of ₹$36$ per kg and $40$ kg of rice at the rate of ₹$46$ per kg. He sold the entire mixture at the rate of ₹$42.5$ per kg. Find the loss (in ₹) incurred by him.",
+    "q_hi": "मुकुंद ने $10$ kg चावल ₹$36$ प्रति kg की दर से और $40$ kg चावल ₹$46$ प्रति kg की दर से खरीदे। उसने संपूर्ण मिश्रण ₹$42.5$ प्रति kg की दर से बेच दिया। उसे हुई हानि (₹ में) ज्ञात कीजिए।",
+    "op_en": [
+      "75",
+      "70",
+      "80",
+      "83"
+    ],
+    "op_hi": [
+      "75",
+      "70",
+      "80",
+      "83"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Cost Price of $10$ kg rice $= 10 \\times 36 =$ ₹$360$<br>Cost Price of $40$ kg rice $= 40 \\times 46 =$ ₹$1,840$<br>Total Cost Price (CP) $= 360 + 1,840 =$ ₹$2,200$<br>Total quantity $= 10 + 40 = 50$ kg<br>Total Selling Price (SP) $= 50 \\times 42.5 =$ ₹$2,125$<br>Loss $= CP - SP$<br>$= 2,200 - 2,125 =$ ₹$75$<br><br><b>Solution (HI):</b><br>$10$ kg चावल का क्रय मूल्य $= 10 \\times 36 =$ ₹$360$<br>$40$ kg चावल का क्रय मूल्य $= 40 \\times 46 =$ ₹$1,840$<br>कुल क्रय मूल्य (CP) $= 360 + 1,840 =$ ₹$2,200$<br>कुल मात्रा $= 10 + 40 = 50$ kg<br>कुल विक्रय मूल्य (SP) $= 50 \\times 42.5 =$ ₹$2,125$<br>हानि $= CP - SP$<br>$= 2,200 - 2,125 =$ ₹$75$<br><br><b>Short Trick:</b><br>मिश्रण का औसत CP $= \\dfrac{(10 \\times 36) + (40 \\times 46)}{50} = \\dfrac{2,200}{50} =$ ₹$44$ प्रति kg<br>प्रति kg हानि $= 44 - 42.5 =$ ₹$1.5$<br>कुल हानि $= 50 \\times 1.5 =$ ₹$75$<br><br><b>Final Answer:</b> ₹$75$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Simplification",
+    "difficulty": "Easy",
+    "q_en": "Simplify $\\dfrac{5.75 \\times 5.75 \\times 5.75 + 3.25 \\times 3.25 \\times 3.25}{5.75 \\times 5.75 - 5.75 \\times 3.25 + 3.25 \\times 3.25}$.",
+    "q_hi": "$\\dfrac{5.75 \\times 5.75 \\times 5.75 + 3.25 \\times 3.25 \\times 3.25}{5.75 \\times 5.75 - 5.75 \\times 3.25 + 3.25 \\times 3.25}$ को सरल कीजिए।",
+    "op_en": [
+      "6",
+      "8",
+      "7",
+      "9"
+    ],
+    "op_hi": [
+      "6",
+      "8",
+      "7",
+      "9"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Let $a = 5.75$ and $b = 3.25$.<br>The given expression is in the form:<br>$\\dfrac{a^3 + b^3}{a^2 - ab + b^2}$<br>Using the algebraic identity:<br>$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$<br>Substitute this into the expression:<br>$= \\dfrac{(a + b)(a^2 - ab + b^2)}{a^2 - ab + b^2}$<br>$= a + b$<br>$= 5.75 + 3.25$<br>$= 9$<br><br><b>Solution (HI):</b><br>माना $a = 5.75$ और $b = 3.25$ है।<br>दिया गया व्यंजक इस रूप में है:<br>$\\dfrac{a^3 + b^3}{a^2 - ab + b^2}$<br>बीजगणितीय सर्वसमिका का उपयोग करने पर:<br>$a^3 + b^3 = (a + b)(a^2 - ab + b^2)$<br>इसे व्यंजक में रखने पर:<br>$= \\dfrac{(a + b)(a^2 - ab + b^2)}{a^2 - ab + b^2}$<br>$= a + b$<br>$= 5.75 + 3.25$<br>$= 9$<br><br><b>Short Trick:</b><br>जब भी प्रश्न $\\dfrac{a^3 + b^3}{a^2 - ab + b^2}$ के रूप में हो, तो सीधा उत्तर $(a + b)$ होता है।<br>$5.75 + 3.25 = 9$<br><br><b>Final Answer:</b> $9$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "q_en": "The average marks of $40$ students in a class is $72$. The average marks of the top $10$ students is $90$ and the average marks of the next $20$ students is $70$. What is the average marks of the remaining $10$ students?",
+    "q_hi": "एक कक्षा में $40$ विद्यार्थियों के औसत अंक $72$ हैं। शीर्ष $10$ विद्यार्थियों के औसत अंक $90$ हैं और अगले $20$ विद्यार्थियों के औसत अंक $70$ हैं। शेष $10$ विद्यार्थियों के औसत अंक क्या हैं?",
+    "op_en": [
+      "56",
+      "54",
+      "58",
+      "60"
+    ],
+    "op_hi": [
+      "56",
+      "54",
+      "58",
+      "60"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Total marks of $40$ students $= 40 \\times 72 = 2,880$<br>Total marks of top $10$ students $= 10 \\times 90 = 900$<br>Total marks of next $20$ students $= 20 \\times 70 = 1,400$<br>Total marks of remaining $10$ students:<br>$= 2,880 - (900 + 1,400)$<br>$= 2,880 - 2,300 = 580$<br>Average marks of remaining $10$ students:<br>$= \\dfrac{580}{10} = 58$<br><br><b>Solution (HI):</b><br>$40$ विद्यार्थियों के कुल अंक $= 40 \\times 72 = 2,880$<br>शीर्ष $10$ विद्यार्थियों के कुल अंक $= 10 \\times 90 = 900$<br>अगले $20$ विद्यार्थियों के कुल अंक $= 20 \\times 70 = 1,400$<br>शेष $10$ विद्यार्थियों के कुल अंक:<br>$= 2,880 - (900 + 1,400)$<br>$= 2,880 - 2,300 = 580$<br>शेष $10$ विद्यार्थियों के औसत अंक:<br>$= \\dfrac{580}{10} = 58$<br><br><b>Short Trick:</b><br>Deviation Method (औसत $= 72$ मानकर):<br>शीर्ष $10$ का विचलन $= 10 \\times (+18) = +180$<br>अगले $20$ का विचलन $= 20 \\times (-2) = -40$<br>नेट विचलन $= +180 - 40 = +140$<br>शेष $10$ का औसत $= 72 - \\dfrac{140}{10} = 72 - 14 = 58$<br><br><b>Final Answer:</b> $58$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Easy",
+    "q_en": "If $A : B : C = 5 : 7 : 9$, find the value of $\\dfrac{A}{B} : \\dfrac{B}{C} : \\dfrac{C}{A}$.",
+    "q_hi": "यदि $A : B : C = 5 : 7 : 9$ है, तो $\\dfrac{A}{B} : \\dfrac{B}{C} : \\dfrac{C}{A}$ का मान ज्ञात कीजिए।",
+    "op_en": [
+      "245 : 190 : 235",
+      "63 : 48 : 196",
+      "225 : 567 : 321",
+      "225 : 245 : 567"
+    ],
+    "op_hi": [
+      "245 : 190 : 235",
+      "63 : 48 : 196",
+      "225 : 567 : 321",
+      "225 : 245 : 567"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Given: $A = 5$, $B = 7$, $C = 9$<br>Required ratio:<br>$\\dfrac{A}{B} : \\dfrac{B}{C} : \\dfrac{C}{A}$<br>$= \\dfrac{5}{7} : \\dfrac{7}{9} : \\dfrac{9}{5}$<br>LCM of denominators ($7, 9, 5$):<br>$7 \\times 9 \\times 5 = 315$<br>Multiply each term by $315$:<br>$(\\dfrac{5}{7} \\times 315) : (\\dfrac{7}{9} \\times 315) : (\\dfrac{9}{5} \\times 315)$<br>$= (5 \\times 45) : (7 \\times 35) : (9 \\times 63)$<br>$= 225 : 245 : 567$<br><br><b>Solution (HI):</b><br>दिया गया है: $A = 5$, $B = 7$, $C = 9$<br>अभीष्ट अनुपात:<br>$\\dfrac{A}{B} : \\dfrac{B}{C} : \\dfrac{C}{A}$<br>$= \\dfrac{5}{7} : \\dfrac{7}{9} : \\dfrac{9}{5}$<br>हरों ($7, 9, 5$) का LCM:<br>$7 \\times 9 \\times 5 = 315$<br>प्रत्येक पद को $315$ से गुणा करने पर:<br>$(\\dfrac{5}{7} \\times 315) : (\\dfrac{7}{9} \\times 315) : (\\dfrac{9}{5} \\times 315)$<br>$= (5 \\times 45) : (7 \\times 35) : (9 \\times 63)$<br>$= 225 : 245 : 567$<br><br><b>Short Trick:</b><br>प्रत्येक भिन्न के अंश को बाकी दोनों के हर से गुणा करें:<br>पहला पद $= 5 \\times 9 \\times 5 = 225$<br>दूसरा पद $= 7 \\times 7 \\times 5 = 245$<br>तीसरा पद $= 9 \\times 7 \\times 9 = 567$<br>अनुपात $= 225 : 245 : 567$<br><br><b>Final Answer:</b> $225 : 245 : 567$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "q_en": "The average of six numbers is $35$. If two of these numbers are $34$ and $37$, find the sum of the remaining four numbers.",
+    "q_hi": "छह संख्याओं का औसत $35$ है। यदि इनमें से दो संख्याएँ $34$ और $37$ हैं, तो शेष चार संख्याओं का योग ज्ञात कीजिए।",
+    "op_en": [
+      "120",
+      "108",
+      "139",
+      "131"
+    ],
+    "op_hi": [
+      "120",
+      "108",
+      "139",
+      "131"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Sum of all $6$ numbers $= 6 \\times 35 = 210$<br>Sum of the given two numbers $= 34 + 37 = 71$<br>Sum of the remaining $4$ numbers:<br>$= 210 - 71 = 139$<br><br><b>Solution (HI):</b><br>सभी $6$ संख्याओं का योग $= 6 \\times 35 = 210$<br>दी गई दो संख्याओं का योग $= 34 + 37 = 71$<br>शेष $4$ संख्याओं का योग:<br>$= 210 - 71 = 139$<br><br><b>Short Trick:</b><br>शेष $4$ संख्याओं का योग $= (4 \\times 35) + (35 - 34) + (35 - 37)$<br>$= 140 + 1 - 2 = 139$<br><br><b>Final Answer:</b> $139$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Ratio and Proportion",
+    "difficulty": "Easy",
+    "q_en": "Three numbers are in the ratio $\\dfrac{1}{2} : \\dfrac{2}{3} : \\dfrac{3}{4}$. If the difference between the largest and the smallest number is $48$, what will be the middle number?",
+    "q_hi": "तीन संख्याएँ $\\dfrac{1}{2} : \\dfrac{2}{3} : \\dfrac{3}{4}$ के अनुपात में हैं। यदि सबसे बड़ी संख्या और सबसे छोटी संख्या में अंतर $48$ है, तो मध्य संख्या (middle number) क्या होगी?",
+    "op_en": [
+      "128",
+      "144",
+      "136",
+      "96"
+    ],
+    "op_hi": [
+      "128",
+      "144",
+      "136",
+      "96"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Given ratio:<br>$\\dfrac{1}{2} : \\dfrac{2}{3} : \\dfrac{3}{4}$<br>LCM of denominators ($2, 3, 4$) $= 12$<br>Multiply each term by $12$:<br>$(\\dfrac{1}{2} \\times 12) : (\\dfrac{2}{3} \\times 12) : (\\dfrac{3}{4} \\times 12)$<br>$= 6 : 8 : 9$<br>Difference between largest and smallest ratio units:<br>$9 - 6 = 3$ units<br>According to the question:<br>$3$ units $= 48$<br>$1$ unit $= \\dfrac{48}{3} = 16$<br>Middle number ($8$ units):<br>$8 \\times 16 = 128$<br><br><b>Solution (HI):</b><br>दिया गया अनुपात:<br>$\\dfrac{1}{2} : \\dfrac{2}{3} : \\dfrac{3}{4}$<br>हरों ($2, 3, 4$) का LCM $= 12$<br>प्रत्येक पद को $12$ से गुणा करने पर:<br>$(\\dfrac{1}{2} \\times 12) : (\\dfrac{2}{3} \\times 12) : (\\dfrac{3}{4} \\times 12)$<br>$= 6 : 8 : 9$<br>सबसे बड़ी और सबसे छोटी संख्या के अनुपात का अंतर:<br>$9 - 6 = 3$ units<br>प्रश्नानुसार:<br>$3$ units $= 48$<br>$1$ unit $= \\dfrac{48}{3} = 16$<br>मध्य संख्या ($8$ units):<br>$8 \\times 16 = 128$<br><br><b>Short Trick:</b><br>सरल अनुपात $= 6 : 8 : 9$<br>अंतर $= 9 - 6 = 3$ units $= 48$<br>मध्य संख्या $= \\dfrac{48}{3} \\times 8 = 16 \\times 8 = 128$<br><br><b>Final Answer:</b> $128$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Pipes and Cisterns",
+    "difficulty": "Easy",
+    "q_en": "Pipe A alone can fill an empty tank in $25$ hours, and pipe B alone can fill the same tank in $30$ hours. How much time will it take to fill half of the tank if they are turned on together?",
+    "q_hi": "पाइप A अकेले एक खाली टंकी को $25$ घंटे में भर सकता है, और पाइप B अकेले उसी टंकी को $30$ घंटे में भर सकता है। उन्हें एक साथ चालू किए जाने पर टंकी का आधा भाग भरने में कितना समय लगेगा?",
+    "op_en": [
+      "$7\\dfrac{9}{11}$ hours",
+      "$4\\dfrac{9}{11}$ hours",
+      "$6\\dfrac{9}{11}$ hours",
+      "$5\\dfrac{9}{11}$ hours"
+    ],
+    "op_hi": [
+      "$7\\dfrac{9}{11}$ घंटे",
+      "$4\\dfrac{9}{11}$ घंटे",
+      "$6\\dfrac{9}{11}$ घंटे",
+      "$5\\dfrac{9}{11}$ घंटे"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Time taken by Pipe A $= 25$ hours<br>Time taken by Pipe B $= 30$ hours<br>Total capacity of tank $=$ LCM of $25$ and $30 = 150$ units<br>Efficiency of A $= \\dfrac{150}{25} = 6$ units/hour<br>Efficiency of B $= \\dfrac{150}{30} = 5$ units/hour<br>Combined efficiency of A and B:<br>$6 + 5 = 11$ units/hour<br>Half capacity of the tank:<br>$\\dfrac{150}{2} = 75$ units<br>Time to fill half the tank:<br>$= \\dfrac{75}{11} = 6\\dfrac{9}{11}$ hours<br><br><b>Solution (HI):</b><br>पाइप A द्वारा लिया गया समय $= 25$ घंटे<br>पाइप B द्वारा लिया गया समय $= 30$ घंटे<br>टंकी की कुल क्षमता $= 25$ और $30$ का LCM $= 150$ units<br>A की कार्यक्षमता $= \\dfrac{150}{25} = 6$ units/घंटा<br>B की कार्यक्षमता $= \\dfrac{150}{30} = 5$ units/घंटा<br>A और B की कुल कार्यक्षमता:<br>$6 + 5 = 11$ units/घंटा<br>टंकी की आधी क्षमता:<br>$\\dfrac{150}{2} = 75$ units<br>आधी टंकी भरने में लगा समय:<br>$= \\dfrac{75}{11} = 6\\dfrac{9}{11}$ घंटे<br><br><b>Short Trick:</b><br>आधी टंकी का समय $= \\dfrac{1}{2} \\times \\dfrac{A \\times B}{A + B}$<br>$= \\dfrac{1}{2} \\times \\dfrac{25 \\times 30}{25 + 30}$<br>$= \\dfrac{750}{110} = \\dfrac{75}{11} = 6\\dfrac{9}{11}$ घंटे<br><br><b>Final Answer:</b> $6\\dfrac{9}{11}$ hours"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Data Interpretation",
+    "difficulty": "Medium",
+    "q_en": "The table shows the production (in thousands) of different types of cars by a company in $5$ years.<br><img height=\"342\" name=\"32923_441009_0_27566469_dddddgfdgedg.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/dd0fbb714bd1080e0ec06bc9e1f5b86c2304641d93045ecc67930e4cda09ea6d.png\" width=\"785\" loading=\"lazy\" style=\"max-width:100%;height:auto;\"><br><br>The average production of type W cars over $5$ years is what percent less than the production of type Z cars in $2014$? (Rounded off to two decimal places.)",
+    "q_hi": "यह तालिका एक कंपनी द्वारा $5$ वर्षों (Years) में विभिन्न प्रकार की कारों (Cars) का उत्पादन (हजार में) दर्शाती है।<br><img height=\"342\" name=\"32923_441009_0_27566469_dddddgfdgedg.png\" src=\"https://cdn.jsdelivr.net/gh/amit-cbt-admin/Dsssb-Tests@main/tests/assets/dd0fbb714bd1080e0ec06bc9e1f5b86c2304641d93045ecc67930e4cda09ea6d.png\" width=\"785\" loading=\"lazy\" style=\"max-width:100%;height:auto;\"><br><br>$5$ वर्षों में W प्रकार की कारों का औसत उत्पादन, $2014$ में Z प्रकार की कारों के उत्पादन से कितने प्रतिशत कम है? (दशमलव के दो स्थानों तक पूर्णांकित करें।)",
+    "op_en": [
+      "56.46%",
+      "39.12%",
+      "31.29%",
+      "32.56%"
+    ],
+    "op_hi": [
+      "56.46%",
+      "39.12%",
+      "31.29%",
+      "32.56%"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Production of type W cars over $5$ years (in thousands):<br>$24, 19, 31, 30, 41$<br>Total production of W:<br>$24 + 19 + 31 + 30 + 41 = 145$<br>Average production of W:<br>$= \\dfrac{145}{5} = 29$<br>Production of type Z cars in $2014 = 43$<br>Difference:<br>$43 - 29 = 14$<br>Required percentage less:<br>$= \\dfrac{14}{43} \\times 100$<br>$= \\dfrac{1,400}{43} \\approx 32.56$%<br><br><b>Solution (HI):</b><br>$5$ वर्षों में W प्रकार की कारों का उत्पादन (हजार में):<br>$24, 19, 31, 30, 41$<br>W का कुल उत्पादन:<br>$24 + 19 + 31 + 30 + 41 = 145$<br>W का औसत उत्पादन:<br>$= \\dfrac{145}{5} = 29$<br>$2014$ में Z प्रकार की कारों का उत्पादन $= 43$<br>अंतर:<br>$43 - 29 = 14$<br>अभीष्ट प्रतिशत कमी:<br>$= \\dfrac{14}{43} \\times 100$<br>$= \\dfrac{1,400}{43} \\approx 32.56$%<br><br><b>Short Trick:</b><br>W का औसत $= 29$, Z ($2014$) $= 43$<br>प्रतिशत कमी $= \\dfrac{43 - 29}{43} \\times 100 = \\dfrac{1,400}{43}$<br>$43 \\times 32 = 1,376$, अतः उत्तर $32$% से थोड़ा अधिक यानी $32.56$% होगा।<br><br><b>Final Answer:</b> $32.56$%"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Percentage",
+    "difficulty": "Medium",
+    "q_en": "Monty spends $(x + 2)$%, $(x + 12)$%, and $(x + 10)$% of his monthly income on rent, food, and education respectively, and after this he saves ₹$12,000$ which is $20$% of his monthly income. Find his expenditure (in ₹) on education.",
+    "q_hi": "मोंटी अपनी मासिक आय का $(x + 2)$%, $(x + 12)$% और $(x + 10)$% हिस्सा क्रमशः किराए पर, भोजन पर और शिक्षा पर व्यय करता है, और इसके बाद वह ₹$12,000$ की बचत करता है जो उसकी मासिक आय का $20$% है। शिक्षा पर उसका व्यय (₹ में) ज्ञात कीजिए।",
+    "op_en": [
+      "17,200",
+      "55,200",
+      "12,400",
+      "13,760"
+    ],
+    "op_hi": [
+      "17,200",
+      "55,200",
+      "12,400",
+      "13,760"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Savings $= 20$% of monthly income $=$ ₹$12,000$<br>Total monthly income ($100$%):<br>$= \\dfrac{12,000}{20} \\times 100 =$ ₹$60,000$<br>Total expenditure percentage $= 100 - 20 = 80$%<br>According to the question:<br>$(x + 2) + (x + 12) + (x + 10) = 80$<br>$3x + 24 = 80$<br>$3x = 56 \\Rightarrow x = \\dfrac{56}{3}$<br>Expenditure % on education:<br>$= x + 10 = \\dfrac{56}{3} + 10 = \\dfrac{86}{3}$%<br>Expenditure on education (in ₹):<br>$= 60,000 \\times \\dfrac{86}{3 \\times 100}$<br>$= 200 \\times 86 =$ ₹$17,200$<br><br><b>Solution (HI):</b><br>बचत $= $ मासिक आय का $20$% $=$ ₹$12,000$<br>कुल मासिक आय ($100$%):<br>$= \\dfrac{12,000}{20} \\times 100 =$ ₹$60,000$<br>कुल व्यय प्रतिशत $= 100 - 20 = 80$%<br>प्रश्नानुसार:<br>$(x + 2) + (x + 12) + (x + 10) = 80$<br>$3x + 24 = 80$<br>$3x = 56 \\Rightarrow x = \\dfrac{56}{3}$<br>शिक्षा पर व्यय प्रतिशत:<br>$= x + 10 = \\dfrac{56}{3} + 10 = \\dfrac{86}{3}$%<br>शिक्षा पर व्यय (₹ में):<br>$= 60,000 \\times \\dfrac{86}{3 \\times 100}$<br>$= 200 \\times 86 =$ ₹$17,200$<br><br><b>Short Trick:</b><br>$20$% $=$ ₹$12,000 \\Rightarrow 1$% $=$ ₹$600$<br>$3x + 24 = 80 \\Rightarrow x = \\dfrac{56}{3}$<br>शिक्षा $= (\\dfrac{56}{3} + 10)$% $= \\dfrac{86}{3}$%<br>राशि $= \\dfrac{86}{3} \\times 600 = 86 \\times 200 =$ ₹$17,200$<br><br><b>Final Answer:</b> ₹$17,200$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Mensuration",
+    "difficulty": "Easy",
+    "q_en": "Find the total surface area of a conical circus tent, if its slant height is $21$ m and the diameter of its base is $28$ m. (Use $\\pi = \\dfrac{22}{7}$)",
+    "q_hi": "शंकु के आकार वाले सर्कस के टेंट का कुल पृष्ठीय क्षेत्रफल ज्ञात कीजिए, यदि इसकी तिर्यक ऊँचाई $21$ m और आधार का व्यास $28$ m है। ($\\pi = \\dfrac{22}{7}$ का उपयोग करें)",
+    "op_en": [
+      "1,650 m<sup>2</sup>",
+      "1,980 m<sup>2</sup>",
+      "1,540 m<sup>2</sup>",
+      "1,848 m<sup>2</sup>"
+    ],
+    "op_hi": [
+      "1,650 m<sup>2</sup>",
+      "1,980 m<sup>2</sup>",
+      "1,540 m<sup>2</sup>",
+      "1,848 m<sup>2</sup>"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Given:<br>Slant height ($l$) $= 21$ m<br>Diameter ($d$) $= 28$ m<br>Radius ($r$) $= \\dfrac{28}{2} = 14$ m<br>Total Surface Area (TSA) of a cone:<br>$= \\pi r (l + r)$<br>$= \\dfrac{22}{7} \\times 14 \\times (21 + 14)$<br>$= 22 \\times 2 \\times 35$<br>$= 44 \\times 35$<br>$= 1,540$ m<sup>2</sup><br><br><b>Solution (HI):</b><br>दिया गया है:<br>तिर्यक ऊँचाई ($l$) $= 21$ m<br>व्यास ($d$) $= 28$ m<br>त्रिज्या ($r$) $= \\dfrac{28}{2} = 14$ m<br>शंकु का कुल पृष्ठीय क्षेत्रफल (TSA):<br>$= \\pi r (l + r)$<br>$= \\dfrac{22}{7} \\times 14 \\times (21 + 14)$<br>$= 22 \\times 2 \\times 35$<br>$= 44 \\times 35$<br>$= 1,540$ m<sup>2</sup><br><br><b>Short Trick:</b><br>$r = 14$, $l + r = 35$<br>TSA $= 44 \\times 35 = 22 \\times 70 = 1,540$ m<sup>2</sup><br><br><b>Final Answer:</b> $1,540$ m<sup>2</sup>"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Pipes and Cisterns",
+    "difficulty": "Hard",
+    "q_en": "Pipes A and B can fill $50$% of a tank in $8$ hours and $12$ hours respectively, and C is an outlet pipe which alone can empty the full tank in $x$ hours. All the pipes were opened together at $9:30$ a.m., but pipe C was closed at $11:30$ a.m. If the tank was completely filled at $7:30$ p.m. on the same day, find the value of $x$.",
+    "q_hi": "पाइप A और B किसी टंकी का $50$% भाग क्रमशः $8$ घंटे और $12$ घंटे में भर सकते हैं, तथा C एक निकासी पाइप है, जो अकेले पूरी टंकी को $x$ घंटे में खाली कर सकता है। सभी पाइपों को एक साथ $9:30$ a.m. पर खोला गया, लेकिन पाइप C को $11:30$ a.m. पर बंद कर दिया गया। यदि टंकी उसी दिन $7:30$ p.m. पर पूरी तरह भर गई, तो $x$ का मान ज्ञात कीजिए।",
+    "op_en": [
+      "51",
+      "45",
+      "54",
+      "48"
+    ],
+    "op_hi": [
+      "51",
+      "45",
+      "54",
+      "48"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Time taken by A to fill $100$% tank:<br>$8 \\times 2 = 16$ hours<br>Time taken by B to fill $100$% tank:<br>$12 \\times 2 = 24$ hours<br>Total tank capacity $=$ LCM of $16$ and $24 = 48$ units<br>Efficiency of A $= \\dfrac{48}{16} = 3$ units/hour<br>Efficiency of B $= \\dfrac{48}{24} = 2$ units/hour<br>Total time from $9:30$ a.m. to $7:30$ p.m. $= 10$ hours<br>Time for which pipe C was open ($9:30$ a.m. to $11:30$ a.m.) $= 2$ hours<br>Water filled by A and B in $10$ hours:<br>$(3 + 2) \\times 10 = 50$ units<br>Extra water emptied by C in $2$ hours:<br>$50 - 48 = 2$ units<br>Efficiency of C $= \\dfrac{2}{2} = 1$ unit/hour<br>Time taken by C to empty full tank ($x$):<br>$x = \\dfrac{48}{1} = 48$ hours<br><br><b>Solution (HI):</b><br>A द्वारा पूरी ($100$%) टंकी भरने में लगा समय:<br>$8 \\times 2 = 16$ घंटे<br>B द्वारा पूरी ($100$%) टंकी भरने में लगा समय:<br>$12 \\times 2 = 24$ घंटे<br>टंकी की कुल क्षमता $= 16$ और $24$ का LCM $= 48$ units<br>A की कार्यक्षमता $= \\dfrac{48}{16} = 3$ units/घंटा<br>B की कार्यक्षमता $= \\dfrac{48}{24} = 2$ units/घंटा<br>$9:30$ a.m. से $7:30$ p.m. तक कुल समय $= 10$ घंटे<br>पाइप C के खुले रहने का समय ($9:30$ a.m. से $11:30$ a.m.) $= 2$ घंटे<br>A और B द्वारा $10$ घंटे में भरा गया पानी:<br>$(3 + 2) \\times 10 = 50$ units<br>C द्वारा $2$ घंटे में खाली किया गया अतिरिक्त पानी:<br>$50 - 48 = 2$ units<br>C की कार्यक्षमता $= \\dfrac{2}{2} = 1$ unit/घंटा<br>C द्वारा पूरी टंकी खाली करने में लगा समय ($x$):<br>$x = \\dfrac{48}{1} = 48$ घंटे<br><br><b>Short Trick:</b><br>A और B पूरे $10$ घंटे चले, जबकि C केवल $2$ घंटे चला।<br>$\\dfrac{10}{16} + \\dfrac{10}{24} - \\dfrac{2}{x} = 1$<br>$\\dfrac{5}{8} + \\dfrac{5}{12} - 1 = \\dfrac{2}{x}$<br>$\\dfrac{15 + 10 - 24}{24} = \\dfrac{2}{x}$<br>$\\dfrac{1}{24} = \\dfrac{2}{x} \\Rightarrow x = 48$<br><br><b>Final Answer:</b> $48$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Percentage",
+    "difficulty": "Easy",
+    "q_en": "A person, who spends $80$% of his monthly income, saves ₹$7,947$ per month. What is his monthly expenditure (in ₹)?",
+    "q_hi": "एक व्यक्ति, जो अपनी मासिक आय का $80$% खर्च करता है, प्रति माह ₹$7,947$ की बचत करता है। उसका मासिक खर्च (₹ में) कितना है?",
+    "op_en": [
+      "31,788",
+      "31,887",
+      "31,751",
+      "31,795"
+    ],
+    "op_hi": [
+      "31,788",
+      "31,887",
+      "31,751",
+      "31,795"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Let monthly income $= 100$%<br>Expenditure $= 80$%<br>Savings $= 100 - 80 = 20$%<br>According to the question:<br>$20$% $=$ ₹$7,947$<br>Monthly expenditure ($80$%):<br>$= \\dfrac{7,947}{20} \\times 80$<br>$= 7,947 \\times 4 =$ ₹$31,788$<br><br><b>Solution (HI):</b><br>माना मासिक आय $= 100$%<br>खर्च $= 80$%<br>बचत $= 100 - 80 = 20$%<br>प्रश्नानुसार:<br>$20$% $=$ ₹$7,947$<br>मासिक खर्च ($80$%):<br>$= \\dfrac{7,947}{20} \\times 80$<br>$= 7,947 \\times 4 =$ ₹$31,788$<br><br><b>Short Trick:</b><br>खर्च ($80$%), बचत ($20$%) का सीधा $4$ गुना है।<br>खर्च $= 7,947 \\times 4 =$ ₹$31,788$<br><br><b>Final Answer:</b> ₹$31,788$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Compound Interest",
+    "difficulty": "Medium",
+    "q_en": "Find the compound interest (in ₹) on a sum of ₹$56,000$ for $2\\dfrac{1}{6}$ years at $20$% per annum, compounded annually.",
+    "q_hi": "₹$56,000$ की धनराशि पर, वार्षिक रूप से संयोजित होने वाली $20$% वार्षिक ब्याज दर से $2\\dfrac{1}{6}$ वर्षों में प्राप्त चक्रवृद्धि ब्याज (₹ में) ज्ञात कीजिए।",
+    "op_en": [
+      "26,416",
+      "26,514",
+      "27,328",
+      "27,889"
+    ],
+    "op_hi": [
+      "26,416",
+      "26,514",
+      "27,328",
+      "27,889"
+    ],
+    "ans": 3,
+    "solution": "<b>Solution (EN):</b><br>Given:<br>Principal ($P$) $=$ ₹$56,000$<br>Rate ($R$) $= 20$% per annum<br>Time ($T$) $= 2\\dfrac{1}{6}$ years<br>Rate for the first $2$ complete years $= 20$% each<br>Rate for the remaining $\\dfrac{1}{6}$ year:<br>$20 \\times \\dfrac{1}{6} = \\dfrac{10}{3}$%<br>Amount ($A$):<br>$A = 56,000 \\times (1 + \\dfrac{20}{100})^2 \\times (1 + \\dfrac{10}{300})$<br>$A = 56,000 \\times \\dfrac{6}{5} \\times \\dfrac{6}{5} \\times \\dfrac{31}{30}$<br>$A = 56,000 \\times \\dfrac{36}{25} \\times \\dfrac{31}{30}$<br>$A = 448 \\times 186$<br>$A =$ ₹$83,328$<br>Compound Interest (CI) $= A - P$:<br>$83,328 - 56,000 =$ ₹$27,328$<br><br><b>Solution (HI):</b><br>दिया गया है:<br>मूलधन ($P$) $=$ ₹$56,000$<br>दर ($R$) $= 20$% वार्षिक<br>समय ($T$) $= 2\\dfrac{1}{6}$ वर्ष<br>पहले $2$ पूर्ण वर्षों के लिए दर $= 20$% प्रति वर्ष<br>शेष $\\dfrac{1}{6}$ वर्ष के लिए दर:<br>$20 \\times \\dfrac{1}{6} = \\dfrac{10}{3}$%<br>मिश्रधन ($A$):<br>$A = 56,000 \\times (1 + \\dfrac{20}{100})^2 \\times (1 + \\dfrac{10}{300})$<br>$A = 56,000 \\times \\dfrac{6}{5} \\times \\dfrac{6}{5} \\times \\dfrac{31}{30}$<br>$A = 56,000 \\times \\dfrac{36}{25} \\times \\dfrac{31}{30}$<br>$A = 448 \\times 186$<br>$A =$ ₹$83,328$<br>चक्रवृद्धि ब्याज (CI) $= A - P$:<br>$83,328 - 56,000 =$ ₹$27,328$<br><br><b>Short Trick:</b><br>$20$% $= \\dfrac{1}{5}$ और $\\dfrac{10}{3}$% $= \\dfrac{1}{30}$<br>Ratio Method (P : A):<br>$1$st year: $5 : 6$<br>$2$nd year: $5 : 6$<br>Next $\\dfrac{1}{6}$ year: $30 : 31$<br>Total P : A $= (5 \\times 5 \\times 30) : (6 \\times 6 \\times 31)$<br>$= 750 : 1,116$<br>$= 125 : 186$<br>CI units $= 186 - 125 = 61$ units<br>$125$ units $=$ ₹$56,000 \\Rightarrow 1$ unit $=$ ₹$448$<br>CI $= 61 \\times 448 =$ ₹$27,328$<br><br><b>Final Answer:</b> ₹$27,328$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Time, Speed and Distance",
+    "difficulty": "Medium",
+    "q_en": "Two trains moving in opposite directions take $40$ seconds to cross each other. When they move in the same direction, they take six minutes to cross each other. The speed of one train is $10$ km/h more than the speed of the other train. Which of the following can be the speed (in km/h) of one of the trains?",
+    "q_hi": "विपरीत दिशाओं में चल रही दो ट्रेनें, एक-दूसरे को पार करने में $40$ सेकंड का समय लेती हैं। जब वे एक ही दिशा में चलती हैं, तो उन्हें एक-दूसरे को पार करने में छह मिनट लगते हैं। एक ट्रेन की चाल, दूसरी ट्रेन की चाल से $10$ km/h अधिक है। निम्नलिखित में से कौन-सी चाल km/h में किसी एक ट्रेन की हो सकती है?",
+    "op_en": [
+      "35",
+      "40",
+      "45",
+      "30"
+    ],
+    "op_hi": [
+      "35",
+      "40",
+      "45",
+      "30"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Let the speeds of the two trains be $S_1$ and $S_2$ ($S_1 > S_2$).<br>Given: $S_1 - S_2 = 10$ km/h<br>Time in opposite direction ($T_1$) $= 40$ seconds<br>Time in same direction ($T_2$) $= 6$ minutes $= 360$ seconds<br>Since total distance (sum of lengths) is constant, speed is inversely proportional to time:<br>$\\dfrac{S_1 + S_2}{S_1 - S_2} = \\dfrac{T_2}{T_1} = \\dfrac{360}{40} = \\dfrac{9}{1}$<br>Substitute $S_1 - S_2 = 10$:<br>$S_1 + S_2 = 9 \\times 10 = 90$ km/h<br>Solving the two equations:<br>$S_1 = \\dfrac{90 + 10}{2} = 50$ km/h<br>$S_2 = \\dfrac{90 - 10}{2} = 40$ km/h<br>From the options, $40$ km/h is the speed of one of the trains.<br><br><b>Solution (HI):</b><br>माना दोनों ट्रेनों की चाल $S_1$ और $S_2$ ($S_1 > S_2$) है।<br>दिया गया है: $S_1 - S_2 = 10$ km/h<br>विपरीत दिशा में समय ($T_1$) $= 40$ सेकंड<br>समान दिशा में समय ($T_2$) $= 6$ मिनट $= 360$ सेकंड<br>दूरी समान होने पर चाल, समय के व्युत्क्रमानुपाती होती है:<br>$\\dfrac{S_1 + S_2}{S_1 - S_2} = \\dfrac{360}{40} = \\dfrac{9}{1}$<br>$S_1 - S_2 = 10$ रखने पर:<br>$S_1 + S_2 = 9 \\times 10 = 90$ km/h<br>दोनों समीकरणों को हल करने पर:<br>$S_1 = \\dfrac{90 + 10}{2} = 50$ km/h<br>$S_2 = \\dfrac{90 - 10}{2} = 40$ km/h<br>विकल्पों में से $40$ km/h एक ट्रेन की चाल हो सकती है।<br><br><b>Short Trick:</b><br>समय का अनुपात $= 40 : 360 = 1 : 9$<br>सापेक्ष चाल का अनुपात $(S_1 + S_2) : (S_1 - S_2) = 9 : 1$<br>$1$ unit $= 10 \\Rightarrow 9$ units $= 90$<br>चालें $= \\dfrac{90 + 10}{2} = 50$ km/h और $\\dfrac{90 - 10}{2} = 40$ km/h<br><br><b>Final Answer:</b> $40$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "HCF and LCM",
+    "difficulty": "Easy",
+    "q_en": "The ratio of three numbers is $13 : 7 : 9$, and their Least Common Multiple (LCM) is $7,371$. Find their Highest Common Factor (HCF).",
+    "q_hi": "तीन संख्याओं का अनुपात $13 : 7 : 9$ है, और उनका लघुत्तम समापवर्त्य (LCM) $7,371$ है। उनका महत्तम समापवर्तक (HCF) ज्ञात कीजिए।",
+    "op_en": [
+      "57",
+      "9",
+      "50",
+      "16"
+    ],
+    "op_hi": [
+      "57",
+      "9",
+      "50",
+      "16"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Let the HCF of the three numbers be $h$.<br>Then the numbers are $13h$, $7h$, and $9h$.<br>Since $13$, $7$, and $9$ are co-prime numbers:<br>LCM $= 13 \\times 7 \\times 9 \\times h$<br>$819 \\times h = 7,371$<br>$h = \\dfrac{7,371}{819} = 9$<br><br><b>Solution (HI):</b><br>माना तीनों संख्याओं का HCF $= h$ है।<br>तो संख्याएँ $13h$, $7h$ और $9h$ होंगी।<br>चूँकि $13$, $7$ और $9$ सह-अभाज्य (co-prime) संख्याएँ हैं:<br>LCM $= 13 \\times 7 \\times 9 \\times h$<br>$819 \\times h = 7,371$<br>$h = \\dfrac{7,371}{819} = 9$<br><br><b>Short Trick:</b><br>HCF $= \\dfrac{LCM}{13 \\times 7 \\times 9}$<br>$= \\dfrac{7,371}{819} = 9$<br>(इकाई अंक से: $9 \\times 9 = 81$, अतः उत्तर $9$ होगा)<br><br><b>Final Answer:</b> $9$"
+  },
+  {
+    "section": "Arithmetical and Numerical Ability",
+    "topic": "Profit & Loss",
+    "difficulty": "Easy",
+    "q_en": "The marked price of an article is ₹$7,980$. If the shopkeeper gives a discount of $35$%, find the selling price (in ₹) of the article.",
+    "q_hi": "एक वस्तु का अंकित मूल्य ₹$7,980$ है। यदि दुकानदार $35$% की छूट देता है, तो वस्तु का विक्रय मूल्य (₹ में) ज्ञात कीजिए।",
+    "op_en": [
+      "5,111",
+      "5,187",
+      "5,059",
+      "5,057"
+    ],
+    "op_hi": [
+      "5,111",
+      "5,187",
+      "5,059",
+      "5,057"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Given:<br>Marked Price (MP) $=$ ₹$7,980$<br>Discount $= 35$%<br>Selling Price (SP) $= 100 - 35 = 65$% of MP<br>$SP = 7,980 \\times \\dfrac{65}{100}$<br>$SP = 798 \\times \\dfrac{13}{2}$<br>$SP = 399 \\times 13$<br>$SP =$ ₹$5,187$<br><br><b>Solution (HI):</b><br>दिया गया है:<br>अंकित मूल्य (MP) $=$ ₹$7,980$<br>छूट $= 35$%<br>विक्रय मूल्य (SP) $=$ MP का $65$%<br>$SP = 7,980 \\times \\dfrac{65}{100}$<br>$SP = 798 \\times \\dfrac{13}{2}$<br>$SP = 399 \\times 13$<br>$SP =$ ₹$5,187$<br><br><b>Short Trick:</b><br>$399 \\times 13 = (400 - 1) \\times 13$<br>$= 5,200 - 13 =$ ₹$5,187$<br><br><b>Final Answer:</b> ₹$5,187$"
+  }
+]
