@@ -1,0 +1,422 @@
+[
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Alphabetical Operations",
+    "difficulty": "Easy",
+    "q_en": "Each vowel in the word DIFFICULT is replaced by the second letter following it in the English alphabetical order, and each consonant is replaced by the letter immediately preceding it in the English alphabetical order. In the group of letters thus formed, which of the following letters will appear exactly three times?",
+    "q_hi": "शब्द DIFFICULT के प्रत्येक स्वर को अंग्रेजी वर्णमाला क्रम में उसके बाद आने वाले दूसरे अक्षर से बदल दिया जाता है, और प्रत्येक व्यंजन को अंग्रेजी वर्णमाला क्रम में उससे ठीक पहले आने वाले अक्षर से बदल दिया जाता है। इस प्रकार बने अक्षरों के समूह में, निम्नलिखित में से कौन-सा अक्षर ठीक तीन बार आएगा?",
+    "op_en": [
+      "E",
+      "B",
+      "C",
+      "K"
+    ],
+    "op_hi": [
+      "E",
+      "B",
+      "C",
+      "K"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Rule: Vowel $+ 2$, Consonant $- 1$.<br>Applying the rule to <b>D I F F I C U L T</b>:<br>D (Consonant) $- 1 \\Rightarrow$ C<br>I (Vowel) $+ 2 \\Rightarrow$ K<br>F (Consonant) $- 1 \\Rightarrow$ E<br>F (Consonant) $- 1 \\Rightarrow$ E<br>I (Vowel) $+ 2 \\Rightarrow$ K<br>C (Consonant) $- 1 \\Rightarrow$ B<br>U (Vowel) $+ 2 \\Rightarrow$ W<br>L (Consonant) $- 1 \\Rightarrow$ K<br>T (Consonant) $- 1 \\Rightarrow$ S<br>New group: <b>C K E E K B W K S</b>.<br>Here, <b>K</b> appears $3$ times.<br><br><b>Solution (HI):</b><br>नियम: स्वर $+ 2$, व्यंजन $- 1$।<br>शब्द <b>D I F F I C U L T</b> पर नियम लागू करने पर:<br>D $- 1 \\Rightarrow$ C<br>I $+ 2 \\Rightarrow$ K<br>F $- 1 \\Rightarrow$ E<br>F $- 1 \\Rightarrow$ E<br>I $+ 2 \\Rightarrow$ K<br>C $- 1 \\Rightarrow$ B<br>U $+ 2 \\Rightarrow$ W<br>L $- 1 \\Rightarrow$ K<br>T $- 1 \\Rightarrow$ S<br>नया समूह: <b>C K E E K B W K S</b>।<br>स्पष्ट है कि अक्षर <b>K</b> ठीक $3$ बार आया है।<br><br><b>Short Trick:</b><br>सीधे विकल्प देखें: K कब बनेगा? I (स्वर $+ 2$) और L (व्यंजन $- 1$) से।<br>शब्द में I ($2$ बार) + L ($1$ बार) $= 3$ बार <b>K</b>।<br><br><b>Final Answer:</b> K"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Classification (Odd One Out)",
+    "difficulty": "Medium",
+    "q_en": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair does <b>not</b> belong to that group?<br>(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+    "q_hi": "अंग्रेजी वर्णमाला क्रम के आधार पर, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन एक निश्चित तरीके से समान हैं और इस प्रकार वे एक ग्रुप बनाते हैं। कौन-सा अक्षर-समूह युग्म, उस ग्रुप से संबंधित <b>नहीं</b> है?<br>(नोट: असंगत अक्षर-समूह युग्म, व्यंजनों/स्वरों की संख्या या उनकी स्थिति पर आधारित नहीं है।)",
+    "op_en": [
+      "YU-OU",
+      "VR-LR",
+      "JF-ZF",
+      "PV-ZV"
+    ],
+    "op_hi": [
+      "YU-OU",
+      "VR-LR",
+      "JF-ZF",
+      "PV-ZV"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Check the positional value shift from the first cluster to the second cluster:<br>1) YU - OU:<br>Y ($25$) $- 10 = 15$ (O), U $= $ U<br>2) VR - LR:<br>V ($22$) $- 10 = 12$ (L), R $= $ R<br>3) JF - ZF:<br>J ($10$) $- 10 = 0 \\Rightarrow 26$ (Z), F $= $ F<br>4) PV - ZV:<br>P ($16$) $+ 10 = 26$ (Z), V $= $ V<br>The first three follow ($-10, 0$), whereas <b>PV-ZV</b> follows ($+10, 0$).<br><br><b>Solution (HI):</b><br>पहले अक्षर-समूह से दूसरे अक्षर-समूह में स्थानीय मान का अंतर देखें:<br>1) YU - OU:<br>Y ($25$) $- 10 = 15$ (O), U समान है<br>2) VR - LR:<br>V ($22$) $- 10 = 12$ (L), R समान है<br>3) JF - ZF:<br>J ($10$) $- 10 = 0 \\Rightarrow 26$ (Z), F समान है<br>4) PV - ZV:<br>P ($16$) $+ 10 = 26$ (Z), V समान है<br>पहले तीन ($-10, 0$) नियम का पालन करते हैं, जबकि <b>PV-ZV</b> में $+10$ हो रहा है।<br><br><b>Short Trick:</b><br>पहले युग्म के दोनों अक्षरों का अंतर भी देखें:<br>Y($25$) $- 4 =$ U($21$), V($22$) $- 4 =$ R($18$), J($10$) $- 4 =$ F($6$),<br>लेकिन P($16$) $+ 6 =$ V($22$) $\\Rightarrow$ <b>PV-ZV</b> असंगत है।<br><br><b>Final Answer:</b> PV-ZV"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Blood Relations",
+    "difficulty": "Medium",
+    "q_en": "In a certain code language,<br>A + B means 'A is the mother of B',<br>A – B means 'A is the brother of B',<br>A × B means 'A is the wife of B', and<br>A ÷ B means 'A is the father of B'.<br><br>Based on the above, if 'T ÷ P × C – D + E', how is D related to P?",
+    "q_hi": "एक निश्चित कूट भाषा में,<br>A + B का अर्थ है कि 'A, B की माता है',<br>A – B का अर्थ है कि 'A, B का भाई है',<br>A × B का अर्थ है कि 'A, B की पत्नी है' और<br>A ÷ B का अर्थ है कि 'A, B का पिता है'।<br><br>उपरोक्त के आधार पर, यदि 'T ÷ P × C – D + E' है, तो D का P से क्या संबंध है?",
+    "op_en": [
+      "Wife's brother",
+      "Husband's sister",
+      "Sister's husband",
+      "Husband"
+    ],
+    "op_hi": [
+      "पत्नी का भाई",
+      "पति की बहन",
+      "बहन का पति",
+      "पति"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Decode the expression <b>T ÷ P × C – D + E</b> step by step:<br>1) T $\\div$ P $\\Rightarrow$ T is the father of P.<br>2) P $\\times$ C $\\Rightarrow$ P is the wife of C (so C is P's husband).<br>3) C $-$ D $\\Rightarrow$ C is the brother of D.<br>4) D $+$ E $\\Rightarrow$ D is the mother of E (so D is female).<br>Since C is P's husband and D is C's sister, D is P's <b>Husband's sister</b>.<br><br><b>Solution (HI):</b><br>समीकरण <b>T ÷ P × C – D + E</b> को क्रम से हल करें:<br>1) T $\\div$ P $\\Rightarrow$ T, P का पिता है।<br>2) P $\\times$ C $\\Rightarrow$ P, C की पत्नी है (अतः C, P का पति है)।<br>3) C $-$ D $\\Rightarrow$ C, D का भाई है।<br>4) D $+$ E $\\Rightarrow$ D, E की माता है (अतः D महिला है और C की बहन है)।<br>इसलिए D, P के <b>पति की बहन</b> है।<br><br><b>Short Trick:</b><br>सिर्फ P से D तक देखें: P (पत्नी) $\\times$ C (भाई) $-$ D (माता/महिला) $+$.<br>P का पति C, और C की बहन D $\\Rightarrow$ <b>पति की बहन</b>।<br><br><b>Final Answer:</b> Husband's sister (पति की बहन)"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Alphabetical Operations",
+    "difficulty": "Easy",
+    "q_en": "Each vowel in the word FORTUNE is replaced by the letter immediately following it in the English alphabetical order, and each consonant is replaced by the letter immediately preceding it in the English alphabetical order. Which of the following letters will be second from the right in the new group of letters thus formed?",
+    "q_hi": "शब्द FORTUNE के प्रत्येक स्वर को अंग्रेजी वर्णमाला क्रम में उसके ठीक बाद वाले अक्षर से बदल दिया जाता है और प्रत्येक व्यंजन को अंग्रेजी वर्णमाला क्रम में उसके ठीक पहले वाले अक्षर से बदल दिया जाता है। इस प्रकार बने अक्षरों के नए समूह में निम्नलिखित में से कौन-सा अक्षर दाईं ओर से दूसरा होगा?",
+    "op_en": [
+      "V",
+      "S",
+      "E",
+      "M"
+    ],
+    "op_hi": [
+      "V",
+      "S",
+      "E",
+      "M"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Rule: Vowel $+ 1$, Consonant $- 1$.<br>Applying the rule to <b>F O R T U N E</b>:<br>F $- 1 \\Rightarrow$ E<br>O $+ 1 \\Rightarrow$ P<br>R $- 1 \\Rightarrow$ Q<br>T $- 1 \\Rightarrow$ S<br>U $+ 1 \\Rightarrow$ V<br>N $- 1 \\Rightarrow$ M<br>E $+ 1 \\Rightarrow$ F<br>New group: <b>E P Q S V M F</b>.<br>The second letter from the right is <b>M</b>.<br><br><b>Solution (HI):</b><br>नियम: स्वर $+ 1$, व्यंजन $- 1$।<br>शब्द <b>F O R T U N E</b> पर नियम लगाने पर:<br>F $- 1 \\Rightarrow$ E, O $+ 1 \\Rightarrow$ P, R $- 1 \\Rightarrow$ Q, T $- 1 \\Rightarrow$ S, U $+ 1 \\Rightarrow$ V, N $- 1 \\Rightarrow$ M, E $+ 1 \\Rightarrow$ F.<br>नया समूह: <b>E P Q S V M F</b>।<br>दाईं ओर से दूसरा अक्षर <b>M</b> है।<br><br><b>Short Trick:</b><br>पूरा शब्द बदलने की जरूरत नहीं है।<br>FORTU<b>N</b>E में दाईं ओर से दूसरा अक्षर <b>N</b> (व्यंजन) है।<br>N $- 1 =$ <b>M</b>।<br><br><b>Final Answer:</b> M"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Direction Sense",
+    "difficulty": "Medium",
+    "q_en": "Naresh starts from point A and drives 45 km towards the North. Then he takes a right turn and drives 54 km, turns right again and drives 50 km. Next, he takes another right turn and drives 56 km. Finally, he takes one more right turn and drives 5 km and stops at point P. How far (shortest distance) and in which direction should he drive to reach point A again? (All turns are 90-degree turns unless specified.)",
+    "q_hi": "नरेश बिंदु A से चलना शुरू करता है और उत्तर की ओर 45 km गाड़ी चलाता है। फिर वह दाएँ मुड़ता है और 54 km गाड़ी चलाता है, वह फिर से दाएँ मुड़ता है और 50 km गाड़ी चलाता है। इसके बाद वह फिर से दाएँ मुड़ता है और 56 km गाड़ी चलाता है। अंत में वह एक बार और दाएँ मुड़ता है और 5 km गाड़ी चलाता है और बिंदु P पर रुक जाता है। वापस बिंदु A तक पहुँचने के लिए उसे कितनी दूर (न्यूनतम दूरी) और किस दिशा में गाड़ी चलानी चाहिए? (जब तक निर्दिष्ट न किया जाए, सभी मोड़ केवल 90 डिग्री के मोड़ हैं।)",
+    "op_en": [
+      "2 km towards East",
+      "1 km towards East",
+      "4 km towards West",
+      "3 km towards West"
+    ],
+    "op_hi": [
+      "पूर्व की ओर 2 km",
+      "पूर्व की ओर 1 km",
+      "पश्चिम की ओर 4 km",
+      "पश्चिम की ओर 3 km"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Track Naresh's movement along North-South and East-West directions:<br>1) North: $45$ km<br>2) Right (East): $54$ km<br>3) Right (South): $50$ km<br>4) Right (West): $56$ km<br>5) Right (North): $5$ km<br>Net North-South displacement:<br>$45 + 5 - 50 = 0$ km<br>Net East-West displacement:<br>$56$ km (West) $- 54$ km (East) $= 2$ km West of A.<br>So point P is $2$ km West of point A.<br>To return from P to A, he must drive <b>$2$ km towards East</b>.<br><br><b>Solution (HI):</b><br>नरेश की यात्रा को दिशाओं के अनुसार लिखें:<br>1) उत्तर: $45$ km<br>2) दाएँ (पूर्व): $54$ km<br>3) दाएँ (दक्षिण): $50$ km<br>4) दाएँ (पश्चिम): $56$ km<br>5) दाएँ (उत्तर): $5$ km<br>कुल उत्तर-दक्षिण विस्थापन:<br>$45 + 5 - 50 = 0$ km<br>कुल पूर्व-पश्चिम विस्थापन:<br>$56$ km (पश्चिम) $- 54$ km (पूर्व) $= 2$ km पश्चिम।<br>अतः बिंदु P, बिंदु A से $2$ km पश्चिम में है।<br>वापस A पर जाने के लिए उसे <b>पूर्व की ओर $2$ km</b> चलना होगा।<br><br><b>Short Trick:</b><br>NESW विधि: N $= 45 + 5 = 50$, S $= 50$ (कट गए)।<br>E $= 54$, W $= 56 \\Rightarrow 2$ km पश्चिम में है, अतः वापस आने के लिए उल्टी दिशा $= 2$ km पूर्व।<br><br><b>Final Answer:</b> 2 km towards East (पूर्व की ओर 2 km)"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Number & Symbol Series",
+    "difficulty": "Easy",
+    "q_en": "Refer to the following series and answer the question given below. (All numbers are single-digit numbers only. Counting is to be done from left to right.)<br>(Left) 1 6 5 5 8 8 9 9 5 6 8 6 6 7 4 6 5 7 4 1 5 (Right)<br>How many such even numbers are there, each of which is immediately preceded by an odd number and immediately followed by an even number?",
+    "q_hi": "निम्नलिखित श्रृंखला का संदर्भ लीजिए और नीचे दिए गए प्रश्न का उत्तर दीजिए। (सभी संख्याएँ केवल एकल-अंकीय संख्याएँ हैं। गिनती बाएँ से दाएँ की जानी है।)<br>(बाएँ) 1 6 5 5 8 8 9 9 5 6 8 6 6 7 4 6 5 7 4 1 5 (दाएँ)<br>ऐसी कितनी सम संख्याएँ हैं, जिनमें से प्रत्येक के ठीक पहले एक विषम संख्या है और ठीक बाद एक सम संख्या है?",
+    "op_en": [
+      "Three",
+      "One",
+      "Two",
+      "Four"
+    ],
+    "op_hi": [
+      "तीन",
+      "एक",
+      "दो",
+      "चार"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Required pattern: <b>Odd – Even – Even</b>.<br>Series: 1 6 5 <b>5 8 8</b> 9 9 <b>5 6 8</b> 6 6 <b>7 4 6</b> 5 7 4 1 5<br>Matching triplets:<br>1) $5 - 8 - 8$<br>2) $5 - 6 - 8$<br>3) $7 - 4 - 6$<br>Total such even numbers $= 3$.<br><br><b>Solution (HI):</b><br>वांछित पैटर्न: <b>विषम – सम – सम</b>।<br>श्रृंखला: 1 6 5 <b>5 8 8</b> 9 9 <b>5 6 8</b> 6 6 <b>7 4 6</b> 5 7 4 1 5<br>सही समूह:<br>1) $5 - 8 - 8$<br>2) $5 - 6 - 8$<br>3) $7 - 4 - 6$<br>ऐसी कुल $3$ सम संख्याएँ हैं।<br><br><b>Short Trick:</b><br>श्रृंखला में जहाँ भी दो लगातार सम संख्याएँ (Even-Even) दिखें, बस उनसे ठीक पहले वाला अंक विषम (Odd) चेक करें: (5-8-8), (5-6-8), (7-4-6) $\\Rightarrow$ कुल <b>तीन</b>।<br><br><b>Final Answer:</b> Three (तीन)"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Number Operations",
+    "difficulty": "Easy",
+    "q_en": "If 2 is added to each odd digit and 1 is subtracted from each even digit in the number 4376521, then how many digits will appear more than once in the new number thus formed?",
+    "q_hi": "यदि संख्या 4376521 के प्रत्येक विषम अंक में 2 जोड़ा जाए और प्रत्येक सम अंक में से 1 घटाया जाए, तो इस प्रकार बनी नई संख्या में कितने अंक एक से अधिक बार आएँगे?",
+    "op_en": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "op_hi": [
+      "1",
+      "2",
+      "3",
+      "0"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Rule: Odd digit $+ 2$, Even digit $- 1$.<br>Original number: $4, 3, 7, 6, 5, 2, 1$<br>New digits:<br>$4 - 1 = 3$<br>$3 + 2 = 5$<br>$7 + 2 = 9$<br>$6 - 1 = 5$<br>$5 + 2 = 7$<br>$2 - 1 = 1$<br>$1 + 2 = 3$<br>New number: <b>3595713</b>.<br>Digits appearing more than once: $3$ (twice) and $5$ (twice).<br>Total such digits $= 2$.<br><br><b>Solution (HI):</b><br>नियम: विषम अंक $+ 2$, सम अंक $- 1$।<br>मूल संख्या: $4, 3, 7, 6, 5, 2, 1$<br>नए अंक:<br>$4 - 1 = 3$<br>$3 + 2 = 5$<br>$7 + 2 = 9$<br>$6 - 1 = 5$<br>$5 + 2 = 7$<br>$2 - 1 = 1$<br>$1 + 2 = 3$<br>नई संख्या: <b>3595713</b>।<br>एक से अधिक बार आने वाले अंक: $3$ ($2$ बार) और $5$ ($2$ बार)।<br>अतः कुल $2$ अंक एक से अधिक बार आए हैं।<br><br><b>Short Trick:</b><br>सीधे ऊपर-नीचे लिखें:<br>4 3 7 6 5 2 1<br><b>3</b> <b>5</b> 9 <b>5</b> 7 1 <b>3</b> $\\Rightarrow$ दो अंक ($3$ और $5$) दोहराए गए हैं।<br><br><b>Final Answer:</b> $2$"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Syllogism",
+    "difficulty": "Easy",
+    "q_en": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.<br><br><b>Statements:</b><br>All lakes are coats.<br>All ships are lakes.<br><br><b>Conclusion (I):</b> Some coats are ships.<br><b>Conclusion (II):</b> All ships are coats.",
+    "q_hi": "दिए गए कथनों और निष्कर्षों को ध्यानपूर्वक पढ़िए। यह मानते हुए कि कथनों में दी गई जानकारी सत्य है, भले ही वह सामान्यतः ज्ञात तथ्यों से भिन्न प्रतीत होती हो, निर्णय कीजिए कि दिए गए निष्कर्षों में से कौन-से निष्कर्ष कथनों का तार्किक रूप से अनुसरण करते हैं।<br><br><b>कथन:</b><br>सभी झीलें, कोट हैं।<br>सभी जहाज़, झीलें हैं।<br><br><b>निष्कर्ष (I):</b> कुछ कोट, जहाज़ हैं।<br><b>निष्कर्ष (II):</b> सभी जहाज़, कोट हैं।",
+    "op_en": [
+      "Both conclusions (I) and (II) follow.",
+      "Neither conclusion (I) nor (II) follows.",
+      "Only conclusion (I) follows.",
+      "Only conclusion (II) follows."
+    ],
+    "op_hi": [
+      "निष्कर्ष (I) और (II) दोनों अनुसरण करते हैं।",
+      "न तो निष्कर्ष (I) और न ही (II) अनुसरण करता है।",
+      "केवल निष्कर्ष (I) अनुसरण करता है।",
+      "केवल निष्कर्ष (II) अनुसरण करता है।"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>From the statements:<br>All ships are lakes, and all lakes are coats.<br>Combining them: <b>Ships $\\subset$ Lakes $\\subset$ Coats</b>.<br>Conclusion (I): Some coats are ships $\\Rightarrow$ True (since all ships are inside coats).<br>Conclusion (II): All ships are coats $\\Rightarrow$ True.<br>Thus, both conclusions (I) and (II) follow.<br><br><b>Solution (HI):</b><br>कथनों के अनुसार:<br>सभी जहाज़ झीलें हैं, और सभी झीलें कोट हैं।<br>अर्थात वेन आरेख का क्रम: <b>जहाज़ $\\subset$ झीलें $\\subset$ कोट</b>।<br>निष्कर्ष (I): कुछ कोट, जहाज़ हैं $\\Rightarrow$ सही (बाहर से अंदर की ओर 'कुछ' हमेशा सही होता है)।<br>निष्कर्ष (II): सभी जहाज़, कोट हैं $\\Rightarrow$ सही (अंदर से बाहर की ओर 'सभी' सही होता है)।<br>अतः निष्कर्ष (I) और (II) दोनों अनुसरण करते हैं।<br><br><b>Short Trick:</b><br>अंदर से बाहर (जहाज़ $\\Rightarrow$ कोट) = <b>सभी (All) सही</b>;<br>बाहर से अंदर (कोट $\\Rightarrow$ जहाज़) = <b>कुछ (Some) सही</b>।<br><br><b>Final Answer:</b> Both conclusions (I) and (II) follow. (निष्कर्ष (I) और (II) दोनों अनुसरण करते हैं।)"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Number Analogy",
+    "difficulty": "Easy",
+    "q_en": "Two sets of numbers are given below. In each set of numbers, certain mathematical operation(s) on the first number result(s) in the second number. Similarly, certain mathematical operation(s) on the second number result(s) in the third number and so on. Which of the given options follows the same set of operations as in the given sets?<br><br>(<b>Note:</b> Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)<br><br>19 - 20 - 22 - 44; 3 - 4 - 6 - 12",
+    "q_hi": "नीचे संख्याओं के दो समुच्चय दिए गए हैं। संख्याओं के प्रत्येक समुच्चय में, पहली संख्या पर निश्चित गणितीय संक्रियाएँ करके दूसरी संख्या प्राप्त की जाती है। इसी प्रकार, दूसरी संख्या पर निश्चित गणितीय संक्रियाएँ करके तीसरी संख्या प्राप्त की जाती है, और इसी प्रकार आगे की भी संख्याएँ प्राप्त की जाती हैं। दिए गए विकल्पों में से कौन-सा विकल्प, उन्हीं संक्रियाओं का अनुसरण करता है जो दिए गए समुच्चयों में किया गया है?<br><br>(<b>नोट:</b> दो/तीन अंकों की संख्या को संक्रियाओं के लिए उनके घटक अंकों में नहीं तोड़ा जा सकता है। उदाहरण के लिए, यदि 37 के बाद 10 आता है, तो संक्रिया 3+7 नहीं हो सकती है क्योंकि दो अंकों की संख्या को अलग-अलग अंकों में नहीं तोड़ा जा सकता है।)<br><br>19 - 20 - 22 - 44; 3 - 4 - 6 - 12",
+    "op_en": [
+      "1 - 2 - 4 - 6",
+      "6 - 7 - 9 - 18",
+      "17 - 18 - 20 - 22",
+      "3 - 4 - 5 - 10"
+    ],
+    "op_hi": [
+      "1 - 2 - 4 - 6",
+      "6 - 7 - 9 - 18",
+      "17 - 18 - 20 - 22",
+      "3 - 4 - 5 - 10"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Identify the pattern in the given sets:<br>Set 1: $19 + 1 = 20$, $20 + 2 = 22$, $22 \\times 2 = 44$<br>Set 2: $3 + 1 = 4$, $4 + 2 = 6$, $6 \\times 2 = 12$<br>Pattern is: <b>$+ 1$, $+ 2$, $\\times 2$</b>.<br>Check Option 2 (6 - 7 - 9 - 18):<br>$6 + 1 = 7$<br>$7 + 2 = 9$<br>$9 \\times 2 = 18$<br>It follows the exact same pattern.<br><br><b>Solution (HI):</b><br>दिए गए समुच्चयों का पैटर्न:<br>समुच्चय 1: $19 + 1 = 20$, $20 + 2 = 22$, $22 \\times 2 = 44$<br>समुच्चय 2: $3 + 1 = 4$, $4 + 2 = 6$, $6 \\times 2 = 12$<br>पैटर्न: <b>$+ 1$, $+ 2$, $\\times 2$</b>।<br>विकल्प 2 (6 - 7 - 9 - 18) की जाँच:<br>$6 + 1 = 7$<br>$7 + 2 = 9$<br>$9 \\times 2 = 18$<br>यह विकल्प बिल्कुल समान पैटर्न का पालन करता है।<br><br><b>Short Trick:</b><br>अंतिम दो संख्याओं को देखें ($\\times 2$): केवल विकल्प 2 ($9 \\times 2 = 18$) और विकल्प 4 ($5 \\times 2 = 10$) में दोगुना है; और $+2$ केवल विकल्प 2 ($7 + 2 = 9$) में है।<br><br><b>Final Answer:</b> 6 - 7 - 9 - 18"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Blood Relations",
+    "difficulty": "Medium",
+    "q_en": "In a certain code language,<br>A + B means 'A is the sister of B',<br>A – B means 'A is the brother of B',<br>A × B means 'A is the wife of B', and<br>A ÷ B means 'A is the father of B'.<br><br>If 'D – E × F ÷ G + H', then how is D related to H?",
+    "q_hi": "एक निश्चित कूट भाषा में,<br>A + B का अर्थ है कि 'A, B की बहन है',<br>A – B का अर्थ है कि 'A, B का भाई है',<br>A × B का अर्थ है कि 'A, B की पत्नी है' और<br>A ÷ B का अर्थ है कि 'A, B का पिता है'।<br><br>यदि 'D – E × F ÷ G + H' है, तो D का H से क्या संबंध है?",
+    "op_en": [
+      "Mother's brother",
+      "Father's brother",
+      "Father's father",
+      "Mother's father"
+    ],
+    "op_hi": [
+      "माता का भाई",
+      "पिता का भाई",
+      "पिता का पिता",
+      "माता का पिता"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Decode <b>D – E × F ÷ G + H</b> step by step:<br>1) D $-$ E $\\Rightarrow$ D is the brother of E.<br>2) E $\\times$ F $\\Rightarrow$ E is the wife of F.<br>3) F $\\div$ G $\\Rightarrow$ F is the father of G (so E is the mother of G).<br>4) G $+$ H $\\Rightarrow$ G is the sister of H (so E is also the mother of H).<br>Since D is the brother of H's mother E, D is H's <b>Mother's brother</b>.<br><br><b>Solution (HI):</b><br>समीकरण <b>D – E × F ÷ G + H</b> को हल करें:<br>1) D $-$ E $\\Rightarrow$ D, E का भाई है।<br>2) E $\\times$ F $\\Rightarrow$ E, F की पत्नी है।<br>3) F $\\div$ G $\\Rightarrow$ F, G का पिता है (अतः E, G की माता है)।<br>4) G $+$ H $\\Rightarrow$ G, H की बहन है (अतः E, H की भी माता है)।<br>चूँकि D, E का भाई है, इसलिए D, H की <b>माता का भाई</b> (मामा) है।<br><br><b>Short Trick:</b><br>दाएँ से बाएँ पढ़ें: H की बहन G $\\Rightarrow$ पिता F $\\Rightarrow$ पत्नी E (माता) $\\Rightarrow$ भाई D = <b>माता का भाई</b>।<br><br><b>Final Answer:</b> Mother's brother (माता का भाई)"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "q_en": "In a certain code language, 'MAKE' is coded as '7258' and 'FAKE' is coded as '5817'. What is the code for 'F' in the given code language?",
+    "q_hi": "एक निश्चित कूट भाषा में, 'MAKE' को '7258' के रूप में और 'FAKE' को '5817' के रूप में कूटबद्ध किया जाता है। दी गई कूट भाषा में 'F' के लिए कूट क्या है?",
+    "op_en": [
+      "7",
+      "1",
+      "8",
+      "2"
+    ],
+    "op_hi": [
+      "7",
+      "1",
+      "8",
+      "2"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Given codes:<br>MAKE $= 7258$<br>FAKE $= 5817$<br>Compare both words and their codes:<br>Common letters: A, K, E<br>Common digits: $7, 5, 8$<br>Remaining letter in FAKE is <b>F</b>, and the remaining digit is <b>$1$</b>.<br><br><b>Solution (HI):</b><br>दिए गए कूट:<br>MAKE $= 7258$<br>FAKE $= 5817$<br>दोनों की तुलना करने पर:<br>समान अक्षर: A, K, E<br>समान अंक: $7, 5, 8$<br>FAKE में बचा हुआ अक्षर <b>F</b> है और बचा हुआ अंक <b>$1$</b> है।<br><br><b>Short Trick:</b><br>कॉमन अंक ($7, 5, 8$) काट दें $\\Rightarrow$ M $= 2$, <b>F $= 1$</b>।<br><br><b>Final Answer:</b> $1$"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "q_en": "What should come in place of '?' in the given series?<br><br>206 164 129 101 80 ?",
+    "q_hi": "दी गई श्रृंखला में '?' के स्थान पर क्या आना चाहिए?<br><br>206 164 129 101 80 ?",
+    "op_en": [
+      "48",
+      "66",
+      "55",
+      "60"
+    ],
+    "op_hi": [
+      "48",
+      "66",
+      "55",
+      "60"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Find the difference between consecutive terms:<br>$206 - 164 = 42$<br>$164 - 129 = 35$<br>$129 - 101 = 28$<br>$101 - 80 = 21$<br>The differences are decreasing multiples of $7$ ($42, 35, 28, 21$).<br>Next difference $= 21 - 7 = 14$<br>Next term $= 80 - 14 = 66$<br><br><b>Solution (HI):</b><br>क्रमागत संख्याओं का अंतर निकालें:<br>$206 - 164 = 42$<br>$164 - 129 = 35$<br>$129 - 101 = 28$<br>$101 - 80 = 21$<br>यहाँ अंतर $7$ के घटते गुणज हैं ($42, 35, 28, 21$)।<br>अगला अंतर $= 21 - 7 = 14$<br>अगला पद $= 80 - 14 = 66$<br><br><b>Short Trick:</b><br>अंतर पैटर्न: $-42, -35, -28, -21, -14$<br>$80 - 14 = 66$।<br><br><b>Final Answer:</b> $66$"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Syllogism",
+    "difficulty": "Medium",
+    "q_en": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.<br><br><b>Statements:</b> All roses are lilies. Some lilies are tulips.<br><br><b>Conclusion (I):</b> Some roses are tulips.<br><b>Conclusion (II):</b> No tulip is a rose.",
+    "q_hi": "दिए गए कथनों और निष्कर्षों को ध्यानपूर्वक पढ़िए। यह मानते हुए कि कथनों में दी गई जानकारी सत्य है, भले ही यह सामान्य रूप से ज्ञात तथ्यों से भिन्न प्रतीत होती हो, तय कीजिए कि दिए गए निष्कर्षों में से कौन-से निष्कर्ष, कथनों का तार्किक रूप से अनुसरण करते हैं।<br><br><b>कथन:</b> सभी गुलाब, लिली हैं। कुछ लिली, ट्यूलिप हैं।<br><br><b>निष्कर्ष (I):</b> कुछ गुलाब, ट्यूलिप हैं।<br><b>निष्कर्ष (II):</b> कोई भी ट्यूलिप, गुलाब नहीं है।",
+    "op_en": [
+      "Neither conclusion (I) nor (II) follows",
+      "Both conclusions (I) and (II) follow",
+      "Only conclusion (II) follows",
+      "Only conclusion (I) follows"
+    ],
+    "op_hi": [
+      "न तो निष्कर्ष (I) और न ही (II) अनुसरण करता है",
+      "निष्कर्ष (I) और (II) दोनों अनुसरण करते हैं",
+      "केवल निष्कर्ष (II) अनुसरण करता है",
+      "केवल निष्कर्ष (I) अनुसरण करता है"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Statements: All roses are lilies, and some lilies are tulips.<br>There is no definite direct relationship established between 'Roses' and 'Tulips'.<br>Conclusion (I): Some roses are tulips $\\Rightarrow$ Not definite (False individually).<br>Conclusion (II): No tulip is a rose $\\Rightarrow$ Not definite (False individually).<br>Since the 'Either I or II' option is not provided among the choices, the correct choice is <b>Neither conclusion (I) nor (II) follows</b>.<br><br><b>Solution (HI):</b><br>कथन: सभी गुलाब लिली हैं, और कुछ लिली ट्यूलिप हैं।<br>यहाँ 'गुलाब' और 'ट्यूलिप' के बीच कोई निश्चित सीधा संबंध नहीं दिया गया है।<br>निष्कर्ष (I): कुछ गुलाब, ट्यूलिप हैं $\\Rightarrow$ निश्चित नहीं (असत्य)।<br>निष्कर्ष (II): कोई भी ट्यूलिप, गुलाब नहीं है $\\Rightarrow$ निश्चित नहीं (असत्य)।<br>चूँकि विकल्पों में 'या तो I या II' नहीं दिया गया है, इसलिए दिए गए विकल्पों के अनुसार <b>न तो निष्कर्ष (I) और न ही (II) अनुसरण करता है</b> सही उत्तर है।<br><br><b>Short Trick:</b><br>गुलाब और ट्यूलिप के बीच कोई सीधा संबंध नहीं है और 'Either/Or' विकल्प में नहीं है $\\Rightarrow$ <b>न तो I और न ही II</b>।<br><br><b>Final Answer:</b> Neither conclusion (I) nor (II) follows (न तो निष्कर्ष (I) और न ही (II) अनुसरण करता है)"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "q_en": "Select the number from among the given options that can replace the question mark (?) in the following series.<br><br>159 122 85 48 ? -26",
+    "q_hi": "दिए गए विकल्पों में से उस संख्या का चयन कीजिए जो निम्नलिखित श्रृंखला में प्रश्न-चिह्न (?) को प्रतिस्थापित कर सकती है।<br><br>159 122 85 48 ? -26",
+    "op_en": [
+      "11",
+      "9",
+      "17",
+      "15"
+    ],
+    "op_hi": [
+      "11",
+      "9",
+      "17",
+      "15"
+    ],
+    "ans": 1,
+    "solution": "<b>Solution (EN):</b><br>Check the difference between consecutive terms:<br>$159 - 122 = 37$<br>$122 - 85 = 37$<br>$85 - 48 = 37$<br>Each term decreases by $37$.<br>Missing term $= 48 - 37 = 11$<br>Verify with the last term:<br>$11 - 37 = -26$ (Matches).<br><br><b>Solution (HI):</b><br>क्रमागत संख्याओं का अंतर देखें:<br>$159 - 122 = 37$<br>$122 - 85 = 37$<br>$85 - 48 = 37$<br>प्रत्येक पद में से $37$ घटाया जा रहा है।<br>लुप्त संख्या $= 48 - 37 = 11$<br>जाँच: $11 - 37 = -26$ (सही)।<br><br><b>Short Trick:</b><br>समान अंतर ($-37$) की समांतर श्रेणी है: $48 - 37 = 11$।<br><br><b>Final Answer:</b> $11$"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Classification (Odd One Out)",
+    "difficulty": "Easy",
+    "q_en": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster does <b>not</b> belong to that group?<br>(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+    "q_hi": "अंग्रेजी वर्णमाला क्रम पर आधारित, निम्नलिखित चार अक्षर-समूहों में से तीन एक निश्चित तरीके से समान हैं और इस प्रकार वे एक ग्रुप बनाते हैं। कौन-सा अक्षर-समूह, उस ग्रुप से संबंधित <b>नहीं</b> है?<br>(नोट: असंगत अक्षर-समूह, व्यंजनों/स्वरों की संख्या या उनकी स्थिति पर आधारित नहीं है।)",
+    "op_en": [
+      "JLH",
+      "EHC",
+      "TVR",
+      "VXT"
+    ],
+    "op_hi": [
+      "JLH",
+      "EHC",
+      "TVR",
+      "VXT"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Check the positional value differences in each cluster:<br>1) JLH: J($10$) $+ 2 =$ L($12$) $- 4 =$ H($8$)<br>2) EHC: E($5$) $+ 3 =$ H($8$) $- 5 =$ C($3$)<br>3) TVR: T($20$) $+ 2 =$ V($22$) $- 4 =$ R($18$)<br>4) VXT: V($22$) $+ 2 =$ X($24$) $- 4 =$ T($20$)<br>All follow ($+2, -4$) except <b>EHC</b>, which follows ($+3, -5$).<br><br><b>Solution (HI):</b><br>प्रत्येक समूह के अक्षरों के स्थानीय मानों का अंतर देखें:<br>1) JLH: $10 + 2 = 12$, $12 - 4 = 8$<br>2) EHC: $5 + 3 = 8$, $8 - 5 = 3$<br>3) TVR: $20 + 2 = 22$, $22 - 4 = 18$<br>4) VXT: $22 + 2 = 24$, $24 - 4 = 20$<br><b>EHC</b> को छोड़कर बाकी सभी ($+2, -4$) नियम का पालन करते हैं।<br><br><b>Short Trick:</b><br>पहले दो अक्षरों का अंतर देखें: J-L ($+2$), T-V ($+2$), V-X ($+2$), लेकिन E-H ($+3$) $\\Rightarrow$ <b>EHC</b> असंगत है।<br><br><b>Final Answer:</b> EHC"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Classification (Odd One Out)",
+    "difficulty": "Easy",
+    "q_en": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster does <b>not</b> belong to that group?<br>(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+    "q_hi": "अंग्रेजी वर्णमाला क्रम पर आधारित, निम्नलिखित चार अक्षर-समूहों में से तीन एक निश्चित तरीके से समान हैं और इस प्रकार वे एक ग्रुप बनाते हैं। कौन-सा अक्षर-समूह, उस ग्रुप से संबंधित <b>नहीं</b> है?<br>(नोट: असंगत अक्षर-समूह, व्यंजनों/स्वरों की संख्या या उनकी स्थिति पर आधारित नहीं है।)",
+    "op_en": [
+      "EHD",
+      "JNI",
+      "NQM",
+      "DGC"
+    ],
+    "op_hi": [
+      "EHD",
+      "JNI",
+      "NQM",
+      "DGC"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Check the positional value pattern:<br>1) EHD: E($5$) $+ 3 =$ H($8$) $- 4 =$ D($4$)<br>2) JNI: J($10$) $+ 4 =$ N($14$) $- 5 =$ I($9$)<br>3) NQM: N($14$) $+ 3 =$ Q($17$) $- 4 =$ M($13$)<br>4) DGC: D($4$) $+ 3 =$ G($7$) $- 4 =$ C($3$)<br>Three follow ($+3, -4$), whereas <b>JNI</b> follows ($+4, -5$).<br><br><b>Solution (HI):</b><br>स्थानीय मानों का अंतर देखें:<br>1) EHD: $5 + 3 = 8$, $8 - 4 = 4$<br>2) JNI: $10 + 4 = 14$, $14 - 5 = 9$<br>3) NQM: $14 + 3 = 17$, $17 - 4 = 13$<br>4) DGC: $4 + 3 = 7$, $7 - 4 = 3$<br>अन्य तीनों ($+3, -4$) का पालन करते हैं, जबकि <b>JNI</b> में ($+4, -5$) है।<br><br><b>Short Trick:</b><br>पहले दो अक्षरों का अंतर: E-H ($+3$), N-Q ($+3$), D-G ($+3$), लेकिन J-N ($+4$) $\\Rightarrow$ <b>JNI</b> असंगत है।<br><br><b>Final Answer:</b> JNI"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Seating Arrangement",
+    "difficulty": "Medium",
+    "q_en": "G, H, I, J, R, S, and T are sitting around a circular table facing the centre. I sits to the immediate left of R. S sits to the immediate left of J. J sits second to the left of T. H sits third to the left of R. Who sits third to the right of G?",
+    "q_hi": "G, H, I, J, R, S और T, एक गोल मेज के परितः उसके केंद्र की ओर अभिमुख होकर बैठे हैं। I, R के ठीक बाईं ओर पड़ोस में बैठा है। S, J के ठीक बाईं ओर पड़ोस में बैठा है। J, T के बाईं ओर दूसरे स्थान पर बैठा है। H, R के बाईं ओर तीसरे स्थान पर बैठा है। G के दाईं ओर तीसरे स्थान पर कौन बैठा है?",
+    "op_en": [
+      "T",
+      "S",
+      "I",
+      "H"
+    ],
+    "op_hi": [
+      "T",
+      "S",
+      "I",
+      "H"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>All $7$ people face the centre (Left = Clockwise, Right = Anti-clockwise).<br>Number seats $1$ to $7$ clockwise:<br>1) Fix R at seat $1$.<br>2) I is immediate left of R $\\Rightarrow$ I $= 2$.<br>3) H is $3$rd to the left of R $\\Rightarrow$ H $= 4$.<br>4) J is $2$nd left of T, and S is immediate left of J $\\Rightarrow$ Pattern (T, _, J, S).<br>The only available fit is: T $= 3$, (H $= 4$), J $= 5$, S $= 6$.<br>5) Remaining seat $7$ is occupied by G.<br>Clockwise order: <b>R (1), I (2), T (3), H (4), J (5), S (6), G (7)</b>.<br>Third to the right (anti-clockwise) of G ($7$):<br>$1$st right $= 6$ (S), $2$nd right $= 5$ (J), $3$rd right $= 4$ (<b>H</b>).<br><br><b>Solution (HI):</b><br>सभी $7$ व्यक्ति केंद्र की ओर देख रहे हैं (बायाँ = दक्षिणावर्त/Clockwise, दायाँ = वामावर्त/Anti-clockwise)।<br>सीटों को दक्षिणावर्त $1$ से $7$ मानें:<br>1) R को सीट $1$ पर बैठाएँ।<br>2) I, R के ठीक बाएँ है $\\Rightarrow$ I $= 2$।<br>3) H, R के बाएँ तीसरे स्थान पर है $\\Rightarrow$ H $= 4$।<br>4) J, T के बाएँ दूसरे स्थान पर और S, J के ठीक बाएँ है $\\Rightarrow$ क्रम (T, _, J, S) केवल T $= 3$, J $= 5$, S $= 6$ पर ही बैठ सकता है।<br>5) बची हुई सीट $7$ पर G बैठेगा।<br>दक्षिणावर्त क्रम: <b>R(1) – I(2) – T(3) – H(4) – J(5) – S(6) – G(7)</b>।<br>G ($7$) के दाईं ओर (वामावर्त) तीसरा स्थान:<br>पहला $= $ S ($6$), दूसरा $= $ J ($5$), तीसरा $= $ <b>H ($4$)</b>।<br><br><b>Short Trick:</b><br>एक साथ जुड़े जोड़े बनाएँ: R–I–T–H–J–S–G (Clockwise)।<br>G से $3$ कदम पीछे (दाएँ) $= $ <b>H</b>।<br><br><b>Final Answer:</b> H"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Number Operations",
+    "difficulty": "Easy",
+    "q_en": "If 1 is subtracted from each odd digit and 1 is added to each even digit in the number 724257934257, what will be the sum of the third digit from the left and the second digit from the right in the new number thus formed?",
+    "q_hi": "यदि संख्या 724257934257 के प्रत्येक विषम अंक से 1 घटाया जाए और प्रत्येक सम अंक में 1 जोड़ा जाए, तो इस प्रकार बनी नई संख्या में बाएँ से तीसरे और दाएँ से दूसरे अंक का योगफल कितना होगा?",
+    "op_en": [
+      "10",
+      "7",
+      "8",
+      "9"
+    ],
+    "op_hi": [
+      "10",
+      "7",
+      "8",
+      "9"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Rule: Odd digit $- 1$, Even digit $+ 1$.<br>Original number: 7 2 <b>4</b> 2 5 7 9 3 4 2 <b>5</b> 7<br>Third digit from the left is $4$ (Even):<br>$4 + 1 = 5$<br>Second digit from the right is $5$ (Odd):<br>$5 - 1 = 4$<br>Required sum:<br>$5 + 4 = 9$<br><br><b>Solution (HI):</b><br>नियम: विषम अंक $- 1$, सम अंक $+ 1$।<br>मूल संख्या: 7 2 <b>4</b> 2 5 7 9 3 4 2 <b>5</b> 7<br>बाएँ से तीसरा अंक $= 4$ (सम):<br>$4 + 1 = 5$<br>दाएँ से दूसरा अंक $= 5$ (विषम):<br>$5 - 1 = 4$<br>अभीष्ट योगफल:<br>$5 + 4 = 9$<br><br><b>Short Trick:</b><br>पूरी संख्या न बदलें, केवल पूछे गए दो अंक बदलें:<br>बाएँ से 3रा ($4 + 1 = 5$) + दाएँ से 2रा ($5 - 1 = 4$) $= 9$।<br><br><b>Final Answer:</b> $9$"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Ranking and Order",
+    "difficulty": "Easy",
+    "q_en": "Varun ranks 25th from the top and 38th from the bottom in his class. How many total students are there in his class?",
+    "q_hi": "वरुण अपनी कक्षा में शीर्ष से 25वें और नीचे से 38वें स्थान पर है। उसकी कक्षा में कुल कितने विद्यार्थी हैं?",
+    "op_en": [
+      "64",
+      "62",
+      "61",
+      "63"
+    ],
+    "op_hi": [
+      "64",
+      "62",
+      "61",
+      "63"
+    ],
+    "ans": 2,
+    "solution": "<b>Solution (EN):</b><br>Formula for total students:<br>Total $= $ Top rank $+$ Bottom rank $- 1$<br>$= 25 + 38 - 1$<br>$= 63 - 1 = 62$<br><br><b>Solution (HI):</b><br>कुल विद्यार्थियों का सूत्र:<br>कुल विद्यार्थी $= $ शीर्ष से स्थान $+$ नीचे से स्थान $- 1$<br>$= 25 + 38 - 1$<br>$= 63 - 1 = 62$<br><br><b>Short Trick:</b><br>दोनों रैंक जोड़कर $1$ घटा दें:<br>$25 + 38 - 1 = 62$।<br><br><b>Final Answer:</b> $62$"
+  },
+  {
+    "section": "General Intelligence and Reasoning Ability",
+    "topic": "Number Analogy",
+    "difficulty": "Easy",
+    "q_en": "According to a certain logic, 9 is related to 63. Following the same logic, 11 is related to 77. Following the same logic, to which of the following is 15 related?<br>(Note: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding/deleting/multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+    "q_hi": "एक निश्चित तर्क के अनुसार, 9 का संबंध 63 से है। समान तर्क के अनुसार, 11 का संबंध 77 से है। समान तर्क के अनुसार, 15 का संबंध निम्नलिखित में से किससे है?<br>(नोट: संख्याओं को उनके घटक अंकों में तोड़े बिना संक्रियाएँ केवल पूर्ण संख्याओं पर की जानी चाहिए। उदाहरण के लिए, 13 लीजिए - 13 पर संक्रियाएँ जैसे 13 में जोड़ना/घटाना/गुणा करना आदि की जा सकती हैं। 13 को 1 और 3 में तोड़ना तथा फिर 1 और 3 पर गणितीय संक्रियाएँ करने की अनुमति नहीं है।)",
+    "op_en": [
+      "106",
+      "103",
+      "104",
+      "105"
+    ],
+    "op_hi": [
+      "106",
+      "103",
+      "104",
+      "105"
+    ],
+    "ans": 4,
+    "solution": "<b>Solution (EN):</b><br>Identify the relationship between the numbers:<br>$9 \\times 7 = 63$<br>$11 \\times 7 = 77$<br>Applying the same logic to $15$:<br>$15 \\times 7 = 105$<br><br><b>Solution (HI):</b><br>संख्याओं के बीच का संबंध देखें:<br>$9 \\times 7 = 63$<br>$11 \\times 7 = 77$<br>समान तर्क $15$ पर लागू करने पर:<br>$15 \\times 7 = 105$<br><br><b>Short Trick:</b><br>प्रत्येक संख्या को $7$ से गुणा किया गया है $\\Rightarrow 15 \\times 7 = 105$।<br><br><b>Final Answer:</b> $105$"
+  }
+]
