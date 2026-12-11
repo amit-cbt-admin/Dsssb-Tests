@@ -1,6 +1,6 @@
 {
-  "updatedAt": 1796882695824,
-  "totalStudents": 753,
+  "updatedAt": 1796950975155,
+  "totalStudents": 755,
   "totalSubmissions": 5000,
   "global": [
     {
@@ -355,188 +355,130 @@
     }
   ],
   "tests": {
-    "Assistant Superintendent English": {
-      "total": 16,
+    "Court Attendant Memory Based Full Mock 02 Held on 02_03_04 June 2026": {
+      "total": 8,
       "top": [
         {
-          "h": "u_1nngez7",
-          "n": "Rajan tiwari",
-          "s": 20,
-          "t": 351,
-          "a": 100
-        },
-        {
-          "h": "u_1digdl6",
-          "n": "Mohit",
-          "s": 18.75,
-          "t": 217,
+          "h": "u_16b9nps",
+          "n": "Abhishek",
+          "s": 83.25,
+          "t": 4991,
           "a": 0
         },
         {
-          "h": "u_kp3d58",
-          "n": "Neeraj Kumar Jain",
-          "s": 18.75,
-          "t": 339,
-          "a": 95
-        },
-        {
-          "h": "u_vld85t",
-          "n": "रवीन सहवाग",
-          "s": 18.75,
-          "t": 466,
+          "h": "u_f9awdv",
+          "n": "Moni singh",
+          "s": 78.5,
+          "t": 3869,
           "a": 0
         },
         {
-          "h": "u_1atxky8",
-          "n": "Nitin",
-          "s": 17.5,
-          "t": 230,
-          "a": 90
-        },
-        {
-          "h": "u_10csd9f",
-          "n": "amit",
-          "s": 17.5,
-          "t": 424,
+          "h": "u_13oziju",
+          "n": "Anjalu",
+          "s": 74.25,
+          "t": 4624,
           "a": 0
         },
-        {
-          "h": "u_9q7lp8",
-          "n": "Mohammad Arsalan",
-          "s": 16.5,
-          "t": 313,
-          "a": 0
-        },
-        {
-          "h": "u_dw3fj3",
-          "n": "Mohit",
-          "s": 16.5,
-          "t": 361,
-          "a": 90
-        },
-        {
-          "h": "u_1yjtv38",
-          "n": "Sajid",
-          "s": 16.25,
-          "t": 357,
-          "a": 0
-        },
-        {
-          "h": "u_1gdj5qg",
-          "n": "Akash",
-          "s": 15,
-          "t": 490,
-          "a": 0
-        },
-        {
-          "h": "u_vivy2m",
-          "n": "Amit yadav",
-          "s": 13.75,
-          "t": 275,
-          "a": 75
-        },
-        {
-          "h": "u_ncf254",
-          "n": "Kirti Singh",
-          "s": 11.5,
-          "t": 549,
-          "a": 0
-        },
-        {
-          "h": "u_1nj51o1",
-          "n": "Vishal Saxena",
-          "s": 9.25,
-          "t": 515,
-          "a": 0
-        },
-        {
-          "h": "u_1hmgmmc",
-          "n": "Amit Kumar",
-          "s": 7.75,
-          "t": 550,
-          "a": 0
-        },
-        {
-          "h": "u_1mn5pjl",
-          "n": "Muskan",
-          "s": 3.75,
-          "t": 661,
-          "a": 35
-        },
-        {
-          "h": "u_1bkpiu1",
-          "n": "Nishu",
-          "s": -2.25,
-          "t": 23,
-          "a": 11
-        }
-      ]
-    },
-    "Assistant Superintendent 01_general_awareness1": {
-      "total": 9,
-      "top": [
         {
           "h": "u_g4kqc",
           "n": "Vishal",
-          "s": 20,
-          "t": 68,
-          "a": 0
-        },
-        {
-          "h": "u_ncf254",
-          "n": "Kirti Singh",
-          "s": 12.5,
-          "t": 379,
-          "a": 0
-        },
-        {
-          "h": "u_1digdl6",
-          "n": "Mohit",
-          "s": 8.75,
-          "t": 463,
+          "s": 74,
+          "t": 3746,
           "a": 0
         },
         {
           "h": "u_1cqcfkj",
           "n": "Shivani",
+          "s": 67.5,
+          "t": 4835,
+          "a": 0
+        },
+        {
+          "h": "u_q9y4uj",
+          "n": "Aayush Sharma",
+          "s": 49.75,
+          "t": 4213,
+          "a": 0
+        },
+        {
+          "h": "u_1s7bsot",
+          "n": "Kapil",
+          "s": 48.25,
+          "t": 3811,
+          "a": 0
+        },
+        {
+          "h": "u_1tbrfkn",
+          "n": "Abhishek",
+          "s": 36.5,
+          "t": 934,
+          "a": 0
+        }
+      ]
+    },
+    "Court Attendant Full Mock 04_hindi1": {
+      "total": 3,
+      "top": [
+        {
+          "h": "u_y452xf",
+          "n": "Rekha",
+          "s": 10,
+          "t": 102,
+          "a": 0
+        },
+        {
+          "h": "u_13oziju",
+          "n": "Anjalu",
           "s": 8.75,
-          "t": 493,
-          "a": 55
-        },
-        {
-          "h": "u_1hmgmmc",
-          "n": "Amit Kumar",
-          "s": 8,
-          "t": 511,
+          "t": 122,
           "a": 0
         },
         {
-          "h": "u_1hb63g3",
-          "n": "Sakshi kaushik",
-          "s": 7.75,
-          "t": 178,
-          "a": 64
-        },
+          "h": "u_g4kqc",
+          "n": "Vishal",
+          "s": 8.75,
+          "t": 174,
+          "a": 0
+        }
+      ]
+    },
+    "Court Attendant Full Mock 01_arithmetic": {
+      "total": 5,
+      "top": [
         {
-          "h": "u_pw8p7z",
-          "n": "Praveen",
-          "s": 7.5,
-          "t": 500,
+          "h": "u_1y5jvh4",
+          "n": "Karan",
+          "s": 15,
+          "t": 429,
           "a": 0
         },
         {
-          "h": "u_1isr7io",
-          "n": "Akash bhadoria",
-          "s": 7.25,
-          "t": 255,
+          "h": "u_tht4wd",
+          "n": "Tarun Sharma",
+          "s": 15,
+          "t": 800,
           "a": 0
         },
         {
-          "h": "u_6j9l4o",
-          "n": "Sahil",
-          "s": 3.75,
-          "t": 470,
-          "a": 40
+          "h": "u_g4kqc",
+          "n": "Vishal",
+          "s": 15,
+          "t": 814,
+          "a": 0
+        },
+        {
+          "h": "u_13oziju",
+          "n": "Anjalu",
+          "s": 13,
+          "t": 900,
+          "a": 0
+        },
+        {
+          "h": "u_vivy2m",
+          "n": "Amit yadav",
+          "s": 11.25,
+          "t": 835,
+          "a": 80
         }
       ]
     },
@@ -696,276 +638,6 @@
           "s": -1.75,
           "t": 19,
           "a": 0
-        }
-      ]
-    },
-    "Assistant Section Officer": {
-      "total": 14,
-      "top": [
-        {
-          "h": "u_j1vq6x",
-          "n": "Nitin sharma",
-          "s": 149,
-          "t": 6389,
-          "a": 89
-        },
-        {
-          "h": "u_1yjtv38",
-          "n": "Sajid",
-          "s": 148.25,
-          "t": 6265,
-          "a": 0
-        },
-        {
-          "h": "u_ncf254",
-          "n": "Kirti singh",
-          "s": 131.5,
-          "t": 6220,
-          "a": 79
-        },
-        {
-          "h": "u_jhfpcn",
-          "n": "Aman",
-          "s": 129,
-          "t": 6906,
-          "a": 75
-        },
-        {
-          "h": "u_1407n9e",
-          "n": "neha",
-          "s": 125.5,
-          "t": 7200,
-          "a": 0
-        },
-        {
-          "h": "u_1b4mc9z",
-          "n": "Priya",
-          "s": 120.75,
-          "t": 6989,
-          "a": 84
-        },
-        {
-          "h": "u_1hb63g3",
-          "n": "Sakshi kaushik",
-          "s": 118,
-          "t": 5407,
-          "a": 80
-        },
-        {
-          "h": "u_fyug84",
-          "n": "Sagar Chaudhary",
-          "s": 114.25,
-          "t": 6074,
-          "a": 69
-        },
-        {
-          "h": "u_19489gn",
-          "n": "Vishal Kumar",
-          "s": 109.5,
-          "t": 5280,
-          "a": 73
-        },
-        {
-          "h": "u_s5kuvy",
-          "n": "Kapil Sharma",
-          "s": 104.75,
-          "t": 6224,
-          "a": 68
-        },
-        {
-          "h": "u_14dt1w5",
-          "n": "Neeraj kumar mishra",
-          "s": 96.25,
-          "t": 2650,
-          "a": 84
-        },
-        {
-          "h": "u_rw8zf5",
-          "n": "Deepak",
-          "s": 92.5,
-          "t": 6867,
-          "a": 0
-        },
-        {
-          "h": "u_1y5jvh4",
-          "n": "Karan",
-          "s": 88,
-          "t": 6605,
-          "a": 63
-        },
-        {
-          "h": "u_1mn5pjl",
-          "n": "Muskan",
-          "s": 68.75,
-          "t": 6483,
-          "a": 48
-        }
-      ]
-    },
-    "Court Attendant Full Mock 01": {
-      "total": 5,
-      "top": [
-        {
-          "h": "u_f9awdv",
-          "n": "Moni",
-          "s": 89.75,
-          "t": 2081,
-          "a": 0
-        },
-        {
-          "h": "u_13oziju",
-          "n": "Anjalu",
-          "s": 87.5,
-          "t": 3701,
-          "a": 0
-        },
-        {
-          "h": "u_1i82xq5",
-          "n": "Chetan",
-          "s": 52.5,
-          "t": 4753,
-          "a": 0
-        },
-        {
-          "h": "u_1wdh071",
-          "n": "dxd evil",
-          "s": 0,
-          "t": 15,
-          "a": 0
-        },
-        {
-          "h": "u_1ld2dz9",
-          "n": "DEEPAK",
-          "s": 0,
-          "t": 19,
-          "a": 0
-        }
-      ]
-    },
-    "Court Attendant Memory Based Full Mock 02 Held on 02_03_04 June 2026": {
-      "total": 8,
-      "top": [
-        {
-          "h": "u_16b9nps",
-          "n": "Abhishek",
-          "s": 83.25,
-          "t": 4991,
-          "a": 0
-        },
-        {
-          "h": "u_f9awdv",
-          "n": "Moni singh",
-          "s": 78.5,
-          "t": 3869,
-          "a": 0
-        },
-        {
-          "h": "u_13oziju",
-          "n": "Anjalu",
-          "s": 74.25,
-          "t": 4624,
-          "a": 0
-        },
-        {
-          "h": "u_g4kqc",
-          "n": "Vishal",
-          "s": 74,
-          "t": 3746,
-          "a": 0
-        },
-        {
-          "h": "u_1cqcfkj",
-          "n": "Shivani",
-          "s": 67.5,
-          "t": 4835,
-          "a": 0
-        },
-        {
-          "h": "u_q9y4uj",
-          "n": "Aayush Sharma",
-          "s": 49.75,
-          "t": 4213,
-          "a": 0
-        },
-        {
-          "h": "u_1s7bsot",
-          "n": "Kapil",
-          "s": 48.25,
-          "t": 3811,
-          "a": 0
-        },
-        {
-          "h": "u_1tbrfkn",
-          "n": "Abhishek",
-          "s": 36.5,
-          "t": 934,
-          "a": 0
-        }
-      ]
-    },
-    "Court Attendant Full Mock 04_hindi1": {
-      "total": 3,
-      "top": [
-        {
-          "h": "u_y452xf",
-          "n": "Rekha",
-          "s": 10,
-          "t": 102,
-          "a": 0
-        },
-        {
-          "h": "u_13oziju",
-          "n": "Anjalu",
-          "s": 8.75,
-          "t": 122,
-          "a": 0
-        },
-        {
-          "h": "u_g4kqc",
-          "n": "Vishal",
-          "s": 8.75,
-          "t": 174,
-          "a": 0
-        }
-      ]
-    },
-    "Court Attendant Full Mock 01_arithmetic": {
-      "total": 5,
-      "top": [
-        {
-          "h": "u_1y5jvh4",
-          "n": "Karan",
-          "s": 15,
-          "t": 429,
-          "a": 0
-        },
-        {
-          "h": "u_tht4wd",
-          "n": "Tarun Sharma",
-          "s": 15,
-          "t": 800,
-          "a": 0
-        },
-        {
-          "h": "u_g4kqc",
-          "n": "Vishal",
-          "s": 15,
-          "t": 814,
-          "a": 0
-        },
-        {
-          "h": "u_13oziju",
-          "n": "Anjalu",
-          "s": 13,
-          "t": 900,
-          "a": 0
-        },
-        {
-          "h": "u_vivy2m",
-          "n": "Amit yadav",
-          "s": 11.25,
-          "t": 835,
-          "a": 80
         }
       ]
     },
@@ -2254,7 +1926,7 @@
       ]
     },
     "DSSSB MTS HINDI PYQ 02 HELD ON 25 FEB 2026 1st Shift": {
-      "total": 40,
+      "total": 41,
       "top": [
         {
           "h": "u_o0uunb",
@@ -5360,6 +5032,67 @@
         }
       ]
     },
+    "Assistant Superintendent 01_general_awareness1": {
+      "total": 8,
+      "top": [
+        {
+          "h": "u_g4kqc",
+          "n": "Vishal",
+          "s": 20,
+          "t": 68,
+          "a": 0
+        },
+        {
+          "h": "u_ncf254",
+          "n": "Kirti Singh",
+          "s": 12.5,
+          "t": 379,
+          "a": 0
+        },
+        {
+          "h": "u_1digdl6",
+          "n": "Mohit",
+          "s": 8.75,
+          "t": 463,
+          "a": 0
+        },
+        {
+          "h": "u_1cqcfkj",
+          "n": "Shivani",
+          "s": 8.75,
+          "t": 493,
+          "a": 55
+        },
+        {
+          "h": "u_1hb63g3",
+          "n": "Sakshi kaushik",
+          "s": 7.75,
+          "t": 178,
+          "a": 64
+        },
+        {
+          "h": "u_pw8p7z",
+          "n": "Praveen",
+          "s": 7.5,
+          "t": 500,
+          "a": 0
+        },
+        {
+          "h": "u_1isr7io",
+          "n": "Akash bhadoria",
+          "s": 7.25,
+          "t": 255,
+          "a": 0
+        },
+        {
+          "h": "u_6j9l4o",
+          "n": "Sahil",
+          "s": 3.75,
+          "t": 470,
+          "a": 40
+        }
+      ]
+    },
     "Assistant Superintendent 02_general_awareness": {
       "total": 2,
       "top": [
@@ -5583,6 +5316,116 @@
           "s": -2,
           "t": 268,
           "a": 0
+        }
+      ]
+    },
+    "Assistant Superintendent English": {
+      "total": 15,
+      "top": [
+        {
+          "h": "u_1nngez7",
+          "n": "Rajan tiwari",
+          "s": 20,
+          "t": 351,
+          "a": 100
+        },
+        {
+          "h": "u_1digdl6",
+          "n": "Mohit",
+          "s": 18.75,
+          "t": 217,
+          "a": 0
+        },
+        {
+          "h": "u_kp3d58",
+          "n": "Neeraj Kumar Jain",
+          "s": 18.75,
+          "t": 339,
+          "a": 95
+        },
+        {
+          "h": "u_vld85t",
+          "n": "रवीन सहवाग",
+          "s": 18.75,
+          "t": 466,
+          "a": 0
+        },
+        {
+          "h": "u_1atxky8",
+          "n": "Nitin",
+          "s": 17.5,
+          "t": 230,
+          "a": 90
+        },
+        {
+          "h": "u_10csd9f",
+          "n": "amit",
+          "s": 17.5,
+          "t": 424,
+          "a": 0
+        },
+        {
+          "h": "u_9q7lp8",
+          "n": "Mohammad Arsalan",
+          "s": 16.5,
+          "t": 313,
+          "a": 0
+        },
+        {
+          "h": "u_dw3fj3",
+          "n": "Mohit",
+          "s": 16.5,
+          "t": 361,
+          "a": 90
+        },
+        {
+          "h": "u_1yjtv38",
+          "n": "Sajid",
+          "s": 16.25,
+          "t": 357,
+          "a": 0
+        },
+        {
+          "h": "u_1gdj5qg",
+          "n": "Akash",
+          "s": 15,
+          "t": 490,
+          "a": 0
+        },
+        {
+          "h": "u_vivy2m",
+          "n": "Amit yadav",
+          "s": 13.75,
+          "t": 275,
+          "a": 75
+        },
+        {
+          "h": "u_ncf254",
+          "n": "Kirti Singh",
+          "s": 11.5,
+          "t": 549,
+          "a": 0
+        },
+        {
+          "h": "u_1nj51o1",
+          "n": "Vishal Saxena",
+          "s": 9.25,
+          "t": 515,
+          "a": 0
+        },
+        {
+          "h": "u_1mn5pjl",
+          "n": "Muskan",
+          "s": 3.75,
+          "t": 661,
+          "a": 35
+        },
+        {
+          "h": "u_1bkpiu1",
+          "n": "Nishu",
+          "s": -2.25,
+          "t": 23,
+          "a": 11
         }
       ]
     },
@@ -9613,6 +9456,39 @@
         }
       ]
     },
+    "Court Attendant Full Mock 01": {
+      "total": 4,
+      "top": [
+        {
+          "h": "u_f9awdv",
+          "n": "Moni",
+          "s": 89.75,
+          "t": 2081,
+          "a": 0
+        },
+        {
+          "h": "u_13oziju",
+          "n": "Anjalu",
+          "s": 87.5,
+          "t": 3701,
+          "a": 0
+        },
+        {
+          "h": "u_1i82xq5",
+          "n": "Chetan",
+          "s": 52.5,
+          "t": 4753,
+          "a": 0
+        },
+        {
+          "h": "u_1wdh071",
+          "n": "dxd evil",
+          "s": 0,
+          "t": 15,
+          "a": 0
+        }
+      ]
+    },
     "Assistant Section Officer_test_of_hindi_language_and_comprehension": {
       "total": 17,
       "top": [
@@ -9926,6 +9802,102 @@
           "s": 12.5,
           "t": 572,
           "a": 0
+        }
+      ]
+    },
+    "Assistant Section Officer": {
+      "total": 13,
+      "top": [
+        {
+          "h": "u_j1vq6x",
+          "n": "Nitin sharma",
+          "s": 149,
+          "t": 6389,
+          "a": 89
+        },
+        {
+          "h": "u_1yjtv38",
+          "n": "Sajid",
+          "s": 148.25,
+          "t": 6265,
+          "a": 0
+        },
+        {
+          "h": "u_ncf254",
+          "n": "Kirti singh",
+          "s": 131.5,
+          "t": 6220,
+          "a": 79
+        },
+        {
+          "h": "u_jhfpcn",
+          "n": "Aman",
+          "s": 129,
+          "t": 6906,
+          "a": 75
+        },
+        {
+          "h": "u_1407n9e",
+          "n": "neha",
+          "s": 125.5,
+          "t": 7200,
+          "a": 0
+        },
+        {
+          "h": "u_1b4mc9z",
+          "n": "Priya",
+          "s": 120.75,
+          "t": 6989,
+          "a": 84
+        },
+        {
+          "h": "u_1hb63g3",
+          "n": "Sakshi kaushik",
+          "s": 118,
+          "t": 5407,
+          "a": 80
+        },
+        {
+          "h": "u_fyug84",
+          "n": "Sagar Chaudhary",
+          "s": 114.25,
+          "t": 6074,
+          "a": 69
+        },
+        {
+          "h": "u_19489gn",
+          "n": "Vishal Kumar",
+          "s": 109.5,
+          "t": 5280,
+          "a": 73
+        },
+        {
+          "h": "u_s5kuvy",
+          "n": "Kapil Sharma",
+          "s": 104.75,
+          "t": 6224,
+          "a": 68
+        },
+        {
+          "h": "u_14dt1w5",
+          "n": "Neeraj kumar mishra",
+          "s": 96.25,
+          "t": 2650,
+          "a": 84
+        },
+        {
+          "h": "u_1y5jvh4",
+          "n": "Karan",
+          "s": 88,
+          "t": 6605,
+          "a": 63
+        },
+        {
+          "h": "u_1mn5pjl",
+          "n": "Muskan",
+          "s": 68.75,
+          "t": 6483,
+          "a": 48
         }
       ]
     },
@@ -17885,7 +17857,7 @@
       ]
     },
     "DSSSB MTS Official Paper 29_07_2026_3rd Shift": {
-      "total": 8,
+      "total": 9,
       "top": [
         {
           "h": "u_13o7tnh",
@@ -17928,6 +17900,13 @@
           "s": 3.5,
           "t": 286,
           "a": 46
+        },
+        {
+          "h": "u_1v6hacb",
+          "n": "Khushi malik",
+          "s": 2.5,
+          "t": 389,
+          "a": 30
         },
         {
           "h": "u_1az4y32",
@@ -18740,7 +18719,7 @@
       ]
     },
     "DSSSB Domestic Science Teacher – 4 November 2026, Shift 1 (9:00 AM–11:00 AM)_english_language_and_comprehension": {
-      "total": 1,
+      "total": 2,
       "top": [
         {
           "h": "u_fm0akq",
@@ -18748,11 +18727,18 @@
           "s": 10,
           "t": 302,
           "a": 60
+        },
+        {
+          "h": "u_ewrf2k",
+          "n": "Aarti.",
+          "s": 2.25,
+          "t": 687,
+          "a": 36
         }
       ]
     },
     "DSSSB Domestic Science Teacher – 4 November 2026, Shift 1 (9:00 AM–11:00 AM)_general_awareness": {
-      "total": 3,
+      "total": 4,
       "top": [
         {
           "h": "u_fm0akq",
@@ -18760,6 +18746,13 @@
           "s": 6.5,
           "t": 128,
           "a": 47
+        },
+        {
+          "h": "u_ewrf2k",
+          "n": "Aarti.",
+          "s": 2.25,
+          "t": 307,
+          "a": 36
         },
         {
           "h": "u_1vvs0ca",
@@ -18829,6 +18822,30 @@
           "s": 1.25,
           "t": 12,
           "a": 30
+        }
+      ]
+    },
+    "Assistant Section Officer Tier II Part A 101_23 Held on 21 July 2026_english_language_and_comprehension": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_1bkpiu1",
+          "n": "Nishmit",
+          "s": 2.75,
+          "t": 129,
+          "a": 32
+        }
+      ]
+    },
+    "DSSSB Domestic Science Teacher – 4 November 2026, Shift 1 (9:00 AM–11:00 AM)_hindi_language_and_comprehension": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_ewrf2k",
+          "n": "Aarti.",
+          "s": 10.75,
+          "t": 458,
+          "a": 71
         }
       ]
     }
