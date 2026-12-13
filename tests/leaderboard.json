@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797126424660,
+  "updatedAt": 1797175695862,
   "totalStudents": 757,
   "totalSubmissions": 5000,
   "global": [
@@ -355,46 +355,6 @@
     }
   ],
   "tests": {
-    "Court Attendant Full Mock 01_arithmetic": {
-      "total": 5,
-      "top": [
-        {
-          "h": "u_1y5jvh4",
-          "n": "Karan",
-          "s": 15,
-          "t": 429,
-          "a": 0
-        },
-        {
-          "h": "u_tht4wd",
-          "n": "Tarun Sharma",
-          "s": 15,
-          "t": 800,
-          "a": 0
-        },
-        {
-          "h": "u_g4kqc",
-          "n": "Vishal",
-          "s": 15,
-          "t": 814,
-          "a": 0
-        },
-        {
-          "h": "u_13oziju",
-          "n": "Anjalu",
-          "s": 13,
-          "t": 900,
-          "a": 0
-        },
-        {
-          "h": "u_vivy2m",
-          "n": "Amit yadav",
-          "s": 11.25,
-          "t": 835,
-          "a": 80
-        }
-      ]
-    },
     "Assistant Superintendent 01_hindi_language_and_comprehension1": {
       "total": 22,
       "top": [
@@ -645,6 +605,46 @@
           "s": 0,
           "t": 14,
           "a": 0
+        }
+      ]
+    },
+    "Court Attendant Full Mock 01_arithmetic": {
+      "total": 5,
+      "top": [
+        {
+          "h": "u_1y5jvh4",
+          "n": "Karan",
+          "s": 15,
+          "t": 429,
+          "a": 0
+        },
+        {
+          "h": "u_tht4wd",
+          "n": "Tarun Sharma",
+          "s": 15,
+          "t": 800,
+          "a": 0
+        },
+        {
+          "h": "u_g4kqc",
+          "n": "Vishal",
+          "s": 15,
+          "t": 814,
+          "a": 0
+        },
+        {
+          "h": "u_13oziju",
+          "n": "Anjalu",
+          "s": 13,
+          "t": 900,
+          "a": 0
+        },
+        {
+          "h": "u_vivy2m",
+          "n": "Amit yadav",
+          "s": 11.25,
+          "t": 835,
+          "a": 80
         }
       ]
     },
@@ -16865,7 +16865,7 @@
       ]
     },
     "Assistant Superintendent Official Paper 07_07_2026_ 1st_Shift": {
-      "total": 30,
+      "total": 31,
       "top": [
         {
           "h": "u_wpkbj2",
@@ -17015,6 +17015,13 @@
           "a": 69
         },
         {
+          "h": "u_s5kuvy",
+          "n": "Kapil Sharma",
+          "s": 98,
+          "t": 7200,
+          "a": 67
+        },
+        {
           "h": "u_1purrq9",
           "n": "HARIOM",
           "s": 76,
@@ -17034,13 +17041,6 @@
           "s": 53.5,
           "t": 3075,
           "a": 85
-        },
-        {
-          "h": "u_1isr7io",
-          "n": "AKASH",
-          "s": 51,
-          "t": 1691,
-          "a": 82
         }
       ]
     },
