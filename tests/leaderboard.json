@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1797509906254,
+  "updatedAt": 1797688160321,
   "totalStudents": 759,
   "totalSubmissions": 5000,
   "global": [
@@ -355,46 +355,6 @@
     }
   ],
   "tests": {
-    "Court Attendant Full Mock 01_arithmetic": {
-      "total": 5,
-      "top": [
-        {
-          "h": "u_1y5jvh4",
-          "n": "Karan",
-          "s": 15,
-          "t": 429,
-          "a": 0
-        },
-        {
-          "h": "u_tht4wd",
-          "n": "Tarun Sharma",
-          "s": 15,
-          "t": 800,
-          "a": 0
-        },
-        {
-          "h": "u_g4kqc",
-          "n": "Vishal",
-          "s": 15,
-          "t": 814,
-          "a": 0
-        },
-        {
-          "h": "u_13oziju",
-          "n": "Anjalu",
-          "s": 13,
-          "t": 900,
-          "a": 0
-        },
-        {
-          "h": "u_vivy2m",
-          "n": "Amit yadav",
-          "s": 11.25,
-          "t": 835,
-          "a": 80
-        }
-      ]
-    },
     "Court Attendant Full Mock 01_arithmetic1": {
       "total": 6,
       "top": [
@@ -2971,6 +2931,39 @@
           "s": 2.5,
           "t": 23,
           "a": 30
+        }
+      ]
+    },
+    "Court Attendant Full Mock 01_arithmetic": {
+      "total": 4,
+      "top": [
+        {
+          "h": "u_tht4wd",
+          "n": "Tarun Sharma",
+          "s": 15,
+          "t": 800,
+          "a": 0
+        },
+        {
+          "h": "u_g4kqc",
+          "n": "Vishal",
+          "s": 15,
+          "t": 814,
+          "a": 0
+        },
+        {
+          "h": "u_13oziju",
+          "n": "Anjalu",
+          "s": 13,
+          "t": 900,
+          "a": 0
+        },
+        {
+          "h": "u_vivy2m",
+          "n": "Amit yadav",
+          "s": 11.25,
+          "t": 835,
+          "a": 80
         }
       ]
     },
@@ -18856,6 +18849,18 @@
           "s": 1.5,
           "t": 327,
           "a": 26
+        }
+      ]
+    },
+    "custom_mock_1797685951659": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_1mkc3vg",
+          "n": "Sagar",
+          "s": 12.5,
+          "t": 355,
+          "a": 70
         }
       ]
     }
