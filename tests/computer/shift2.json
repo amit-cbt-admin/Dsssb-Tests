@@ -1,0 +1,1785 @@
+{
+  "id": "shift2",
+  "label": "Shift 2 (01/10/25 • 1 PM)",
+  "badge": "S2",
+  "title": "Shift 2 — Combined Post",
+  "subtitle": "01/10/2025 (1:00 PM – 3:00 PM) • Theory + Practical + Practice",
+  "questions": [
+    {
+      "num": 26,
+      "topic": "Windows OS",
+      "difficulty": "Easy",
+      "q_en": "Which of the following is the quickest way to adjust the date and time settings in a Windows operating system?",
+      "q_hi": "Windows ऑपरेटिंग सिस्टम में दिनांक और समय की सेटिंग बदलने का सबसे तेज़ तरीका कौन-सा है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Right-click the clock on the taskbar and select 'Adjust date and time'",
+          "hi": "टास्कबार की घड़ी पर राइट-क्लिक करके 'Adjust date and time' चुनें"
+        },
+        {
+          "k": "B",
+          "en": "Press Ctrl + Alt + Delete and choose 'Date Settings'",
+          "hi": "Ctrl + Alt + Delete दबाकर 'Date Settings' चुनें"
+        },
+        {
+          "k": "C",
+          "en": "Open Notepad and type the new date and time",
+          "hi": "Notepad खोलकर नई दिनांक और समय लिखें"
+        },
+        {
+          "k": "D",
+          "en": "Open File Explorer and search for 'Date and Time'",
+          "hi": "File Explorer खोलकर 'Date and Time' खोजें"
+        }
+      ],
+      "ans": "A",
+      "why_right": "Taskbar ke rightmost kone (<strong>System Tray / Notification Area</strong>) par maujood clock par right-click karke seedha <strong>'Adjust date and time'</strong> click karna sabse fast tarika hai — yeh Windows Settings ke <em>Time &amp; language → Date &amp; time</em> page ko ek click mein khol deta hai.",
+      "options_analysis": {
+        "A": "<strong>Sahi (Quickest):</strong> 1 right-click + 1 left-click mein Date &amp; Time settings khul jaati hain.",
+        "B": "<strong><code>Ctrl + Alt + Delete</code>:</strong> Security options screen kholta hai (Lock, Switch user, Sign out, Task Manager) — wahan 'Date Settings' option nahi hota.",
+        "C": "<strong>Notepad:</strong> Plain text editor hai; isme date/time type karne se system clock nahi badalti. (Haan, Notepad mein <code>F5</code> dabane par current time/date text mein insert zaroor hoti hai!)",
+        "D": "<strong>File Explorer:</strong> Files aur folders manage karne ke liye hota hai, system clock settings ke liye nahi."
+      },
+      "dsssb_angle": "<strong>Extra Shortcuts:</strong> Classic Date &amp; Time dialog kholne ka Run command: <code>Win + R</code> → <code>timedate.cpl</code> → Enter. Also yaad rakhein: Clock, Battery, Volume aur Wi-Fi icons jis kone mein rehte hain, use <strong>System Tray (Notification Area)</strong> kehte hain (Shift 8 Q.195 mein yahi pucha gaya tha!).",
+      "visual": null,
+      "tags": [
+        "Windows",
+        "Taskbar",
+        "System Tray",
+        "Date & Time"
+      ]
+    },
+    {
+      "num": 27,
+      "topic": "MS Excel",
+      "difficulty": "Moderate",
+      "q_en": "What happens if you are trying to save a macro enabled workbook (.xlsm) as a regular workbook (.xlsx)?",
+      "q_hi": "मैक्रो-सक्षम वर्कबुक (.xlsm) को सामान्य वर्कबुक (.xlsx) के रूप में सहेजने पर क्या होता है?",
+      "options": [
+        {
+          "k": "A",
+          "en": ".xlsx can be now saved as .xlsm with loss of functionality.",
+          "hi": "कार्यक्षमता खोने के साथ .xlsx को अब .xlsm के रूप में सहेजा जा सकता है।"
+        },
+        {
+          "k": "B",
+          "en": ".xlsm can be renamed as .xlsx now with all the macros data.",
+          "hi": "अब .xlsm का नाम सभी मैक्रो डेटा के साथ .xlsx किया जा सकता है।"
+        },
+        {
+          "k": "C",
+          "en": "Macros will not be saved in the new workbook file, which could result in loss of functionality.",
+          "hi": "नई वर्कबुक फ़ाइल में मैक्रो सहेजे नहीं जाएँगे, जिससे कार्यक्षमता का नुकसान हो सकता है।"
+        },
+        {
+          "k": "D",
+          "en": "Macro enabled workbook can be saved in the new workbook.",
+          "hi": "मैक्रो-सक्षम वर्कबुक को नई वर्कबुक में सहेजा जा सकता है।"
+        }
+      ],
+      "ans": "C",
+      "why_right": "Security reason ki wajah se Microsoft ne standard <strong><code>.xlsx</code></strong> format mein VBA macros store karna allowed nahi rakha hai. Jab aap <code>.xlsm</code> file ko <code>.xlsx</code> mein save karte hain, to Excel ek warning deta hai — continue karne par <strong>saare macros hata diye jaate hain</strong> aur unse jude automation buttons/functions kaam karna band kar dete hain.",
+      "options_analysis": {
+        "A": "Ulta likha hai — <code>.xlsx</code> ko <code>.xlsm</code> mein save karne par koi data ya functionality lost nahi hoti.",
+        "B": "Sirf extension rename karne se file corrupt ho sakti hai aur <code>.xlsx</code> mein macros save nahi ho sakte.",
+        "C": "<strong>Sahi:</strong> New <code>.xlsx</code> file mein macros save nahi hote, jisse automation functionality kho sakti hai.",
+        "D": "Adhura aur misleading statement — normal workbook macro code retain nahi karti."
+      },
+      "dsssb_angle": "<div class=\"mini-visual\"><div class=\"mini-visual-title\">MS Office Key Extensions Matrix (High-Yield)</div><div class=\"tbl-wrap\"><table><thead><tr><th>Extension</th><th>Kya Hota Hai?</th><th>Macros?</th></tr></thead><tbody><tr><td><code>.xlsx</code></td><td>Excel Default Workbook (2007+)</td><td>❌ Nahi</td></tr><tr><td><code>.xlsm</code></td><td>Excel Macro-Enabled Workbook</td><td>✅ Haan</td></tr><tr><td><code>.xls</code></td><td>Legacy Excel 97–2003 Workbook</td><td>✅ Haan</td></tr><tr><td><code>.xltx</code></td><td>Excel Template</td><td>❌ Nahi</td></tr><tr><td><code>.csv</code></td><td>Comma-Separated Values (plain text)</td><td>❌ Nahi (formulas bhi lost!)</td></tr><tr><td><code>.docm</code> / <code>.pptm</code></td><td>Word / PPT Macro-Enabled files</td><td>✅ Haan</td></tr></tbody></table></div></div>",
+      "visual": null,
+      "tags": [
+        "MS Excel",
+        "Macros",
+        ".xlsm",
+        ".xlsx",
+        "File Extensions"
+      ]
+    },
+    {
+      "num": 28,
+      "topic": "PowerPoint",
+      "difficulty": "Moderate",
+      "q_en": "In Microsoft PowerPoint, which option allows you to adjust the speed of slide transitions?",
+      "q_hi": "Microsoft PowerPoint में कौन-सा विकल्प स्लाइड ट्रांज़िशन की गति समायोजित करने देता है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "File Option",
+          "hi": "File विकल्प"
+        },
+        {
+          "k": "B",
+          "en": "Slide Transition pane",
+          "hi": "Slide Transition पैन"
+        },
+        {
+          "k": "C",
+          "en": "Slide Show tab",
+          "hi": "Slide Show टैब"
+        },
+        {
+          "k": "D",
+          "en": "Animations pane",
+          "hi": "Animations पैन"
+        }
+      ],
+      "ans": "B",
+      "why_right": "Is question ki official key ke mutabiq <strong>Slide Transition pane</strong> sahi hai — kyunki <em>ek slide se dusri slide</em> par jaane wale effect aur uski speed <strong>Slide Transition</strong> controls se manage hoti hai.",
+      "options_analysis": {
+        "A": "<strong>File menu/tab:</strong> New, Open, Save, Save As, Print, Export aur Options ke liye hota hai.",
+        "B": "<strong>Sahi (Official Key B):</strong> Legacy PowerPoint (2003/2007) mein speed/sound yahan ke Slide Transition pane mein milte the.",
+        "C": "<strong>Slide Show tab:</strong> Slideshow start karna, Rehearse Timings, Custom Slide Show aur Monitor setup ke liye hota hai.",
+        "D": "<strong>Animations pane:</strong> Slide ke <em>andar ke objects</em> (text, photo, shape) ki animation speed/order ke liye hota hai — slide-to-slide transition ke liye nahi!"
+      },
+      "dsssb_angle": "<strong>Modern PowerPoint Update (DASS Grade-II Trap!):</strong> PowerPoint 2016/2019/2021/365 mein slide transition ki speed badalne ke liye <strong><code>Transitions</code> tab → <code>Timing</code> group → <code>Duration</code> box</strong> use hota hai (yahi Shift 14 ke Q.426 mein directly pucha gaya hai!). Yaad rakhein: <strong>Duration jitna kam (e.g. 0.50 sec), transition utna FAST!</strong>",
+      "visual": null,
+      "tags": [
+        "PowerPoint",
+        "Transitions",
+        "Duration",
+        "Animation vs Transition"
+      ]
+    },
+    {
+      "num": 29,
+      "topic": "MS Word",
+      "difficulty": "Easy",
+      "q_en": "Which of the following is used to apply italics to text in MS Word?",
+      "q_hi": "MS Word में टेक्स्ट को इटैलिक करने के लिए निम्न में से किसका उपयोग किया जाता है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Alt + B",
+          "hi": "Alt + B"
+        },
+        {
+          "k": "B",
+          "en": "Alt + I",
+          "hi": "Alt + I"
+        },
+        {
+          "k": "C",
+          "en": "Ctrl + Alt + I",
+          "hi": "Ctrl + Alt + I"
+        },
+        {
+          "k": "D",
+          "en": "Ctrl + I",
+          "hi": "Ctrl + I"
+        }
+      ],
+      "ans": "D",
+      "why_right": "<strong><code>Ctrl + I</code></strong> selected text ko <em>Italic</em> (tircha) toggle karta hai — ek baar dabane par apply, dubara dabane par normal.",
+      "options_analysis": {
+        "A": "<code>Alt + B</code> koi standard italic/bold shortcut nahi hai (Bold ke liye <strong><code>Ctrl + B</code></strong> hota hai).",
+        "B": "<code>Alt + I</code> purane Office menus mein Insert menu key tip hota tha, italic nahi.",
+        "C": "<strong>Important Trap! <code>Ctrl + Alt + I</code>:</strong> MS Word mein <strong>Print Preview</strong> kholta hai (yahi Shift 5 ke Q.114 mein pucha gaya hai!).",
+        "D": "<strong>Sahi — <code>Ctrl + I</code>:</strong> Italic toggle shortcut."
+      },
+      "dsssb_angle": "<strong>Word Font Formatting Pack:</strong> <code>Ctrl + B</code> (Bold) | <code>Ctrl + I</code> (Italic) | <code>Ctrl + U</code> (Underline) | <code>Ctrl + Shift + D</code> (Double Underline) | <code>Ctrl + Shift + W</code> (Sirf Words Underline, spaces nahi) | <code>Ctrl + =</code> (Subscript H<sub>2</sub>O) | <code>Ctrl + Shift + +</code> (Superscript x<sup>2</sup>) | <code>Ctrl + D</code> (Font Dialog Box).",
+      "visual": null,
+      "tags": [
+        "MS Word",
+        "Shortcut",
+        "Italic",
+        "Ctrl+Alt+I"
+      ]
+    },
+    {
+      "num": 30,
+      "topic": "Fundamentals",
+      "difficulty": "Easy",
+      "q_en": "What does the abbreviation ASCII stand for?",
+      "q_hi": "ASCII का पूरा नाम क्या है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Advanced System Code for Integrated Information",
+          "hi": "एकीकृत सूचना के लिए उन्नत सिस्टम कोड (Advanced System Code for Integrated Information)"
+        },
+        {
+          "k": "B",
+          "en": "Automated System Code for Integrated Information",
+          "hi": "एकीकृत सूचना के लिए स्वचालित सिस्टम कोड (Automated System Code for Integrated Information)"
+        },
+        {
+          "k": "C",
+          "en": "American System Code for Information Interchange",
+          "hi": "सूचना के आदान-प्रदान के लिए अमेरिकी सिस्टम कोड (American System Code for Information Interchange)"
+        },
+        {
+          "k": "D",
+          "en": "American Standard Code for Information Interchange",
+          "hi": "सूचना के आदान-प्रदान के लिए अमेरिकी मानक कोड (American Standard Code for Information Interchange)"
+        }
+      ],
+      "ans": "D",
+      "why_right": "<strong>ASCII</strong> = <strong>American Standard Code for Information Interchange</strong>. Yeh ek standard character encoding system hai jo letters, digits aur symbols ko numeric values se represent karta hai taaki alag-alag computers text samajh sakein.",
+      "options_analysis": {
+        "A": "Galat — 'Advanced System Code' fake distractor hai.",
+        "B": "Galat — 'Automated System Code' fake distractor hai.",
+        "C": "<strong>Sabse bada trap!</strong> 'System' nahi, <strong>'Standard'</strong> hota hai!",
+        "D": "<strong>Sahi:</strong> American <strong>Standard</strong> Code for Information Interchange."
+      },
+      "dsssb_angle": "<strong>Exam Values (Bar-bar aate hain):</strong> Standard ASCII = <strong>7-bit</strong> (2<sup>7</sup> = <strong>128</strong> characters, codes 0–127) | Extended ASCII = <strong>8-bit</strong> (<strong>256</strong> characters). Key codes: <code>'A' = 65</code>, <code>'Z' = 90</code>, <code>'a' = 97</code>, <code>'z' = 122</code>, <code>'0' = 48</code>, <code>Space = 32</code>. Multilingual (Hindi/Emoji etc.) support ke liye <strong>Unicode (UTF-8/UTF-16)</strong> use hota hai — ASCII sirf English characters ke liye hai!",
+      "visual": null,
+      "tags": [
+        "ASCII",
+        "Full Form",
+        "Encoding",
+        "Unicode"
+      ]
+    },
+    {
+      "num": 31,
+      "topic": "MS Excel",
+      "difficulty": "Easy",
+      "q_en": "Which of the following features in MS-Excel allows you to quickly fill a series of numbers or dates across a range of cells?",
+      "q_hi": "MS Excel की कौन-सी सुविधा सेल की एक रेंज में संख्याओं या दिनांकों की श्रृंखला जल्दी भरने देती है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Data Validation",
+          "hi": "डेटा सत्यापन (Data Validation)"
+        },
+        {
+          "k": "B",
+          "en": "AutoFill",
+          "hi": "स्वतः भरना (AutoFill)"
+        },
+        {
+          "k": "C",
+          "en": "Flash Fill",
+          "hi": "फ़्लैश फ़िल (Flash Fill)"
+        },
+        {
+          "k": "D",
+          "en": "Conditional Formatting",
+          "hi": "सशर्त फ़ॉर्मेटिंग (Conditional Formatting)"
+        }
+      ],
+      "ans": "B",
+      "why_right": "<strong>AutoFill</strong> (Fill Handle — selected cell ke bottom-right corner ka chhota square) ko drag karke numbers ki series (1, 2, 3...), dates, months (Jan, Feb, Mar...), weekdays (Mon, Tue...) ya formulas tezi se fill kiye jaate hain.",
+      "options_analysis": {
+        "A": "<strong>Data Validation</strong> (<code>Data tab</code>): Cell mein kis tarah ka data enter ho sakta hai (e.g., dropdown list ya 1–100 ke beech number), uspar rule lagata hai.",
+        "B": "<strong>Sahi — AutoFill:</strong> Series of numbers/dates/months/formulas extend karta hai.",
+        "C": "<strong>Flash Fill (<code>Ctrl + E</code>):</strong> Adjacent column ke text ka <em>pattern</em> pehchankar automatically split/combine karta hai (e.g., 'Amit Kumar' se 'Amit' nikalna) — number/date series ke liye nahi!",
+        "D": "<strong>Conditional Formatting</strong> (<code>Home tab</code>): Conditions ke basis par cells ko highlight/color/data bars deta hai."
+      },
+      "dsssb_angle": "<strong>AutoFill vs Flash Fill Shortcut Trap:</strong> Number/date series = <strong>AutoFill</strong> (drag Fill Handle; notice Shift 6 Q.135 mein <em>'Jan'</em> drag karne wala question isi par hai!). Text pattern extract/merge = <strong>Flash Fill</strong> (shortcut: <strong><code>Ctrl + E</code></strong>, Excel 2013+ mein introduce hua). Note: Excel mein <code>Ctrl + E</code> Flash Fill hai, jabki Word mein <code>Ctrl + E</code> Center Align hai!",
+      "visual": null,
+      "tags": [
+        "MS Excel",
+        "AutoFill",
+        "Flash Fill",
+        "Fill Handle"
+      ]
+    },
+    {
+      "num": 32,
+      "topic": "Windows OS",
+      "difficulty": "Easy",
+      "q_en": "What should be done next when a new device driver has been installed?",
+      "q_hi": "नया डिवाइस ड्राइवर इंस्टॉल करने के बाद क्या करना चाहिए?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Unplug and replug the device to refresh the connection.",
+          "hi": "कनेक्शन रिफ्रेश करने के लिए डिवाइस निकालकर फिर लगाएँ।"
+        },
+        {
+          "k": "B",
+          "en": "Ignore any prompts to restart the computer.",
+          "hi": "कंप्यूटर रीस्टार्ट करने के संदेशों को अनदेखा करें।"
+        },
+        {
+          "k": "C",
+          "en": "Open the device and check its internal components.",
+          "hi": "डिवाइस खोलकर उसके आंतरिक घटक जाँचें।"
+        },
+        {
+          "k": "D",
+          "en": "Reboot the computer to allow the driver changes to take effect.",
+          "hi": "ड्राइवर के बदलाव लागू करने के लिए कंप्यूटर रीबूट करें।"
+        }
+      ],
+      "ans": "D",
+      "why_right": "Naya device driver install karne ke baad system ko <strong>Reboot (Restart)</strong> karna best practice hai, taaki OS updated driver files/kernel hooks ko properly load kar sake aur changes effect mein aa sakein.",
+      "options_analysis": {
+        "A": "Hot-plugging USB issues mein kaam aa sakta hai, par driver changes load karne ke liye standard step reboot hi hai.",
+        "B": "Restart prompts ko ignore karne se driver properly kaam nahi karega ya device detect nahi hoga.",
+        "C": "Hardware kholne se warranty void aur physical damage ka risk rehta hai — driver ek software hai.",
+        "D": "<strong>Sahi:</strong> Changes apply karne ke liye computer reboot karein."
+      },
+      "dsssb_angle": "<strong>Device Driver Definition (Q.366 link):</strong> Driver ek <strong>System Software</strong> hota hai jo Operating System aur Hardware (printer, GPU, sound card) ke beech translator ka kaam karta hai. Drivers check/update karne ka Windows tool: <strong>Device Manager</strong> (shortcut: <code>Win + X</code> → Device Manager, ya <code>Win + R</code> → <code>devmgmt.msc</code>).",
+      "visual": null,
+      "tags": [
+        "Windows",
+        "Device Driver",
+        "Reboot",
+        "Device Manager"
+      ]
+    },
+    {
+      "num": 33,
+      "topic": "MS Word",
+      "difficulty": "Easy",
+      "q_en": "In Microsoft Word, what is the main function of the Print Preview feature?",
+      "q_hi": "Microsoft Word में Print Preview सुविधा का मुख्य काम क्या है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "To check the appearance of a document before printing",
+          "hi": "प्रिंट करने से पहले डॉक्यूमेंट कैसा दिखेगा, यह देखना"
+        },
+        {
+          "k": "B",
+          "en": "To adjust page margins and orientation",
+          "hi": "पेज मार्जिन और ओरिएंटेशन समायोजित करना"
+        },
+        {
+          "k": "C",
+          "en": "To save a document as a PDF",
+          "hi": "डॉक्यूमेंट को PDF में सहेजना"
+        },
+        {
+          "k": "D",
+          "en": "To add headers and footers to a document",
+          "hi": "डॉक्यूमेंट में हेडर और फुटर जोड़ना"
+        }
+      ],
+      "ans": "A",
+      "why_right": "<strong>Print Preview</strong> aapko paper aur ink kharch karne se pehle exactly dikhata hai ki print hone ke baad page kaisa dikhega (layout, page breaks, margins, cut-off tables etc.).",
+      "options_analysis": {
+        "A": "<strong>Sahi:</strong> Print nikalne se pehle document ki visual appearance check karna.",
+        "B": "Margins/Orientation primarily <strong>Layout tab → Page Setup</strong> se badle jaate hain (haan Print screen mein quick dropdown hota hai, par main function preview dikhana hai).",
+        "C": "PDF mein save karna <strong>Save As / Export</strong> ka kaam hai.",
+        "D": "Headers aur Footers <strong>Insert tab → Header &amp; Footer group</strong> se judte hain."
+      },
+      "dsssb_angle": "MS Word mein Print Preview ke <strong>3 shortcuts</strong> yaad rakhein: <strong><code>Ctrl + Alt + I</code></strong>, <strong><code>Ctrl + F2</code></strong>, aur modern Word mein <strong><code>Ctrl + P</code></strong> (seedha Print settings + Live Preview side-by-side kholta hai!). Also notice Shift 7 (Q.169) aur Shift 9 (Q.228) mein yahi sawal <em>web browser Print Preview</em> ke liye repeat hua hai.",
+      "visual": null,
+      "tags": [
+        "MS Word",
+        "Print Preview",
+        "Ctrl+P",
+        "Ctrl+F2"
+      ]
+    },
+    {
+      "num": 34,
+      "topic": "Email & Setup",
+      "difficulty": "Moderate",
+      "q_en": "Which of the following statements about the 'Reply-to' field in an email is correct?",
+      "q_hi": "ईमेल में ‘Reply-to’ फ़ील्ड के बारे में कौन-सा कथन सही है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "It determines the recipient's address when the sender requests a read receipt.",
+          "hi": "प्रेषक द्वारा पढ़े जाने की पुष्टि माँगे जाने पर यह प्राप्तकर्ता का पता निर्धारित करता है।"
+        },
+        {
+          "k": "B",
+          "en": "It ensures the email is delivered only to recipients listed in the 'To' field.",
+          "hi": "यह सुनिश्चित करता है कि ईमेल केवल ‘To’ में सूचीबद्ध प्राप्तकर्ताओं को पहुँचे।"
+        },
+        {
+          "k": "C",
+          "en": "It specifies the email address where bounced messages should be delivered.",
+          "hi": "यह वह ईमेल पता बताता है जिस पर वापस लौटे संदेश भेजे जाएँ।"
+        },
+        {
+          "k": "D",
+          "en": "It overrides the 'From' address and directs replies to a different specified address.",
+          "hi": "यह ‘From’ पते के बजाय उत्तरों को किसी अलग निर्दिष्ट पते पर भेजता है।"
+        }
+      ],
+      "ans": "D",
+      "why_right": "<strong><code>Reply-To</code></strong> header sender dwara set kiya jata hai taaki jab recipient <em>Reply</em> click kare, to jawab <code>From</code> address ke bajaye us <strong>specific dusre email address</strong> par jaye. Example: Koi company <code>news@company.com</code> (From) se mail bhejti hai, par replies <code>support@company.com</code> (Reply-To) par receive karna chahti hai.",
+      "options_analysis": {
+        "A": "Galat — read receipt notifications ke liye <code>Disposition-Notification-To</code> header hota hai.",
+        "B": "Galat — CC aur BCC recipients ko bhi delivery hoti hai.",
+        "C": "<strong>Important Trap!</strong> Bounced (undelivered) emails jis address par lautte hain, use <strong><code>Return-Path</code> (Bounce Address)</strong> kehte hain — Reply-To nahi!",
+        "D": "<strong>Sahi:</strong> Replies ko <code>From</code> se divert karke kisi specified address par bhejta hai."
+      },
+      "dsssb_angle": "<div class=\"mini-visual\"><div class=\"mini-visual-title\">Email Headers Cheat-Table (Advanced DASS Level)</div><div class=\"tbl-wrap\"><table><thead><tr><th>Header</th><th>Exact Kaam</th></tr></thead><tbody><tr><td><code>From</code></td><td>Sender ka dikhne wala address</td></tr><tr><td><code>Reply-To</code></td><td>Reply kis alag address par jayega (overrides From)</td></tr><tr><td><code>Return-Path</code></td><td>Bounced / fail hue emails kahan lautenge</td></tr><tr><td><code>To / CC / BCC</code></td><td>Primary / Visible Copy / Hidden Copy recipients</td></tr><tr><td><code>Subject</code></td><td>Email ka short topic/title line</td></tr></tbody></table></div></div>",
+      "visual": null,
+      "tags": [
+        "Email",
+        "Reply-To",
+        "Headers",
+        "Return-Path"
+      ]
+    },
+    {
+      "num": 35,
+      "topic": "Fundamentals",
+      "difficulty": "Moderate",
+      "q_en": "Which register directly interacts with the ALU during instruction execution?",
+      "q_hi": "निर्देश के निष्पादन के दौरान कौन-सा रजिस्टर सीधे ALU से संपर्क करता है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Instruction Register (IR)",
+          "hi": "निर्देश रजिस्टर (IR)"
+        },
+        {
+          "k": "B",
+          "en": "Program Counter (PC)",
+          "hi": "प्रोग्राम काउंटर (PC)"
+        },
+        {
+          "k": "C",
+          "en": "Accumulator",
+          "hi": "अक्यूम्युलेटर"
+        },
+        {
+          "k": "D",
+          "en": "Memory Address Register (MAR)",
+          "hi": "मेमोरी एड्रेस रजिस्टर (MAR)"
+        }
+      ],
+      "ans": "C",
+      "why_right": "<strong>Accumulator (AC)</strong> CPU ka main arithmetic/logic working register hai jo <strong>ALU (Arithmetic Logic Unit)</strong> se directly connected hota hai. ALU jo calculations karta hai, uske intermediate operands aur final result yahi temporary hold karta hai.",
+      "options_analysis": {
+        "A": "<strong>IR (Instruction Register):</strong> Currently decode/execute ho rahe instruction ko rakhta hai — Control Unit (CU) ke saath kaam karta hai.",
+        "B": "<strong>PC (Program Counter):</strong> <em>Agle (next)</em> fetch hone wale instruction ka memory address store karta hai.",
+        "C": "<strong>Sahi — Accumulator (AC):</strong> Directly ALU se interact karke calculation data/results rakhta hai.",
+        "D": "<strong>MAR (Memory Address Register):</strong> RAM ke us exact address ko hold karta hai jahan se data read ya write hona hai."
+      },
+      "dsssb_angle": "<div class=\"mini-visual\"><div class=\"mini-visual-title\">CPU Registers — 1-Line Exam Gold</div><div class=\"tbl-wrap\"><table><thead><tr><th>Register</th><th>Short</th><th>1-Line Yaad Rakhne Ka Trick</th></tr></thead><tbody><tr><td><strong>Accumulator</strong></td><td>AC</td><td><strong>ALU</strong> ka working desk (intermediate &amp; final results)</td></tr><tr><td><strong>Program Counter</strong></td><td>PC</td><td><strong>Next</strong> instruction ka address</td></tr><tr><td><strong>Instruction Register</strong></td><td>IR</td><td><strong>Current</strong> instruction (fetch ho chuka)</td></tr><tr><td><strong>Memory Address Reg.</strong></td><td>MAR</td><td>RAM ka <strong>Address</strong></td></tr><tr><td><strong>Memory Data / Buffer Reg.</strong></td><td>MDR/MBR</td><td>RAM se aata/jaata actual <strong>Data</strong></td></tr></tbody></table></div></div>",
+      "visual": null,
+      "tags": [
+        "CPU",
+        "Registers",
+        "ALU",
+        "Accumulator"
+      ]
+    },
+    {
+      "num": 36,
+      "topic": "MS Excel",
+      "difficulty": "Moderate",
+      "q_en": "What is the result of the following function in MS-Excel 2019? =SUM(A, 1, 2, 3)",
+      "q_hi": "MS Excel 2019 में निम्न फ़ंक्शन का परिणाम क्या है? =SUM(A, 1, 2, 3)",
+      "options": [
+        {
+          "k": "A",
+          "en": "#NAME?",
+          "hi": "#NAME?"
+        },
+        {
+          "k": "B",
+          "en": "16",
+          "hi": "16"
+        },
+        {
+          "k": "C",
+          "en": "8",
+          "hi": "8"
+        },
+        {
+          "k": "D",
+          "en": "#VALUE!",
+          "hi": "#VALUE!"
+        }
+      ],
+      "ans": "A",
+      "why_right": "Formula <code>=SUM(A, 1, 2, 3)</code> mein <strong><code>A</code></strong> bina quotes aur bina row number ke likha hai (na yeh valid cell reference hai jaise <code>A1</code>, na koi defined Named Range). Jab Excel kisi text/identifier/function name ko pehchan nahi paata, to <strong><code>#NAME?</code></strong> error return karta hai!",
+      "options_analysis": {
+        "A": "<strong>Sahi — <code>#NAME?</code>:</strong> Unrecognized identifier <code>A</code> (ya wrong formula spelling jaise <code>=SUUM(1,2)</code>).",
+        "B": "Galat — numeric sum sirf <code>1+2+3 = 6</code> hota agar text ignore hota, 16 nahi.",
+        "C": "Galat — <code>A</code> koi number value nahi hai.",
+        "D": "<strong>Sabse tricky distractor — <code>#VALUE!</code>:</strong> Yeh tab aata hai jab wrong data type ka direct operation ho (jaise <code>=\"hello\" + 5</code> ya <code>=SUM(\"text\", 1, 2)</code> quotes ke saath literal invalid text)."
+      },
+      "dsssb_angle": "<div class=\"mini-visual\"><div class=\"mini-visual-title\">MS Excel Top 6 Errors (Pakka Question!)</div><div class=\"tbl-wrap\"><table><thead><tr><th>Error</th><th>Kab Aata Hai?</th><th>Example</th></tr></thead><tbody><tr><td><code>#NAME?</code></td><td>Galat function naam ya undefined text/name</td><td><code>=SUM(A,1,2,3)</code></td></tr><tr><td><code>#VALUE!</code></td><td>Wrong data type math mein</td><td><code>=\"abc\"+2</code></td></tr><tr><td><code>#DIV/0!</code></td><td>Zero ya blank cell se divide</td><td><code>=10/0</code></td></tr><tr><td><code>#REF!</code></td><td>Refer ki gayi cell/row delete ho jana</td><td>Deleted cell formula</td></tr><tr><td><code>#N/A</code></td><td>Lookup value table mein nahi mili</td><td><code>VLOOKUP</code> fail</td></tr><tr><td><code>###</code></td><td><strong>Formula error nahi!</strong> Column patla (narrow) hai</td><td>Column double-click kar wide karein</td></tr></tbody></table></div></div>",
+      "visual": null,
+      "tags": [
+        "MS Excel",
+        "Formula Error",
+        "#NAME?",
+        "#VALUE!"
+      ]
+    },
+    {
+      "num": 37,
+      "topic": "Email & Setup",
+      "difficulty": "Easy",
+      "q_en": "Which of the following is a required setting when configuring an email client for sending and receiving emails?",
+      "q_hi": "ईमेल भेजने और प्राप्त करने के लिए ईमेल क्लाइंट कॉन्फ़िगर करते समय कौन-सी सेटिंग आवश्यक है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Username and password for the email account",
+          "hi": "ईमेल खाते का यूज़रनेम और पासवर्ड"
+        },
+        {
+          "k": "B",
+          "en": "The URL of the email client's website",
+          "hi": "ईमेल क्लाइंट की वेबसाइट का URL"
+        },
+        {
+          "k": "C",
+          "en": "Server IP address of the recipient's email server",
+          "hi": "प्राप्तकर्ता के ईमेल सर्वर का IP पता"
+        },
+        {
+          "k": "D",
+          "en": "The domain name of the recipient's email address",
+          "hi": "प्राप्तकर्ता के ईमेल पते का डोमेन नाम"
+        }
+      ],
+      "ans": "A",
+      "why_right": "Kisi desktop email client (Outlook / Thunderbird) ko configure karte waqt sabse zaroori cheez <strong>aapke apne email account ke credentials</strong> (username/email aur password — ya modern <strong>OAuth</strong> login) plus incoming/outgoing server settings (IMAP/POP3 aur SMTP) hoti hain.",
+      "options_analysis": {
+        "A": "<strong>Sahi:</strong> Authentication ke bina server aapko email read ya send karne ki permission nahi deta.",
+        "B": "Email client software ki website URL se account setup nahi hota.",
+        "C": "Aapko kisi recipient ke server IP ki zaroorat nahi hoti — DNS/MX records yeh automatically sambhalte hain.",
+        "D": "Har recipient ka domain alag hota hai; client setup mein sirf aapke mail server ka config dalta hai."
+      },
+      "dsssb_angle": "<strong>Related Shifts Link:</strong> Shift 6 (Q.129) ke mutabiq Gmail ko third-party email clients ke saath use karne ke liye <strong>OAuth</strong> support zaroori hai, aur Shift 8 (Q.187) ke mutabiq encryption ke liye <strong>SSL</strong> purana protocol hai aur <strong>TLS</strong> uska zyada secure replacement hai!",
+      "visual": null,
+      "tags": [
+        "Email Client",
+        "Authentication",
+        "OAuth",
+        "SMTP"
+      ]
+    },
+    {
+      "num": 38,
+      "topic": "Windows OS",
+      "difficulty": "Moderate",
+      "q_en": "_______ utility includes several tabs such as General, Boot, Services, Startup & tools each offering different functions for managing the system's startup behaviour.",
+      "q_hi": "_______ यूटिलिटी में General, Boot, Services, Startup और Tools जैसे कई टैब होते हैं, जो सिस्टम के स्टार्टअप व्यवहार को प्रबंधित करने के लिए अलग-अलग सुविधाएँ देते हैं।",
+      "options": [
+        {
+          "k": "A",
+          "en": "Control panel",
+          "hi": "कंट्रोल पैनल"
+        },
+        {
+          "k": "B",
+          "en": "Task Manager",
+          "hi": "टास्क मैनेजर"
+        },
+        {
+          "k": "C",
+          "en": "Event Viewer",
+          "hi": "इवेंट व्यूअर"
+        },
+        {
+          "k": "D",
+          "en": "System Configuration",
+          "hi": "सिस्टम कॉन्फ़िगरेशन"
+        }
+      ],
+      "ans": "D",
+      "why_right": "<strong>System Configuration</strong> (Run command: <strong><code>msconfig</code></strong>) ek built-in Windows troubleshooting utility hai jisme exact ye 5 tabs hote hain: <strong>General, Boot, Services, Startup, Tools</strong>. Isse Safe Boot, selective startup aur background services troubleshoot ki jaati hain.",
+      "options_analysis": {
+        "A": "<strong>Control Panel (<code>control</code>):</strong> Display, Network, Programs, Sound, Power aur Devices ki settings manage karta hai.",
+        "B": "<strong>Task Manager (<code>Ctrl + Shift + Esc</code>):</strong> Iske 7 tabs Processes, Performance, App history, Startup, Users, Details, Services hain — <em>General, Boot, Tools</em> isme nahi hote!",
+        "C": "<strong>Event Viewer (<code>eventvwr.msc</code>):</strong> Windows system, application aur security error logs dekhne ke kaam aata hai.",
+        "D": "<strong>Sahi — System Configuration (<code>msconfig</code>):</strong> General, Boot, Services, Startup &amp; Tools."
+      },
+      "dsssb_angle": "<div class=\"mini-visual\"><div class=\"mini-visual-title\">Task Manager vs System Configuration (msconfig)</div><div class=\"tbl-wrap\"><table><thead><tr><th>Utility</th><th>Run Command</th><th>Exact Tabs</th></tr></thead><tbody><tr><td><strong>System Configuration</strong></td><td><code>msconfig</code></td><td>General • <strong>Boot</strong> • Services • Startup • <strong>Tools</strong></td></tr><tr><td><strong>Task Manager</strong></td><td><code>taskmgr</code></td><td>Processes • Performance • App history • Startup • Users • Details • Services</td></tr></tbody></table></div></div><em>Note: Windows 10/11 mein <code>msconfig</code> ke Startup tab par 'Open Task Manager' ka link milta hai!</em>",
+      "visual": null,
+      "tags": [
+        "Windows",
+        "msconfig",
+        "System Configuration",
+        "Startup"
+      ]
+    },
+    {
+      "num": 39,
+      "topic": "Fundamentals",
+      "difficulty": "Easy",
+      "q_en": "Which of the following best describes the difference between system software and application software?",
+      "q_hi": "सिस्टम सॉफ़्टवेयर और एप्लिकेशन सॉफ़्टवेयर के बीच अंतर का सबसे सही वर्णन कौन-सा है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "System software is always free, while application software is always paid.",
+          "hi": "सिस्टम सॉफ़्टवेयर हमेशा मुफ़्त होता है और एप्लिकेशन सॉफ़्टवेयर हमेशा सशुल्क होता है।"
+        },
+        {
+          "k": "B",
+          "en": "System software is designed for specific tasks, while application software manages hardware resources.",
+          "hi": "सिस्टम सॉफ़्टवेयर विशेष कार्यों के लिए बना होता है, जबकि एप्लिकेशन सॉफ़्टवेयर हार्डवेयर संसाधनों का प्रबंधन करता है।"
+        },
+        {
+          "k": "C",
+          "en": "Application software operates without system software, but system software needs application software to function.",
+          "hi": "एप्लिकेशन सॉफ़्टवेयर सिस्टम सॉफ़्टवेयर के बिना चलता है, लेकिन सिस्टम सॉफ़्टवेयर को चलने के लिए एप्लिकेशन सॉफ़्टवेयर की ज़रूरत होती है।"
+        },
+        {
+          "k": "D",
+          "en": "System software runs the computer system, while application software is used to perform user-specific tasks.",
+          "hi": "सिस्टम सॉफ़्टवेयर कंप्यूटर सिस्टम चलाता है, जबकि एप्लिकेशन सॉफ़्टवेयर का उपयोग यूज़र के विशेष कार्यों के लिए किया जाता है।"
+        }
+      ],
+      "ans": "D",
+      "why_right": "<strong>System software</strong> (OS, Drivers, BIOS, Compilers) computer ko boot/run karta hai aur hardware resources sambhalta hai. <strong>Application software</strong> (Word, Excel, Chrome, Photoshop) uske upar chal kar user ke specific tasks poore karta hai.",
+      "options_analysis": {
+        "A": "Galat — Windows OS (system software) paid hai, jabki LibreOffice/VLC/Chrome (application software) free hain!",
+        "B": "Bilkul ulta likha hai — definitions interchange kar di gayi hain.",
+        "C": "Bilkul ulta likha hai — Application software OS ke bina <em>nahi</em> chal sakta, par OS bina kisi extra user app ke chal sakta hai.",
+        "D": "<strong>Sahi:</strong> Core textbook definition."
+      },
+      "dsssb_angle": "<strong>Repeat Check:</strong> Shift 1 mein Q.11 &amp; Q.13 aur Shift 2 mein Q.39 — lagbhag har shift mein 1–2 sawal System vs Application Software par pakke aate hain! Free mein 100% marks wale questions.",
+      "visual": "software_layers",
+      "tags": [
+        "System Software",
+        "Application Software",
+        "Fundamentals"
+      ]
+    },
+    {
+      "num": 40,
+      "topic": "Internet & Social",
+      "difficulty": "Easy",
+      "q_en": "Which of the following is an example of real-time communication over the Internet?",
+      "q_hi": "इंटरनेट पर रियल-टाइम संचार का उदाहरण कौन-सा है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Downloading a file from a website",
+          "hi": "वेबसाइट से फ़ाइल डाउनलोड करना"
+        },
+        {
+          "k": "B",
+          "en": "Posting a comment on a blog",
+          "hi": "ब्लॉग पर टिप्पणी पोस्ट करना"
+        },
+        {
+          "k": "C",
+          "en": "Participating in a video call",
+          "hi": "वीडियो कॉल में भाग लेना"
+        },
+        {
+          "k": "D",
+          "en": "Sending an email",
+          "hi": "ईमेल भेजना"
+        }
+      ],
+      "ans": "C",
+      "why_right": "<strong>Real-time (Synchronous) communication</strong> mein dono users ek hi waqt live interact karte hain — jaise <strong>Video Call</strong> (Zoom/Meet/WhatsApp call), Voice Call, ya Live Chat Room.",
+      "options_analysis": {
+        "A": "File download server-to-client transfer hai, two-way real-time conversation nahi.",
+        "B": "Blog comment <strong>asynchronous</strong> (delayed) hai — dusra person ghanto/dino baad padhta hai.",
+        "C": "<strong>Sahi — Video Call:</strong> Instant, live two-way audio-video communication.",
+        "D": "<strong>Classic Trap! Email</strong> store-and-forward / <strong>asynchronous</strong> communication hai — real-time <em>nahi</em>! (Yahi Shift 11 Q.304 mein pucha gaya hai.)"
+      },
+      "dsssb_angle": "<strong>Synchronous (Real-Time)</strong> = Video call, VoIP, Live Chat/Chat Room, Instant Messaging | <strong>Asynchronous (Delayed)</strong> = Email, Blog comment, Forum post, SMS unread backlog, Recorded video.",
+      "visual": null,
+      "tags": [
+        "Internet",
+        "Real-Time",
+        "Synchronous",
+        "Email"
+      ]
+    },
+    {
+      "num": 41,
+      "topic": "Fundamentals",
+      "difficulty": "Easy",
+      "q_en": "Which of the following best describes 'automation' in terms of computers?",
+      "q_hi": "कंप्यूटर के संदर्भ में ‘स्वचालन’ का सबसे सही वर्णन कौन-सा है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "A computer can think independently to perform operations",
+          "hi": "कंप्यूटर काम करने के लिए स्वतंत्र रूप से सोच सकता है।"
+        },
+        {
+          "k": "B",
+          "en": "A computer can perform tasks with minimal human intervention",
+          "hi": "कंप्यूटर न्यूनतम मानवीय हस्तक्षेप के साथ काम कर सकता है।"
+        },
+        {
+          "k": "C",
+          "en": "A computer can take decisions of its own",
+          "hi": "कंप्यूटर अपने निर्णय स्वयं ले सकता है।"
+        },
+        {
+          "k": "D",
+          "en": "A computer always requires human intervention for all operations",
+          "hi": "कंप्यूटर के सभी कामों में हमेशा मानवीय हस्तक्षेप चाहिए।"
+        }
+      ],
+      "ans": "B",
+      "why_right": "<strong>Automation (Swachalan)</strong> ka matlab hai ek baar program/instructions set kar dene ke baad computer repetitive ya scheduled kaam <strong>minimal human intervention</strong> ke saath apne-aap kar sakta hai (jaise automated backups, billing batches, macros).",
+      "options_analysis": {
+        "A": "Galat — traditional computer apni marzi se independently nahi soch sakta (Zero IQ!).",
+        "B": "<strong>Sahi:</strong> Predefined rules par minimum human intervention ke saath execution.",
+        "C": "Galat — computer khud ke subjective decisions nahi le sakta.",
+        "D": "Galat — yeh manual operation ki definition hai, automation ki bilkul ulti."
+      },
+      "dsssb_angle": "<strong>Characteristics Keywords (Direct Match):</strong> Bina ruke/thake same accuracy = <strong>Diligence</strong> | Bina human intervention kaam = <strong>Automation</strong> | Alag-alag tarah ke kaam = <strong>Versatility</strong> | High calculations/sec = <strong>Speed</strong> | Error-free logic (GIGO) = <strong>Accuracy</strong>.",
+      "visual": null,
+      "tags": [
+        "Fundamentals",
+        "Automation",
+        "Characteristics"
+      ]
+    },
+    {
+      "num": 42,
+      "topic": "Windows OS",
+      "difficulty": "Easy",
+      "q_en": "Which of the following options in the Windows OS is commonly used to change system settings, such as display resolution, time and date, and adding devices?",
+      "q_hi": "Windows OS में डिस्प्ले रिज़ॉल्यूशन, समय और दिनांक बदलने तथा नए डिवाइस जोड़ने जैसी सिस्टम सेटिंग के लिए सामान्यतः किस विकल्प का उपयोग होता है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Control Panel",
+          "hi": "कंट्रोल पैनल"
+        },
+        {
+          "k": "B",
+          "en": "Notepad",
+          "hi": "नोटपैड"
+        },
+        {
+          "k": "C",
+          "en": "Task Manager",
+          "hi": "टास्क मैनेजर"
+        },
+        {
+          "k": "D",
+          "en": "File Explorer",
+          "hi": "फ़ाइल एक्सप्लोरर"
+        }
+      ],
+      "ans": "A",
+      "why_right": "<strong>Control Panel</strong> (Run command: <code>control</code>) Windows ka classic centralized hub hai jahan se system preferences, programs uninstall, printers/devices, network aur date/time settings badli jaati hain.",
+      "options_analysis": {
+        "A": "<strong>Sahi — Control Panel:</strong> Centralized Windows system configuration hub.",
+        "B": "<strong>Notepad:</strong> Basic plain-text editor (<code>.txt</code>).",
+        "C": "<strong>Task Manager:</strong> Live processes, CPU/RAM performance aur startup apps monitor karta hai.",
+        "D": "<strong>File Explorer (<code>Win + E</code>):</strong> Drives, folders aur files browse/manage karta hai."
+      },
+      "dsssb_angle": "<strong>Control Panel vs Settings App:</strong> Windows 10/11 mein modern touch-friendly <strong>Settings app</strong> (shortcut: <strong><code>Win + I</code></strong>) Control Panel ke bahut saare kaam replace kar chuka hai (jaise Display Resolution = Desktop right-click → Display settings). Exam mein dono ke context pehchan lein!",
+      "visual": null,
+      "tags": [
+        "Windows",
+        "Control Panel",
+        "Win+I"
+      ]
+    },
+    {
+      "num": 43,
+      "topic": "Fundamentals",
+      "difficulty": "Easy",
+      "q_en": "Which of the following is a key characteristic of a computer?",
+      "q_hi": "कंप्यूटर की प्रमुख विशेषता कौन-सी है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Dependency on manual operation",
+          "hi": "मैनुअल संचालन पर निर्भरता"
+        },
+        {
+          "k": "B",
+          "en": "High speed of processing",
+          "hi": "उच्च प्रोसेसिंग गति"
+        },
+        {
+          "k": "C",
+          "en": "Limited to solving mathematical problems",
+          "hi": "केवल गणितीय समस्याएँ हल करने तक सीमित"
+        },
+        {
+          "k": "D",
+          "en": "Ability to feel emotions",
+          "hi": "भावनाएँ महसूस करने की क्षमता"
+        }
+      ],
+      "ans": "B",
+      "why_right": "Computer ek second mein millions/billions of instructions execute kar sakta hai — isliye <strong>High speed of processing</strong> (GHz/MIPS/FLOPS) iski pramukh visheshta hai.",
+      "options_analysis": {
+        "A": "Galat — automation se manual effort kam hota hai.",
+        "B": "<strong>Sahi:</strong> High processing speed (plus accuracy, storage, diligence, versatility).",
+        "C": "Galat — computer multimedia, networking, graphics, database aur AI sab kar sakta hai (versatile!).",
+        "D": "Galat — emotions aur consciousness computer ki <strong>limitation</strong> hain, characteristic nahi."
+      },
+      "dsssb_angle": "<strong>GIGO Rule yaad rakhein:</strong> <em>Garbage In, Garbage Out</em> — computer khud galat calculation nahi karta, galat output sirf galat input/program ki wajah se aata hai. Speed units: millisecond (10<sup>-3</sup>), microsecond (10<sup>-6</sup>), nanosecond (10<sup>-9</sup>), picosecond (10<sup>-12</sup>).",
+      "visual": null,
+      "tags": [
+        "Fundamentals",
+        "Speed",
+        "Characteristics",
+        "GIGO"
+      ]
+    },
+    {
+      "num": 44,
+      "topic": "Internet & Social",
+      "difficulty": "Easy",
+      "q_en": "Who is known as the inventor of the World Wide Web?",
+      "q_hi": "वर्ल्ड वाइड वेब का आविष्कारक किसे माना जाता है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Tim Berners-Lee",
+          "hi": "टिम बर्नर्स-ली"
+        },
+        {
+          "k": "B",
+          "en": "Mark Zuckerberg",
+          "hi": "मार्क ज़करबर्ग"
+        },
+        {
+          "k": "C",
+          "en": "Steve Jobs",
+          "hi": "स्टीव जॉब्स"
+        },
+        {
+          "k": "D",
+          "en": "Bill Gates",
+          "hi": "बिल गेट्स"
+        }
+      ],
+      "ans": "A",
+      "why_right": "British scientist <strong>Tim Berners-Lee</strong> ne CERN mein <strong>World Wide Web (WWW)</strong> ka avishkar kiya tha (1989 mein proposal, aur 1990–91 ke beech pehla browser/webpage live hua). Unhone HTML, HTTP aur URL ki buniyad bhi rakhi.",
+      "options_analysis": {
+        "A": "<strong>Sahi — Tim Berners-Lee:</strong> Inventor of WWW (and W3C founder).",
+        "B": "<strong>Mark Zuckerberg:</strong> Facebook (Meta) ke co-founder.",
+        "C": "<strong>Steve Jobs:</strong> Apple Inc. ke co-founder.",
+        "D": "<strong>Bill Gates:</strong> Microsoft ke co-founder (with Paul Allen)."
+      },
+      "dsssb_angle": "<strong>Internet ≠ WWW!</strong> <em>Internet</em> global hardware networks ka jaal hai (fathers of Internet/TCP-IP: <strong>Vint Cerf &amp; Bob Kahn</strong>). <em>WWW</em> us Internet ke upar chalne wali webpages/hyperlinks service hai (inventor: <strong>Tim Berners-Lee</strong>). Pehla graphical browser: <strong>Mosaic</strong> (1993).",
+      "visual": null,
+      "tags": [
+        "WWW",
+        "Tim Berners-Lee",
+        "Internet History"
+      ]
+    },
+    {
+      "num": 45,
+      "topic": "MS Word",
+      "difficulty": "Easy",
+      "q_en": "In Microsoft Word, which feature controls the spacing between lines of text within a paragraph?",
+      "q_hi": "Microsoft Word में पैराग्राफ़ के भीतर टेक्स्ट की पंक्तियों के बीच की दूरी किस सुविधा से नियंत्रित होती है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Line Spacing",
+          "hi": "पंक्ति अंतराल (Line Spacing)"
+        },
+        {
+          "k": "B",
+          "en": "Alignment",
+          "hi": "संरेखण (Alignment)"
+        },
+        {
+          "k": "C",
+          "en": "Paragraph Spacing",
+          "hi": "पैराग्राफ़ अंतराल (Paragraph Spacing)"
+        },
+        {
+          "k": "D",
+          "en": "Indentation",
+          "hi": "इंडेंटेशन"
+        }
+      ],
+      "ans": "A",
+      "why_right": "<strong>Line Spacing</strong> ek hi paragraph ke <em>andar</em> do lines ke beech ka vertical gap control karta hai (e.g., 1.0, 1.15, 1.5, 2.0).",
+      "options_analysis": {
+        "A": "<strong>Sahi — Line Spacing:</strong> Lines <em>within</em> a paragraph ka vertical distance.",
+        "B": "<strong>Alignment:</strong> Text ki horizontal position (Left, Center, Right, Justify).",
+        "C": "<strong>Paragraph Spacing (Exam Trap!):</strong> Yeh <em>ek paragraph ke pehle ya baad</em> (do alag paragraphs ke beech) ka gap set karta hai, ek hi paragraph ki lines ke beech nahi!",
+        "D": "<strong>Indentation:</strong> Page margin se paragraph ko kitna andar (left/right) khiskana hai (First Line / Hanging Indent)."
+      },
+      "dsssb_angle": "<strong>Shortcuts (`Home → Paragraph` group):</strong> <code>Ctrl + 1</code> = Single (1.0) | <code>Ctrl + 2</code> = Double (2.0) | <code>Ctrl + 5</code> = <strong>1.5 Line Spacing</strong> (<em>Ctrl+1.5 nahi hota!</em>). Modern Word mein default line spacing aam taur par <strong>1.08 ya 1.15</strong> (version-dependent) hoti hai aur after-paragraph space 8 pt/10 pt rehta hai.",
+      "visual": "word_para_group",
+      "tags": [
+        "MS Word",
+        "Line Spacing",
+        "Paragraph Spacing"
+      ]
+    },
+    {
+      "num": 46,
+      "topic": "Internet & Social",
+      "difficulty": "Easy",
+      "q_en": "What is the primary purpose of LinkedIn as a social media platform?",
+      "q_hi": "सोशल मीडिया प्लेटफ़ॉर्म के रूप में LinkedIn का प्राथमिक उद्देश्य क्या है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Professional networking and career development",
+          "hi": "पेशेवर नेटवर्किंग और करियर विकास"
+        },
+        {
+          "k": "B",
+          "en": "Playing online games",
+          "hi": "ऑनलाइन गेम खेलना"
+        },
+        {
+          "k": "C",
+          "en": "Instant messaging with friends",
+          "hi": "दोस्तों से इंस्टैंट मैसेजिंग"
+        },
+        {
+          "k": "D",
+          "en": "Sharing photos and videos",
+          "hi": "फ़ोटो और वीडियो साझा करना"
+        }
+      ],
+      "ans": "A",
+      "why_right": "<strong>LinkedIn</strong> (owned by Microsoft) duniya ka sabse bada professional social network hai — jobs, hiring, career branding, skill endorsements aur business networking ke liye.",
+      "options_analysis": {
+        "A": "<strong>Sahi:</strong> Professional networking &amp; career development.",
+        "B": "Gaming platforms (Steam, Twitch, Discord) ka focus hai.",
+        "C": "Instant messaging WhatsApp, Telegram, Signal ka focus hai.",
+        "D": "Personal photo/video sharing Instagram, Snapchat, YouTube ka focus hai."
+      },
+      "dsssb_angle": "<strong>Repeated DSSSB Theme:</strong> Shift 1 Q.25 (Skill Endorsement), Shift 2 Q.46 (Career dev), Shift 4 Q.96 (LinkedIn Ads), Shift 5 Q.124 (Jobs), Shift 11 Q.324 (World's largest professional network). Exam mein LinkedIn ke <strong>Connection request</strong>, <strong>LinkedIn Learning</strong>, aur <strong>LinkedIn Recruiter</strong> keywords yaad rakhein!",
+      "visual": null,
+      "tags": [
+        "Social Media",
+        "LinkedIn",
+        "Repeated"
+      ]
+    },
+    {
+      "num": 47,
+      "topic": "Cyber & Networking",
+      "difficulty": "Easy",
+      "q_en": "Which of the following best describes a Wide Area Network (WAN)?",
+      "q_hi": "वाइड एरिया नेटवर्क (WAN) का सबसे सही वर्णन कौन-सा है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "A network that only connects wireless devices.",
+          "hi": "ऐसा नेटवर्क जो केवल वायरलेस डिवाइस जोड़ता है।"
+        },
+        {
+          "k": "B",
+          "en": "A network that spans large geographical areas like cities or countries.",
+          "hi": "ऐसा नेटवर्क जो शहरों या देशों जैसे बड़े भौगोलिक क्षेत्रों में फैला होता है।"
+        },
+        {
+          "k": "C",
+          "en": "A network that is used exclusively for home connections.",
+          "hi": "ऐसा नेटवर्क जो केवल घरेलू कनेक्शन के लिए इस्तेमाल होता है।"
+        },
+        {
+          "k": "D",
+          "en": "A network that connects devices within a single room.",
+          "hi": "ऐसा नेटवर्क जो एक ही कमरे के डिवाइस जोड़ता है।"
+        }
+      ],
+      "ans": "B",
+      "why_right": "<strong>WAN (Wide Area Network)</strong> bade geographical area — states, countries ya continents — ko fiber optics, leased lines ya satellites se jodta hai. <strong>Internet</strong> duniya ka sabse bada WAN hai!",
+      "options_analysis": {
+        "A": "Galat — WAN wired (fiber/leased) aur wireless/satellite dono links use kar sakta hai (sirf wireless ko WLAN/Wi-Fi kehte hain).",
+        "B": "<strong>Sahi:</strong> Large geographical areas (cities, countries, globally).",
+        "C": "Ghar ke network ko <strong>LAN</strong> (ya chhote devices ko <strong>PAN</strong>) kehte hain.",
+        "D": "Ek kamre/desk ke around network <strong>PAN</strong> (Personal Area Network — ~10m Bluetooth) ya chhota LAN hota hai."
+      },
+      "dsssb_angle": "<div class=\"mini-visual\"><div class=\"mini-visual-title\">Network Scale Ladder (Chhote se Bada)</div><div class=\"flow-row\"><span class=\"flow-step\"><strong>PAN</strong> (~10m: Bluetooth/Hotspot)</span> → <span class=\"flow-step\"><strong>LAN</strong> (Room/Office/Campus: Ethernet/Wi-Fi)</span> → <span class=\"flow-step\"><strong>MAN</strong> (City: Cable TV)</span> → <span class=\"flow-step hi\"><strong>WAN</strong> (Country/World: Internet, MPLS, Satellite)</span></div></div>",
+      "visual": null,
+      "tags": [
+        "Networking",
+        "WAN",
+        "LAN",
+        "MAN",
+        "PAN"
+      ]
+    },
+    {
+      "num": 48,
+      "topic": "Internet & Social",
+      "difficulty": "Easy",
+      "q_en": "Which of the following characteristics best defines a social media platform, distinguishing it from other online tools like search engines or email services?",
+      "q_hi": "कौन-सी विशेषता किसी सोशल मीडिया प्लेटफ़ॉर्म को सर्च इंजन और ईमेल सेवाओं जैसे ऑनलाइन टूल से अलग करती है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "It enables real-time, interactive communication and content sharing among individuals and groups.",
+          "hi": "यह व्यक्तियों और समूहों के बीच रियल-टाइम, संवादात्मक संचार और सामग्री साझा करने की सुविधा देता है।"
+        },
+        {
+          "k": "B",
+          "en": "It is exclusively used for professional correspondence and task management.",
+          "hi": "इसका इस्तेमाल केवल पेशेवर पत्राचार और कार्य प्रबंधन के लिए होता है।"
+        },
+        {
+          "k": "C",
+          "en": "It primarily focuses on providing search results based on user queries.",
+          "hi": "इसका मुख्य कार्य यूज़र की क्वेरी पर खोज परिणाम देना है।"
+        },
+        {
+          "k": "D",
+          "en": "It functions solely as a repository for storing personal and business data.",
+          "hi": "यह केवल व्यक्तिगत और व्यावसायिक डेटा भंडार के रूप में काम करता है।"
+        }
+      ],
+      "ans": "A",
+      "why_right": "Social media platforms ki unique pehchan <strong>two-way interactive, community-driven content sharing</strong> (posts, comments, likes, shares, real-time feeds/chats) hoti hai — jabki search engine query ke results deta hai aur email one-to-one/group asynchronous correspondence karta hai.",
+      "options_analysis": {
+        "A": "<strong>Sahi:</strong> Interactive group/public communication &amp; user-generated content sharing.",
+        "B": "Yeh Email / Project Management tools (Slack, Asana, Jira) ka description hai.",
+        "C": "Yeh <strong>Search Engine</strong> (Google, Bing, DuckDuckGo) ka kaam hai.",
+        "D": "Yeh <strong>Cloud Storage / Database</strong> (Google Drive, Dropbox, OneDrive) ka kaam hai."
+      },
+      "dsssb_angle": "<strong>Elimination Rule:</strong> Aise theoretical Social Media questions mein har galat option dusre standard category ko describe karta hai (Search Engine, Cloud Storage, Email). Sirf <em>User-Generated Content + Interactive Community</em> wale option ko select karein!",
+      "visual": null,
+      "tags": [
+        "Social Media",
+        "Search Engine",
+        "Concept"
+      ]
+    },
+    {
+      "num": 49,
+      "topic": "Cyber & Networking",
+      "difficulty": "Moderate",
+      "q_en": "Which of the following features of antivirus software ensures that it can detect new and emerging threats?",
+      "q_hi": "एंटीवायरस सॉफ़्टवेयर की कौन-सी सुविधा नए और उभरते खतरों का पता लगाना संभव बनाती है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Quarantine",
+          "hi": "क्वारंटीन"
+        },
+        {
+          "k": "B",
+          "en": "Real-Time Protection",
+          "hi": "रियल-टाइम सुरक्षा"
+        },
+        {
+          "k": "C",
+          "en": "Heuristic Analysis",
+          "hi": "ह्यूरिस्टिक विश्लेषण"
+        },
+        {
+          "k": "D",
+          "en": "Scheduled Scans",
+          "hi": "निर्धारित स्कैन"
+        }
+      ],
+      "ans": "C",
+      "why_right": "<strong>Heuristic Analysis</strong> bilkul <em>naye, unknown ya zero-day</em> viruses ko pakadta hai jo abhi antivirus ki signature database mein add bhi nahi hue hain! Yeh file ke suspicious <strong>code structure aur behavior</strong> ka andaza lagakar threat detect karta hai.",
+      "options_analysis": {
+        "A": "<strong>Quarantine:</strong> Pakdi gayi suspicious file ko system se isolate (alag/lock) karke rakhta hai taaki woh spread na ho (bina turant delete kiye).",
+        "B": "<strong>Real-Time Protection:</strong> Files download/open hote waqt continuous background monitoring karta hai (usually known signatures + heuristics chala kar).",
+        "C": "<strong>Sahi — Heuristic Analysis:</strong> Unknown / emerging threats ko behavior &amp; patterns se detect karta hai.",
+        "D": "<strong>Scheduled Scans:</strong> User dwara fix kiye gaye time (e.g., har Sunday 2 PM) par scan chalata hai."
+      },
+      "dsssb_angle": "<div class=\"mini-visual\"><div class=\"mini-visual-title\">Antivirus Malware Detection Methods (Compare!)</div><div class=\"tbl-wrap\"><table><thead><tr><th>Method</th><th>Kaise Pakadta Hai?</th><th>Best For</th></tr></thead><tbody><tr><td><strong>Signature-Based</strong></td><td>Known virus fingerprints database se match</td><td>Purane / <strong>Known</strong> threats (Shift 5 Q.122!)</td></tr><tr><td><strong>Heuristic Analysis</strong></td><td>Suspicious code logic &amp; anomalies check</td><td><strong>Naye / Unknown</strong> emerging threats (Q.49!)</td></tr><tr><td><strong>Sandbox Analysis</strong></td><td>Isolated virtual environment mein chala kar check</td><td>Zero-day files safely test karna</td></tr></tbody></table></div></div>",
+      "visual": null,
+      "tags": [
+        "Antivirus",
+        "Heuristic Analysis",
+        "Signature-Based",
+        "Cybersecurity"
+      ]
+    },
+    {
+      "num": 50,
+      "topic": "Cyber & Networking",
+      "difficulty": "Easy",
+      "q_en": "Which of the following is one of the main functions of antivirus software in protecting a computer from viruses?",
+      "q_hi": "कंप्यूटर को वायरस से बचाने में एंटीवायरस सॉफ़्टवेयर का एक मुख्य कार्य कौन-सा है?",
+      "options": [
+        {
+          "k": "A",
+          "en": "Deleting all downloaded files automatically",
+          "hi": "डाउनलोड हुई सभी फ़ाइलों को अपने-आप हटाना"
+        },
+        {
+          "k": "B",
+          "en": "Blocking the installation of all software applications",
+          "hi": "सभी सॉफ़्टवेयर एप्लिकेशन की इंस्टॉलेशन रोकना"
+        },
+        {
+          "k": "C",
+          "en": "Disabling internet access permanently",
+          "hi": "इंटरनेट ऐक्सेस स्थायी रूप से बंद करना"
+        },
+        {
+          "k": "D",
+          "en": "Detecting, scanning, and removing harmful files from the system",
+          "hi": "सिस्टम में हानिकारक फ़ाइलों का पता लगाना, स्कैन करना और हटाना"
+        }
+      ],
+      "ans": "D",
+      "why_right": "Antivirus software (jaise Microsoft Defender, Norton 360, Malwarebytes, Bitdefender) ka core kaam files/memory ko <strong>scan karna, malicious code detect karna, aur quarantine ya remove karna</strong> hai — bina safe files ko nuksan pahunchaye.",
+      "options_analysis": {
+        "A": "Galat — sirf infected/malicious files hatayi/quarantine ki jaati hain, sab downloaded files nahi.",
+        "B": "Galat — safe software install hone deta hai.",
+        "C": "Galat — internet permanently disable karna antivirus ka kaam nahi (sirf suspicious URL/network attack roka jata hai).",
+        "D": "<strong>Sahi:</strong> Detect, scan, quarantine &amp; remove harmful files."
+      },
+      "dsssb_angle": "<strong>Antivirus Examples vs Malware Traps (Q.71 link):</strong> Valid Antivirus = <em>Microsoft Defender, Norton 360, Malwarebytes, Kaspersky, Quick Heal, Avast, McAfee</em>. Fake distractor jo exams mein aata hai = <strong>Trojan Horse</strong> (woh virus/malware hai, antivirus nahi!).",
+      "visual": null,
+      "tags": [
+        "Antivirus",
+        "Malware",
+        "Defender",
+        "Cybersecurity"
+      ]
+    }
+  ],
+  "rapid5": [
+    {
+      "num": 1,
+      "topic": "MS Excel",
+      "q_en": "What is the exact output of =SUM(A, 1, 2, 3) in MS Excel 2019?",
+      "q_hi": "MS Excel 2019 mein =SUM(A, 1, 2, 3) ka exact output kya aayega?",
+      "options": [
+        {
+          "k": "A",
+          "text": "6"
+        },
+        {
+          "k": "B",
+          "text": "#VALUE!"
+        },
+        {
+          "k": "C",
+          "text": "#NAME?"
+        },
+        {
+          "k": "D",
+          "text": "#REF!"
+        }
+      ],
+      "ans": "C",
+      "exp": "Bina quotes ke likha <code>A</code> na cell reference hai na defined Named Range — isliye unrecognized name par Excel <strong><code>#NAME?</code></strong> error deta hai!"
+    },
+    {
+      "num": 2,
+      "topic": "Windows OS",
+      "q_en": "Which Windows utility contains the tabs: General, Boot, Services, Startup, and Tools?",
+      "q_hi": "Windows ki kis utility mein General, Boot, Services, Startup aur Tools tabs hote hain?",
+      "options": [
+        {
+          "k": "A",
+          "text": "Task Manager"
+        },
+        {
+          "k": "B",
+          "text": "Event Viewer"
+        },
+        {
+          "k": "C",
+          "text": "System Configuration (msconfig)"
+        },
+        {
+          "k": "D",
+          "text": "Control Panel"
+        }
+      ],
+      "ans": "C",
+      "exp": "<strong>System Configuration</strong> (<code>Win + R</code> → <code>msconfig</code>) mein exact yeh 5 tabs hote hain. Task Manager mein <em>Boot</em> aur <em>Tools</em> tabs nahi hote!"
+    },
+    {
+      "num": 3,
+      "topic": "Fundamentals",
+      "q_en": "Which CPU register directly interacts with the ALU to hold intermediate calculation results?",
+      "q_hi": "Kaunsa CPU register directly ALU se interact karta hai aur calculation ke intermediate results rakhta hai?",
+      "options": [
+        {
+          "k": "A",
+          "text": "Program Counter (PC)"
+        },
+        {
+          "k": "B",
+          "text": "Accumulator (AC)"
+        },
+        {
+          "k": "C",
+          "text": "Instruction Register (IR)"
+        },
+        {
+          "k": "D",
+          "text": "Memory Address Register (MAR)"
+        }
+      ],
+      "ans": "B",
+      "exp": "<strong>Accumulator (AC)</strong> ALU ka direct working register hai. PC next instruction ka address rakhta hai, IR current instruction, aur MAR RAM address."
+    },
+    {
+      "num": 4,
+      "topic": "Cyber & Networking",
+      "q_en": "Which antivirus technique detects brand-new, unknown malware by analyzing suspicious code behavior?",
+      "q_hi": "Bilkul naye aur unknown malware ko code behavior se pakadne wali antivirus technique kaunsi hai?",
+      "options": [
+        {
+          "k": "A",
+          "text": "Signature-Based Detection"
+        },
+        {
+          "k": "B",
+          "text": "Quarantine"
+        },
+        {
+          "k": "C",
+          "text": "Heuristic Analysis"
+        },
+        {
+          "k": "D",
+          "text": "Scheduled Scans"
+        }
+      ],
+      "ans": "C",
+      "exp": "<strong>Heuristic Analysis</strong> naye/unknown threats pakadta hai; jabki <em>Signature-Based</em> sirf pehle se known viruses pakadta hai."
+    },
+    {
+      "num": 5,
+      "topic": "MS Word",
+      "q_en": "Which shortcut applies Italics in MS Word, and which opens Print Preview?",
+      "q_hi": "MS Word mein Italic lagane aur Print Preview kholne ke sahi shortcuts ki jodi chunein:",
+      "options": [
+        {
+          "k": "A",
+          "text": "Italic: Ctrl + I  |  Print Preview: Ctrl + Alt + I"
+        },
+        {
+          "k": "B",
+          "text": "Italic: Alt + I  |  Print Preview: Ctrl + I"
+        },
+        {
+          "k": "C",
+          "text": "Italic: Ctrl + Alt + I  |  Print Preview: Ctrl + P"
+        },
+        {
+          "k": "D",
+          "text": "Italic: Ctrl + Shift + I  |  Print Preview: Alt + B"
+        }
+      ],
+      "ans": "A",
+      "exp": "<strong><code>Ctrl + I</code></strong> = Italic toggle; <strong><code>Ctrl + Alt + I</code></strong> (ya <code>Ctrl + F2</code>) = Print Preview!"
+    }
+  ],
+  "twist15": [
+    {
+      "num": 1,
+      "topic": "MS Excel",
+      "q_en": "Which Excel feature automatically splits 'Amit Kumar' into 'Amit' based on an example pattern in the adjacent column (Shortcut: Ctrl + E)?",
+      "q_hi": "Excel ka kaunsa feature pados wale column mein pattern dekhkar 'Amit Kumar' se 'Amit' automatically fill kar deta hai (Shortcut: Ctrl + E)?",
+      "options": [
+        {
+          "k": "A",
+          "text": "AutoFill"
+        },
+        {
+          "k": "B",
+          "text": "Flash Fill"
+        },
+        {
+          "k": "C",
+          "text": "Data Validation"
+        },
+        {
+          "k": "D",
+          "text": "Conditional Formatting"
+        }
+      ],
+      "ans": "B",
+      "exp": "<strong>Flash Fill (<code>Ctrl + E</code>)</strong> text pattern pehchan kar split/combine karta hai! Numbers/dates ki series drag karne ke liye <em>AutoFill</em> use hota hai."
+    },
+    {
+      "num": 2,
+      "topic": "MS Excel",
+      "q_en": "If you save a workbook as .CSV instead of .XLSX, which of the following is preserved?",
+      "q_hi": "Agar Excel workbook ko .xlsx ke bajaye .csv format mein save kiya jaye, to kya safe rehta hai?",
+      "options": [
+        {
+          "k": "A",
+          "text": "VBA Macros"
+        },
+        {
+          "k": "B",
+          "text": "Cell colors & formatting"
+        },
+        {
+          "k": "C",
+          "text": "Plain text / data values of the active sheet"
+        },
+        {
+          "k": "D",
+          "text": "Multiple sheets & formulas"
+        }
+      ],
+      "ans": "C",
+      "exp": "<strong><code>.csv</code></strong> (Comma-Separated Values) sirf active sheet ka plain text/data values rakhta hai — multiple sheets, macros, colors aur live formulas sab lose ho jaate hain!"
+    },
+    {
+      "num": 3,
+      "topic": "MS Excel",
+      "q_en": "Which Excel error appears when a column is NOT wide enough to display a long number or date?",
+      "q_hi": "Jab column kisi number ya date ko dikhane ke liye chhota (narrow) hota hai, to Excel mein kya dikhta hai?",
+      "options": [
+        {
+          "k": "A",
+          "text": "#VALUE!"
+        },
+        {
+          "k": "B",
+          "text": "#NAME?"
+        },
+        {
+          "k": "C",
+          "text": "###"
+        },
+        {
+          "k": "D",
+          "text": "#REF!"
+        }
+      ],
+      "ans": "C",
+      "exp": "<strong><code>###</code></strong> koi formula error nahi hai — bas column ki width badhane (boundary double-click) se sahi value dikhne lagti hai."
+    },
+    {
+      "num": 4,
+      "topic": "MS Excel",
+      "q_en": "What Excel error occurs if a formula references a row or cell that has been deleted?",
+      "q_hi": "Agar kisi formula mein use hui cell ya row delete kar di jaye, to kaunsa error aata hai?",
+      "options": [
+        {
+          "k": "A",
+          "text": "#NAME?"
+        },
+        {
+          "k": "B",
+          "text": "#REF!"
+        },
+        {
+          "k": "C",
+          "text": "#DIV/0!"
+        },
+        {
+          "k": "D",
+          "text": "#N/A"
+        }
+      ],
+      "ans": "B",
+      "exp": "<strong><code>#REF!</code></strong> = Invalid/Deleted Reference error."
+    },
+    {
+      "num": 5,
+      "topic": "PowerPoint",
+      "q_en": "In PowerPoint 2019/2021, where is the 'Duration' box used to adjust the speed of a slide transition?",
+      "q_hi": "Modern PowerPoint (2019/2021) mein slide transition ki speed badalne wala 'Duration' box kis tab mein milta hai?",
+      "options": [
+        {
+          "k": "A",
+          "text": "Animations tab"
+        },
+        {
+          "k": "B",
+          "text": "Slide Show tab"
+        },
+        {
+          "k": "C",
+          "text": "Transitions tab → Timing group"
+        },
+        {
+          "k": "D",
+          "text": "Design tab"
+        }
+      ],
+      "ans": "C",
+      "exp": "<strong><code>Transitions</code> tab → <code>Timing</code> group → <code>Duration</code> box</strong>. Duration kam karne se transition tezi se (fast) chalta hai!"
+    },
+    {
+      "num": 6,
+      "topic": "MS Word",
+      "q_en": "Which MS Word shortcut sets 1.5 Line Spacing inside the selected paragraph?",
+      "q_hi": "MS Word mein selected paragraph par 1.5 Line Spacing lagane ka exact shortcut kya hai?",
+      "options": [
+        {
+          "k": "A",
+          "text": "Ctrl + 1"
+        },
+        {
+          "k": "B",
+          "text": "Ctrl + 2"
+        },
+        {
+          "k": "C",
+          "text": "Ctrl + 5"
+        },
+        {
+          "k": "D",
+          "text": "Ctrl + 1.5"
+        }
+      ],
+      "ans": "C",
+      "exp": "<code>Ctrl + 1</code> (Single 1.0), <code>Ctrl + 2</code> (Double 2.0), aur <strong><code>Ctrl + 5</code> (1.5 Line Spacing)</strong>!"
+    },
+    {
+      "num": 7,
+      "topic": "MS Word",
+      "q_en": "Which MS Word feature specifically controls the vertical gap BETWEEN two separate paragraphs (Before / After)?",
+      "q_hi": "MS Word mein do alag paragraphs ke beech (Before / After) vertical space kis option se control hota hai?",
+      "options": [
+        {
+          "k": "A",
+          "text": "Line Spacing"
+        },
+        {
+          "k": "B",
+          "text": "Paragraph Spacing"
+        },
+        {
+          "k": "C",
+          "text": "Character Spacing"
+        },
+        {
+          "k": "D",
+          "text": "Page Margins"
+        }
+      ],
+      "ans": "B",
+      "exp": "Same paragraph ke lines ke beech = <em>Line Spacing</em>; do alag paragraphs ke beech (Before/After) = <strong>Paragraph Spacing</strong>."
+    },
+    {
+      "num": 8,
+      "topic": "Windows OS",
+      "q_en": "Which Run command opens the System Configuration utility (General, Boot, Services, Startup, Tools)?",
+      "q_hi": "Run box (Win + R) mein kaunsa command type karne par System Configuration utility khulti hai?",
+      "options": [
+        {
+          "k": "A",
+          "text": "taskmgr"
+        },
+        {
+          "k": "B",
+          "text": "msconfig"
+        },
+        {
+          "k": "C",
+          "text": "devmgmt.msc"
+        },
+        {
+          "k": "D",
+          "text": "timedate.cpl"
+        }
+      ],
+      "ans": "B",
+      "exp": "<strong><code>msconfig</code></strong> = System Configuration | <code>taskmgr</code> = Task Manager | <code>devmgmt.msc</code> = Device Manager | <code>timedate.cpl</code> = Date & Time."
+    },
+    {
+      "num": 9,
+      "topic": "Windows OS",
+      "q_en": "Which Windows area displays the clock, date, volume, Wi-Fi and background status icons?",
+      "q_hi": "Windows desktop par clock, date, volume aur Wi-Fi status icons dikhane wala area kya kehlata hai?",
+      "options": [
+        {
+          "k": "A",
+          "text": "Start Menu"
+        },
+        {
+          "k": "B",
+          "text": "System Tray (Notification Area)"
+        },
+        {
+          "k": "C",
+          "text": "Quick Access Toolbar"
+        },
+        {
+          "k": "D",
+          "text": "Address Bar"
+        }
+      ],
+      "ans": "B",
+      "exp": "<strong>System Tray (Notification Area)</strong> Taskbar ke right side mein hota hai (clock right-click se Date & Time khulta hai)."
+    },
+    {
+      "num": 10,
+      "topic": "Fundamentals",
+      "q_en": "What is the standard ASCII decimal code for the uppercase letter 'A' and lowercase letter 'a'?",
+      "q_hi": "Standard ASCII mein capital 'A' aur small 'a' ke decimal codes kya hote hain?",
+      "options": [
+        {
+          "k": "A",
+          "text": "A = 65, a = 97"
+        },
+        {
+          "k": "B",
+          "text": "A = 64, a = 96"
+        },
+        {
+          "k": "C",
+          "text": "A = 48, a = 65"
+        },
+        {
+          "k": "D",
+          "text": "A = 97, a = 65"
+        }
+      ],
+      "ans": "A",
+      "exp": "<code>'A' = 65</code> (Z = 90), <code>'a' = 97</code> (z = 122), aur <code>'0' = 48</code>! Difference hamesha <strong>32</strong> hota hai."
+    },
+    {
+      "num": 11,
+      "topic": "Fundamentals",
+      "q_en": "How many distinct characters can be represented by standard 7-bit ASCII?",
+      "q_hi": "Standard 7-bit ASCII se kul kitne characters represent kiye ja sakte hain?",
+      "options": [
+        {
+          "k": "A",
+          "text": "64"
+        },
+        {
+          "k": "B",
+          "text": "128"
+        },
+        {
+          "k": "C",
+          "text": "256"
+        },
+        {
+          "k": "D",
+          "text": "512"
+        }
+      ],
+      "ans": "B",
+      "exp": "2<sup>7</sup> = <strong>128</strong> characters (0 se 127 tak). Extended 8-bit ASCII = 2<sup>8</sup> = 256 characters."
+    },
+    {
+      "num": 12,
+      "topic": "Fundamentals",
+      "q_en": "Which CPU register stores the memory address of the NEXT instruction to be fetched?",
+      "q_hi": "Kaunsa CPU register NEXT fetch hone wale instruction ka memory address store karta hai?",
+      "options": [
+        {
+          "k": "A",
+          "text": "Accumulator (AC)"
+        },
+        {
+          "k": "B",
+          "text": "Instruction Register (IR)"
+        },
+        {
+          "k": "C",
+          "text": "Program Counter (PC)"
+        },
+        {
+          "k": "D",
+          "text": "Memory Data Register (MDR)"
+        }
+      ],
+      "ans": "C",
+      "exp": "<strong>Program Counter (PC)</strong> hamesha next instruction ka address point karta hai; IR current instruction rakhta hai."
+    },
+    {
+      "num": 13,
+      "topic": "Email & Setup",
+      "q_en": "Which email header specifies where undelivered (BOUNCED) messages should be returned?",
+      "q_hi": "Undelivered (bounced) emails kis email address par wapas lautenge, yeh kaunsa header तय karta hai?",
+      "options": [
+        {
+          "k": "A",
+          "text": "Reply-To"
+        },
+        {
+          "k": "B",
+          "text": "Return-Path"
+        },
+        {
+          "k": "C",
+          "text": "BCC"
+        },
+        {
+          "k": "D",
+          "text": "From"
+        }
+      ],
+      "ans": "B",
+      "exp": "<strong><code>Return-Path</code></strong> bounced messages ke liye hota hai, jabki <code>Reply-To</code> normal user replies ko divert karne ke liye hota hai!"
+    },
+    {
+      "num": 14,
+      "topic": "Internet & Social",
+      "q_en": "Which of the following is an ASYNCHRONOUS (non-real-time) form of Internet communication?",
+      "q_hi": "Niche diye gaye mein se kaunsa ASYNCHRONOUS (real-time NAHI) internet communication hai?",
+      "options": [
+        {
+          "k": "A",
+          "text": "Video Call"
+        },
+        {
+          "k": "B",
+          "text": "Voice Call (VoIP)"
+        },
+        {
+          "k": "C",
+          "text": "Live Chat Room"
+        },
+        {
+          "k": "D",
+          "text": "Email"
+        }
+      ],
+      "ans": "D",
+      "exp": "<strong>Email</strong> asynchronous (store-and-forward) hai — dono logon ka ek saath online rehna zaroori nahi!"
+    },
+    {
+      "num": 15,
+      "topic": "Cyber & Networking",
+      "q_en": "Which antivirus action safely isolates a suspicious file without immediately deleting it?",
+      "q_hi": "Antivirus ka kaunsa action kisi suspicious file ko turant delete kiye bina alag/safe isolate kar deta hai?",
+      "options": [
+        {
+          "k": "A",
+          "text": "Heuristic Analysis"
+        },
+        {
+          "k": "B",
+          "text": "Quarantine"
+        },
+        {
+          "k": "C",
+          "text": "Scheduled Scan"
+        },
+        {
+          "k": "D",
+          "text": "Signature Update"
+        }
+      ],
+      "ans": "B",
+      "exp": "<strong>Quarantine</strong> file ko lock/isolate karta hai taaki false positive hone par aap use baad mein restore kar sakein."
+    }
+  ],
+  "labs": [
+    {
+      "id": "s2_lab_excel",
+      "title": "1. MS Excel Lab (AutoFill, Flash Fill, #NAME? Error & .xlsm)",
+      "duration": "2 min",
+      "linked": "Q.27, Q.31, Q.36",
+      "steps": [
+        "Blank Excel sheet kholein → cell <code>A1</code> mein <strong><code>Jan</code></strong> likhein → bottom-right square (<strong>Fill Handle</strong>) pakad kar <code>A5</code> tak drag karein (<strong>AutoFill</strong> se Feb, Mar, Apr, May bhar jayega!).",
+        "<strong>Flash Fill test:</strong> <code>B1</code> mein <code>Amit Kumar</code>, <code>B2</code> mein <code>Riya Sharma</code> likhein. Phir <code>C1</code> mein sirf <code>Amit</code> type karke Enter dabayein → <code>C2</code> click karke <strong><code>Ctrl + E</code></strong> dabayein — <code>Riya</code> apne-aap fill ho jayega!",
+        "<strong>#NAME? Live test:</strong> Kisi empty cell mein exact <code>=SUM(A,1,2,3)</code> type karein aur Enter dabayein — screen par <strong><code>#NAME?</code></strong> error dikhega!",
+        "<strong>#VALUE! vs ### compare:</strong> Dusre cell mein <code>=\"abc\"+5</code> type karein (<code>#VALUE!</code> aayega). Ek cell mein 15-digit number daal kar column ko patla karein — <code>###</code> dikhega.",
+        "<strong>File extension check:</strong> <code>F12</code> (Save As) kholkar Save as type dropdown dekhein: <code>.xlsx</code> (normal), <code>.xlsm</code> (macro-enabled), <code>.csv</code> (plain text)."
+      ]
+    },
+    {
+      "id": "s2_lab_word_ppt",
+      "title": "2. MS Word & PowerPoint Lab (Spacing, Print Preview & Transitions)",
+      "duration": "1.5 min",
+      "linked": "Q.28, Q.29, Q.33, Q.45",
+      "steps": [
+        "MS Word mein 2 chhote paragraphs type karein → pehle paragraph ko select karke <code>Ctrl + I</code> (Italic), <code>Ctrl + B</code> (Bold), <code>Ctrl + U</code> (Underline) try karein.",
+        "<strong>Line Spacing shortcuts:</strong> Same paragraph mein <code>Ctrl + 1</code> (Single), <code>Ctrl + 2</code> (Double) aur <strong><code>Ctrl + 5</code> (1.5 spacing)</strong> dabakar difference dekhein.",
+        "<strong>Line vs Paragraph Spacing:</strong> <code>Home → Paragraph</code> ke chhote arrow ko kholein — neeche <em>Before / After</em> (Paragraph Spacing) aur <em>Line spacing</em> dono alag boxes mein aankhon se dekhein.",
+        "<strong>Print Preview:</strong> <strong><code>Ctrl + Alt + I</code></strong> ya <strong><code>Ctrl + F2</code></strong> dabakar Print Preview kholein (<code>Esc</code> se wapas aayein).",
+        "<strong>PowerPoint Transitions:</strong> 2 slides banayein → Slide 2 par <code>Transitions tab</code> kholkar koi effect lagayein → right side ke <strong><code>Timing → Duration</code></strong> box mein <code>0.50</code> aur phir <code>3.00</code> seconds set karke Preview dekhein."
+      ]
+    },
+    {
+      "id": "s2_lab_win",
+      "title": "3. Windows OS Lab (Taskbar Clock, msconfig & Control Panel)",
+      "duration": "1.5 min",
+      "linked": "Q.26, Q.32, Q.38, Q.42",
+      "steps": [
+        "Taskbar ke bottom-right <strong>System Tray</strong> clock par right-click karein → <strong>'Adjust date and time'</strong> click karke dekhein.",
+        "<strong>System Configuration:</strong> <code>Win + R</code> dabayein → <strong><code>msconfig</code></strong> type karke Enter dabayein → exact 5 tabs (<strong>General, Boot, Services, Startup, Tools</strong>) dekhein (kuch badlein mat, sirf dekh kar Cancel karein!).",
+        "<strong>Quick Run Commands check:</strong> <code>Win + R</code> se <code>timedate.cpl</code> (classic Date/Time), <code>control</code> (Control Panel), aur <code>devmgmt.msc</code> (Device Manager — drivers check karne ke liye) ek-ek baar kholkar dekhein."
+      ]
+    },
+    {
+      "id": "s2_lab_security",
+      "title": "4. Antivirus & Networking Check (Windows Security + Reply-To)",
+      "duration": "1 min",
+      "linked": "Q.34, Q.37, Q.40, Q.47, Q.49, Q.50",
+      "steps": [
+        "Start Menu mein <strong>Windows Security</strong> kholein → <em>Virus &amp; threat protection</em> mein <strong>Real-time protection</strong> aur <strong>Protection history / Quarantine</strong> location dekhein.",
+        "Apne Gmail inbox mein kisi automated email (e.g., bank/portal alert) par click karke <em>Show details (▾)</em> kholein — dekhein kaise <strong>from:</strong> aur <strong>reply-to:</strong> alag ho sakte hain!",
+        "<code>Win + R</code> → <code>cmd</code> kholkar <code>ipconfig</code> type karein — apna local LAN IPv4 address (e.g., <code>192.168.x.x</code>) dekhein aur notice karein ki woh sirf aapke local network (LAN) ka private address hai."
+      ]
+    }
+  ],
+  "shortcuts": [
+    {
+      "key": "Ctrl + I",
+      "desc": "MS Word / Office mein selected text ko Italic karna"
+    },
+    {
+      "key": "Ctrl + B",
+      "desc": "Selected text ko Bold karna (Alt + B nahi!)"
+    },
+    {
+      "key": "Ctrl + U",
+      "desc": "Selected text ko Underline karna"
+    },
+    {
+      "key": "Ctrl + Alt + I",
+      "desc": "MS Word mein Print Preview kholna (Ctrl + F2 bhi!)"
+    },
+    {
+      "key": "Ctrl + 1",
+      "desc": "MS Word: Single (1.0) Line Spacing"
+    },
+    {
+      "key": "Ctrl + 2",
+      "desc": "MS Word: Double (2.0) Line Spacing"
+    },
+    {
+      "key": "Ctrl + 5",
+      "desc": "MS Word: 1.5 Line Spacing (Ctrl + 1.5 nahi hota!)"
+    },
+    {
+      "key": "Ctrl + E",
+      "desc": "Excel: Flash Fill (pattern) | Word: Center Align"
+    },
+    {
+      "key": "Ctrl + D",
+      "desc": "Word: Font Dialog | Excel: Fill Down | Chrome: Bookmark"
+    },
+    {
+      "key": "F12",
+      "desc": "MS Office mein Save As dialog (.xlsx / .xlsm / .csv / PDF)"
+    },
+    {
+      "key": "Ctrl + =",
+      "desc": "MS Word: Subscript (H2O niche chhota text)"
+    },
+    {
+      "key": "Ctrl + Shift + +",
+      "desc": "MS Word: Superscript (x2 upar chhota text)"
+    },
+    {
+      "key": "Win + R -> msconfig",
+      "desc": "System Configuration utility (General/Boot/Services/Startup/Tools)"
+    },
+    {
+      "key": "Win + R -> timedate.cpl",
+      "desc": "Classic Control Panel Date & Time window kholna"
+    },
+    {
+      "key": "Win + R -> devmgmt.msc",
+      "desc": "Device Manager kholna (hardware drivers check/update)"
+    },
+    {
+      "key": "Win + R -> control",
+      "desc": "Classic Control Panel open karna"
+    },
+    {
+      "key": "Win + R -> eventvwr.msc",
+      "desc": "Windows Event Viewer (system/app error logs)"
+    },
+    {
+      "key": "Win + I",
+      "desc": "Modern Windows Settings app open karna"
+    },
+    {
+      "key": "Ctrl + Shift + Esc",
+      "desc": "Seedha Windows Task Manager open karna"
+    },
+    {
+      "key": "F5 (in Notepad)",
+      "desc": "Notepad mein current Time & Date text insert karna"
+    }
+  ]
+}
