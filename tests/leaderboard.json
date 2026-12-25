@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1798117875007,
+  "updatedAt": 1798203589221,
   "totalStudents": 762,
   "totalSubmissions": 5000,
   "global": [
@@ -355,18 +355,6 @@
     }
   ],
   "tests": {
-    "Court Attendant Full Mock 04_arithmetic1": {
-      "total": 1,
-      "top": [
-        {
-          "h": "u_g4kqc",
-          "n": "Vishal",
-          "s": 3,
-          "t": 600,
-          "a": 0
-        }
-      ]
-    },
     "Assistant Superintendent 01_hindi_language_and_comprehension": {
       "total": 16,
       "top": [
@@ -17401,7 +17389,7 @@
       ]
     },
     "Assistant Superintendent Official Paper 06_07_2026_ 3rd_Shift": {
-      "total": 15,
+      "total": 16,
       "top": [
         {
           "h": "u_1joxtba",
@@ -17458,6 +17446,13 @@
           "s": 123.75,
           "t": 7175,
           "a": 72
+        },
+        {
+          "h": "u_s5kuvy",
+          "n": "Kapil Sharma",
+          "s": 106,
+          "t": 7200,
+          "a": 71
         },
         {
           "h": "u_9a86i",
