@@ -1,6 +1,6 @@
 {
-  "updatedAt": 1798310251072,
-  "totalStudents": 765,
+  "updatedAt": 1798344448673,
+  "totalStudents": 766,
   "totalSubmissions": 5000,
   "global": [
     {
@@ -18957,6 +18957,18 @@
           "s": 1.25,
           "t": 493,
           "a": 25
+        }
+      ]
+    },
+    "Dsssb Drawing Teacher Held on 5 Dec 2026 1st Shift": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_gdetoi",
+          "n": "Akka",
+          "s": 0,
+          "t": 21,
+          "a": 0
         }
       ]
     }
