@@ -1,6 +1,6 @@
 {
-  "updatedAt": 1798535006739,
-  "totalStudents": 765,
+  "updatedAt": 1798566080513,
+  "totalStudents": 767,
   "totalSubmissions": 5000,
   "global": [
     {
@@ -355,191 +355,6 @@
     }
   ],
   "tests": {
-    "Assistant Superintendent 01_arithmetical_and_numerical_ability1": {
-      "total": 16,
-      "top": [
-        {
-          "h": "u_jfqpsf",
-          "n": "Dikshit",
-          "s": 18.75,
-          "t": 1164,
-          "a": 0
-        },
-        {
-          "h": "u_ncf254",
-          "n": "Kirti singh",
-          "s": 18,
-          "t": 1200,
-          "a": 0
-        },
-        {
-          "h": "u_g3a4qu",
-          "n": "Amit",
-          "s": 17.75,
-          "t": 1121,
-          "a": 95
-        },
-        {
-          "h": "u_10kknj9",
-          "n": "Krishna",
-          "s": 17,
-          "t": 1191,
-          "a": 0
-        },
-        {
-          "h": "u_1yg1ra5",
-          "n": "RITIK",
-          "s": 16.5,
-          "t": 1042,
-          "a": 90
-        },
-        {
-          "h": "u_o14hlt",
-          "n": "Sachin",
-          "s": 16.5,
-          "t": 1200,
-          "a": 0
-        },
-        {
-          "h": "u_1digdl6",
-          "n": "Mohit",
-          "s": 16.25,
-          "t": 1172,
-          "a": 0
-        },
-        {
-          "h": "u_9q7lp8",
-          "n": "Mohammad Arsalan",
-          "s": 15.75,
-          "t": 1160,
-          "a": 0
-        },
-        {
-          "h": "u_1x8a3rb",
-          "n": "Priyanshu",
-          "s": 15.5,
-          "t": 1001,
-          "a": 89
-        },
-        {
-          "h": "u_1c7nh2a",
-          "n": "Ashish Tevathiya",
-          "s": 14.75,
-          "t": 1119,
-          "a": 94
-        },
-        {
-          "h": "u_fyug84",
-          "n": "Sagar Chaudhary",
-          "s": 14,
-          "t": 1120,
-          "a": 0
-        },
-        {
-          "h": "u_e8wj6e",
-          "n": "Anju",
-          "s": 13.5,
-          "t": 1200,
-          "a": 88
-        },
-        {
-          "h": "u_q9t7sw",
-          "n": "Amit",
-          "s": 10.75,
-          "t": 1200,
-          "a": 71
-        },
-        {
-          "h": "u_1spqvpz",
-          "n": "junaid khan",
-          "s": 9.75,
-          "t": 1200,
-          "a": 0
-        },
-        {
-          "h": "u_1nj51o1",
-          "n": "Vishal",
-          "s": 9.5,
-          "t": 1200,
-          "a": 0
-        },
-        {
-          "h": "u_1hmgmmc",
-          "n": "Amit Kumar",
-          "s": 8.75,
-          "t": 1193,
-          "a": 0
-        }
-      ]
-    },
-    "Court Attendant Memory Based Full Mock 03 Held on 08_09 June 2026": {
-      "total": 9,
-      "top": [
-        {
-          "h": "u_16b9nps",
-          "n": "Abhishek",
-          "s": 82.5,
-          "t": 2735,
-          "a": 0
-        },
-        {
-          "h": "u_10o4urj",
-          "n": "Pankaj sharma",
-          "s": 81.75,
-          "t": 1440,
-          "a": 0
-        },
-        {
-          "h": "u_13oziju",
-          "n": "Anjalu",
-          "s": 81,
-          "t": 2231,
-          "a": 0
-        },
-        {
-          "h": "u_f9awdv",
-          "n": "Moni singh",
-          "s": 79.25,
-          "t": 2064,
-          "a": 0
-        },
-        {
-          "h": "u_1tbrfkn",
-          "n": "Abhishek",
-          "s": 79,
-          "t": 1927,
-          "a": 0
-        },
-        {
-          "h": "u_rw8zf5",
-          "n": "Deepak",
-          "s": 70.25,
-          "t": 2952,
-          "a": 0
-        },
-        {
-          "h": "u_nhvmww",
-          "n": "Amit Meena",
-          "s": 66.5,
-          "t": 2312,
-          "a": 0
-        },
-        {
-          "h": "u_q9y4uj",
-          "n": "Aayush Sharma",
-          "s": 51.75,
-          "t": 3332,
-          "a": 0
-        },
-        {
-          "h": "u_1thk0ux",
-          "n": "ankur",
-          "s": 0,
-          "t": 14,
-          "a": 0
-        }
-      ]
-    },
     "Assistant Superintendent 01_english_language_and_comprehension": {
       "total": 12,
       "top": [
@@ -1723,6 +1538,116 @@
         }
       ]
     },
+    "Assistant Superintendent 01_arithmetical_and_numerical_ability1": {
+      "total": 15,
+      "top": [
+        {
+          "h": "u_jfqpsf",
+          "n": "Dikshit",
+          "s": 18.75,
+          "t": 1164,
+          "a": 0
+        },
+        {
+          "h": "u_ncf254",
+          "n": "Kirti singh",
+          "s": 18,
+          "t": 1200,
+          "a": 0
+        },
+        {
+          "h": "u_g3a4qu",
+          "n": "Amit",
+          "s": 17.75,
+          "t": 1121,
+          "a": 95
+        },
+        {
+          "h": "u_10kknj9",
+          "n": "Krishna",
+          "s": 17,
+          "t": 1191,
+          "a": 0
+        },
+        {
+          "h": "u_1yg1ra5",
+          "n": "RITIK",
+          "s": 16.5,
+          "t": 1042,
+          "a": 90
+        },
+        {
+          "h": "u_1digdl6",
+          "n": "Mohit",
+          "s": 16.25,
+          "t": 1172,
+          "a": 0
+        },
+        {
+          "h": "u_9q7lp8",
+          "n": "Mohammad Arsalan",
+          "s": 15.75,
+          "t": 1160,
+          "a": 0
+        },
+        {
+          "h": "u_1x8a3rb",
+          "n": "Priyanshu",
+          "s": 15.5,
+          "t": 1001,
+          "a": 89
+        },
+        {
+          "h": "u_1c7nh2a",
+          "n": "Ashish Tevathiya",
+          "s": 14.75,
+          "t": 1119,
+          "a": 94
+        },
+        {
+          "h": "u_fyug84",
+          "n": "Sagar Chaudhary",
+          "s": 14,
+          "t": 1120,
+          "a": 0
+        },
+        {
+          "h": "u_e8wj6e",
+          "n": "Anju",
+          "s": 13.5,
+          "t": 1200,
+          "a": 88
+        },
+        {
+          "h": "u_q9t7sw",
+          "n": "Amit",
+          "s": 10.75,
+          "t": 1200,
+          "a": 71
+        },
+        {
+          "h": "u_1spqvpz",
+          "n": "junaid khan",
+          "s": 9.75,
+          "t": 1200,
+          "a": 0
+        },
+        {
+          "h": "u_1nj51o1",
+          "n": "Vishal",
+          "s": 9.5,
+          "t": 1200,
+          "a": 0
+        },
+        {
+          "h": "u_1hmgmmc",
+          "n": "Amit Kumar",
+          "s": 8.75,
+          "t": 1193,
+          "a": 0
+        }
+      ]
+    },
     "Warder_general_intelligence_and_reasoning_ability1": {
       "total": 44,
       "top": [
@@ -1899,6 +1824,74 @@
           "n": "Sajid",
           "s": 17.75,
           "t": 431,
+          "a": 0
+        }
+      ]
+    },
+    "Court Attendant Memory Based Full Mock 03 Held on 08_09 June 2026": {
+      "total": 9,
+      "top": [
+        {
+          "h": "u_16b9nps",
+          "n": "Abhishek",
+          "s": 82.5,
+          "t": 2735,
+          "a": 0
+        },
+        {
+          "h": "u_10o4urj",
+          "n": "Pankaj sharma",
+          "s": 81.75,
+          "t": 1440,
+          "a": 0
+        },
+        {
+          "h": "u_13oziju",
+          "n": "Anjalu",
+          "s": 81,
+          "t": 2231,
+          "a": 0
+        },
+        {
+          "h": "u_f9awdv",
+          "n": "Moni singh",
+          "s": 79.25,
+          "t": 2064,
+          "a": 0
+        },
+        {
+          "h": "u_1tbrfkn",
+          "n": "Abhishek",
+          "s": 79,
+          "t": 1927,
+          "a": 0
+        },
+        {
+          "h": "u_rw8zf5",
+          "n": "Deepak",
+          "s": 70.25,
+          "t": 2952,
+          "a": 0
+        },
+        {
+          "h": "u_nhvmww",
+          "n": "Amit Meena",
+          "s": 66.5,
+          "t": 2312,
+          "a": 0
+        },
+        {
+          "h": "u_q9y4uj",
+          "n": "Aayush Sharma",
+          "s": 51.75,
+          "t": 3332,
+          "a": 0
+        },
+        {
+          "h": "u_1thk0ux",
+          "n": "ankur",
+          "s": 0,
+          "t": 14,
           "a": 0
         }
       ]
@@ -18969,6 +18962,30 @@
           "s": 0,
           "t": 21,
           "a": 0
+        }
+      ]
+    },
+    "quick_drill_1798551757393": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_2t6cig",
+          "n": "Dev yadav",
+          "s": 5.5,
+          "t": 149,
+          "a": 75
+        }
+      ]
+    },
+    "quick_drill_1798564957438": {
+      "total": 1,
+      "top": [
+        {
+          "h": "u_vvha15",
+          "n": "Tushar",
+          "s": 4.5,
+          "t": 210,
+          "a": 71
         }
       ]
     }
