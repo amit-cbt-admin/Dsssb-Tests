@@ -1,6 +1,6 @@
 {
-  "updatedAt": 1798718085343,
-  "totalStudents": 768,
+  "updatedAt": 1798794929397,
+  "totalStudents": 767,
   "totalSubmissions": 5000,
   "global": [
     {
@@ -18,15 +18,15 @@
       "ts": 30
     },
     {
-      "h": "u_1aqn2mo",
-      "n": "Ravi",
+      "h": "u_nu5nh7",
+      "n": "Suraj",
       "p": 100,
       "c": 1,
       "ts": 20
     },
     {
-      "h": "u_nu5nh7",
-      "n": "Suraj",
+      "h": "u_1aqn2mo",
+      "n": "Ravi",
       "p": 100,
       "c": 1,
       "ts": 20
@@ -427,186 +427,6 @@
           "s": 0,
           "t": 481,
           "a": 0
-        }
-      ]
-    },
-    "Warder_hindi_language_and_comprehension1": {
-      "total": 84,
-      "top": [
-        {
-          "h": "u_1aqn2mo",
-          "n": "Ravi",
-          "s": 20,
-          "t": 149,
-          "a": 0
-        },
-        {
-          "h": "u_1nngez7",
-          "n": "Rajan tiwari",
-          "s": 20,
-          "t": 169,
-          "a": 100
-        },
-        {
-          "h": "u_1ps5sb",
-          "n": "Sajid khan",
-          "s": 20,
-          "t": 229,
-          "a": 0
-        },
-        {
-          "h": "u_9q7lp8",
-          "n": "Mohammad Arsalan",
-          "s": 20,
-          "t": 322,
-          "a": 0
-        },
-        {
-          "h": "u_1vcnn72",
-          "n": "rahul",
-          "s": 18.75,
-          "t": 304,
-          "a": 0
-        },
-        {
-          "h": "u_13oziju",
-          "n": "Anjalu",
-          "s": 18.75,
-          "t": 412,
-          "a": 0
-        },
-        {
-          "h": "u_gnj8to",
-          "n": "Mohit Rana",
-          "s": 17.75,
-          "t": 376,
-          "a": 95
-        },
-        {
-          "h": "u_dmpgms",
-          "n": "Vivek tiwari",
-          "s": 17.5,
-          "t": 236,
-          "a": 90
-        },
-        {
-          "h": "u_1swhjtn",
-          "n": "Viv",
-          "s": 17.5,
-          "t": 368,
-          "a": 0
-        },
-        {
-          "h": "u_1jt7r4w",
-          "n": "pratibha",
-          "s": 17.5,
-          "t": 481,
-          "a": 90
-        },
-        {
-          "h": "u_1c7nh2a",
-          "n": "Ashish Tevathiya",
-          "s": 16.25,
-          "t": 350,
-          "a": 85
-        },
-        {
-          "h": "u_1966oxy",
-          "n": "Shub",
-          "s": 16.25,
-          "t": 469,
-          "a": 85
-        },
-        {
-          "h": "u_1uxzl5t",
-          "n": "manmohan",
-          "s": 16.25,
-          "t": 472,
-          "a": 0
-        },
-        {
-          "h": "u_1yclxwy",
-          "n": "Prachi Sharma",
-          "s": 15.5,
-          "t": 280,
-          "a": 89
-        },
-        {
-          "h": "u_a2sokk",
-          "n": "Sumit Gaur",
-          "s": 15.25,
-          "t": 285,
-          "a": 84
-        },
-        {
-          "h": "u_ncf254",
-          "n": "Kirti Singh",
-          "s": 15.25,
-          "t": 328,
-          "a": 84
-        },
-        {
-          "h": "u_tht4wd",
-          "n": "Tarun",
-          "s": 15.25,
-          "t": 419,
-          "a": 84
-        },
-        {
-          "h": "u_rw8zf5",
-          "n": "Deepak",
-          "s": 15.25,
-          "t": 542,
-          "a": 84
-        },
-        {
-          "h": "u_vivy2m",
-          "n": "Amit yadav",
-          "s": 15.25,
-          "t": 543,
-          "a": 84
-        },
-        {
-          "h": "u_dw3fj3",
-          "n": "Mohit",
-          "s": 15,
-          "t": 376,
-          "a": 80
-        },
-        {
-          "h": "u_1mkc3vg",
-          "n": "Sagar",
-          "s": 15,
-          "t": 429,
-          "a": 80
-        },
-        {
-          "h": "u_ijlt90",
-          "n": "Vishal Baliyan",
-          "s": 15,
-          "t": 488,
-          "a": 0
-        },
-        {
-          "h": "u_k915xr",
-          "n": "Tyagi",
-          "s": 15,
-          "t": 566,
-          "a": 80
-        },
-        {
-          "h": "u_1utonjz",
-          "n": "Manmohan",
-          "s": 14,
-          "t": 220,
-          "a": 79
-        },
-        {
-          "h": "u_1ua5p76",
-          "n": "Jeet",
-          "s": 14,
-          "t": 315,
-          "a": 79
         }
       ]
     },
@@ -4121,6 +3941,186 @@
         }
       ]
     },
+    "Warder_hindi_language_and_comprehension1": {
+      "total": 83,
+      "top": [
+        {
+          "h": "u_1aqn2mo",
+          "n": "Ravi",
+          "s": 20,
+          "t": 149,
+          "a": 0
+        },
+        {
+          "h": "u_1nngez7",
+          "n": "Rajan tiwari",
+          "s": 20,
+          "t": 169,
+          "a": 100
+        },
+        {
+          "h": "u_1ps5sb",
+          "n": "Sajid khan",
+          "s": 20,
+          "t": 229,
+          "a": 0
+        },
+        {
+          "h": "u_9q7lp8",
+          "n": "Mohammad Arsalan",
+          "s": 20,
+          "t": 322,
+          "a": 0
+        },
+        {
+          "h": "u_1vcnn72",
+          "n": "rahul",
+          "s": 18.75,
+          "t": 304,
+          "a": 0
+        },
+        {
+          "h": "u_13oziju",
+          "n": "Anjalu",
+          "s": 18.75,
+          "t": 412,
+          "a": 0
+        },
+        {
+          "h": "u_gnj8to",
+          "n": "Mohit Rana",
+          "s": 17.75,
+          "t": 376,
+          "a": 95
+        },
+        {
+          "h": "u_dmpgms",
+          "n": "Vivek tiwari",
+          "s": 17.5,
+          "t": 236,
+          "a": 90
+        },
+        {
+          "h": "u_1swhjtn",
+          "n": "Viv",
+          "s": 17.5,
+          "t": 368,
+          "a": 0
+        },
+        {
+          "h": "u_1jt7r4w",
+          "n": "pratibha",
+          "s": 17.5,
+          "t": 481,
+          "a": 90
+        },
+        {
+          "h": "u_1c7nh2a",
+          "n": "Ashish Tevathiya",
+          "s": 16.25,
+          "t": 350,
+          "a": 85
+        },
+        {
+          "h": "u_1966oxy",
+          "n": "Shub",
+          "s": 16.25,
+          "t": 469,
+          "a": 85
+        },
+        {
+          "h": "u_1uxzl5t",
+          "n": "manmohan",
+          "s": 16.25,
+          "t": 472,
+          "a": 0
+        },
+        {
+          "h": "u_1yclxwy",
+          "n": "Prachi Sharma",
+          "s": 15.5,
+          "t": 280,
+          "a": 89
+        },
+        {
+          "h": "u_a2sokk",
+          "n": "Sumit Gaur",
+          "s": 15.25,
+          "t": 285,
+          "a": 84
+        },
+        {
+          "h": "u_ncf254",
+          "n": "Kirti Singh",
+          "s": 15.25,
+          "t": 328,
+          "a": 84
+        },
+        {
+          "h": "u_tht4wd",
+          "n": "Tarun",
+          "s": 15.25,
+          "t": 419,
+          "a": 84
+        },
+        {
+          "h": "u_rw8zf5",
+          "n": "Deepak",
+          "s": 15.25,
+          "t": 542,
+          "a": 84
+        },
+        {
+          "h": "u_vivy2m",
+          "n": "Amit yadav",
+          "s": 15.25,
+          "t": 543,
+          "a": 84
+        },
+        {
+          "h": "u_dw3fj3",
+          "n": "Mohit",
+          "s": 15,
+          "t": 376,
+          "a": 80
+        },
+        {
+          "h": "u_1mkc3vg",
+          "n": "Sagar",
+          "s": 15,
+          "t": 429,
+          "a": 80
+        },
+        {
+          "h": "u_ijlt90",
+          "n": "Vishal Baliyan",
+          "s": 15,
+          "t": 488,
+          "a": 0
+        },
+        {
+          "h": "u_k915xr",
+          "n": "Tyagi",
+          "s": 15,
+          "t": 566,
+          "a": 80
+        },
+        {
+          "h": "u_1utonjz",
+          "n": "Manmohan",
+          "s": 14,
+          "t": 220,
+          "a": 79
+        },
+        {
+          "h": "u_1ua5p76",
+          "n": "Jeet",
+          "s": 14,
+          "t": 315,
+          "a": 79
+        }
+      ]
+    },
     "Assistant Superintendent Full Mock 03_general_awareness": {
       "total": 1,
       "top": [
@@ -4747,7 +4747,7 @@
       ]
     },
     "Warder_hindi_language_and_comprehension": {
-      "total": 51,
+      "total": 52,
       "top": [
         {
           "h": "u_i6pkkl",
@@ -4883,6 +4883,13 @@
           "a": 80
         },
         {
+          "h": "u_18isn5n",
+          "n": "Nishant yadav",
+          "s": 15,
+          "t": 483,
+          "a": 80
+        },
+        {
           "h": "u_1pabh1t",
           "n": "Lakshay",
           "s": 13.75,
@@ -4915,13 +4922,6 @@
           "n": "Lalit pawar",
           "s": 13.75,
           "t": 353,
-          "a": 75
-        },
-        {
-          "h": "u_1yclxwy",
-          "n": "Prachi Sharma",
-          "s": 13.75,
-          "t": 375,
           "a": 75
         }
       ]
@@ -18579,13 +18579,20 @@
       ]
     },
     "IT ASSISTANT GRADE-A 18 NOV 2026 1ST SHIFT_general_intelligence_and_reasoning_ability1": {
-      "total": 1,
+      "total": 2,
       "top": [
         {
           "h": "u_vivy2m",
           "n": "Amit yadav",
           "s": 17.5,
           "t": 550,
+          "a": 90
+        },
+        {
+          "h": "u_18isn5n",
+          "n": "Nishant yadav",
+          "s": 17.5,
+          "t": 952,
           "a": 90
         }
       ]
